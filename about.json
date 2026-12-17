@@ -19,6 +19,29 @@
  },
  "lavori": [
   {
+   "t": "Definitions of artificial intelligence and quantum technologies: A comparative thematic analysis of the strategic documents of 29 European countries",
+   "coautori": "con Biagio Aragona",
+   "coautori_en": "with Biagio Aragona",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "sede": "Futures, 175, 103722 (2026)",
+   "stato": "pubblicato",
+   "stato_en": "published",
+   "url": "https://doi.org/10.1016/j.futures.2025.103722"
+  },
+  {
+   "t": "Tecnologie emergenti e ricerca sociale. Prospettive teoriche e pratiche metodologiche",
+   "t_en": "Tecnologie emergenti e ricerca sociale [Emerging technologies and social research. Theoretical perspectives and methodological practices]",
+   "coautori": "curato con Enrica Amaturo, Biagio Aragona e Francesco Amato",
+   "coautori_en": "edited with Enrica Amaturo, Biagio Aragona and Francesco Amato",
+   "tipo": "Volume curato",
+   "tipo_en": "Edited volume",
+   "sede": "FrancoAngeli, open access",
+   "stato": "pubblicato",
+   "stato_en": "published",
+   "url": "https://series.francoangeli.it/index.php/oa/catalog/view/1679/2322/9244"
+  },
+  {
    "t": "Sociological Perspectives on Quantum Futures: The Making of Emerging Technologies",
    "tipo": "Monografia",
    "tipo_en": "Monograph",
