@@ -1,0 +1,22 @@
+{
+"nome": "Suania Acampa",
+"ruolo": "Professoressa associata di Sociologia generale (GSPS-05/A), Università Telematica Pegaso, Facoltà di Scienze Umane, della Formazione e dello Sport",
+"ruolo_en": "Associate Professor of General Sociology (GSPS-05/A), Pegaso Online University, Faculty of Human, Education and Sport Sciences",
+"bio": "Sociologa digitale. Lavoro all'incrocio fra platform studies, scienze sociali computazionali e studi sociali della scienza e della tecnologia. Ho svolto il progetto post-dottorale «Tales of the Future» presso il Southern Centre for Digital Transformation del Dipartimento di Scienze Sociali dell'Università di Napoli Federico II, dedicato agli immaginari sociotecnici dell'intelligenza artificiale e delle tecnologie quantistiche. Uso l'analisi delle reti semantiche, il NLP, l'analisi actor-network e l'autoetnografia digitale. Ho ideato l'osservatorio e ne curo la direzione scientifica.",
+"bio_en": "Digital sociologist. My work sits at the intersection of platform studies, computational social science and science and technology studies. I carried out the post-doctoral project \"Tales of the Future\" at the Southern Centre for Digital Transformation, Department of Social Sciences, University of Naples Federico II, on the sociotechnical imaginaries of artificial intelligence and quantum technologies. I use semantic network analysis, NLP, actor-network analysis and digital autoethnography. I conceived the observatory and lead it scientifically.",
+"affiliazioni": [
+"Università Telematica Pegaso",
+"Southern Centre for Digital Transformation, Università di Napoli Federico II",
+"Università di Napoli Parthenope"
+],
+"contatti": {"email": "", "orcid": "", "scholar": "", "linkedin": "", "web": ""},
+"lavori": [
+{"t": "Sociological Perspectives on Quantum Futures: The Making of Emerging Technologies", "tipo": "Monografia", "tipo_en": "Monograph", "sede": "Routledge", "stato": "in preparazione", "stato_en": "in preparation"},
+{"t": "Humanistic AI and Quantum Sovereignty: National Imaginaries and Future Visions in Italian Technology Narratives", "tipo": "Articolo", "tipo_en": "Article", "sede": "Society Register", "stato": "in corso di stampa", "stato_en": "in press"},
+{"t": "Plurality, Connectivity, and the Fourth Helix: Narrating AI and Quantum Technologies in the Digital Public Sphere", "coautori": "con Biagio Aragona", "coautori_en": "with Biagio Aragona", "tipo": "Articolo", "tipo_en": "Article", "sede": "", "stato": "in preparazione", "stato_en": "in preparation"},
+{"t": "Il futuro prima dell'oggetto: una matrice per le tecnologie emergenti", "tipo": "Articolo", "tipo_en": "Article", "sede": "", "stato": "in preparazione", "stato_en": "in preparation"},
+{"t": "Interviste a esperte ed esperti di IA e tecnologie quantistiche", "t_en": "Expert interviews on AI and quantum technologies", "tipo": "Articolo", "tipo_en": "Article", "sede": "", "stato": "in preparazione", "stato_en": "in preparation"},
+{"t": "Immaginari disgiunti: un disegno a metodi misti per le tecnologie emergenti", "t_en": "Disjoint imaginaries: a mixed-methods design for emerging technologies", "tipo": "Articolo metodologico", "tipo_en": "Methods article", "sede": "", "stato": "in preparazione", "stato_en": "in preparation"},
+{"t": "Tales of the Future", "tipo": "Progetto post-doc", "tipo_en": "Post-doc project", "sede": "Southern Centre for Digital Transformation, Università di Napoli Federico II (CUP E63C22003740006)", "stato": "concluso", "stato_en": "completed"}
+]
+}
