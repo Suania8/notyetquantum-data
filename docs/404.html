@@ -844,7 +844,7 @@ function approach(){}
 function about(){
 $('ab-n').textContent=AB.nome;$('ab-r').textContent=F(AB,'ruolo');$('ab-b').innerHTML=F(AB,'bio').split(/\n\n+/).map(x=>`<p>${esc(x)}</p>`).join('');
 const c=AB.contatti||{};$('ab-c').innerHTML=[['linkedin','LinkedIn'],['researchgate','ResearchGate']].filter(([k])=>c[k]).map(([k,l])=>`<a href="${esc(c[k])}" target="_blank" rel="noopener">${l}</a>`).join('');
-$('ab-p').innerHTML=AB.lavori.map(w=>`<div class="pub"><div><b>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(F(w,'t'))}</a>`:esc(F(w,'t'))}</b><small>${esc(F(w,'tipo'))}${w.coautori?' · '+esc(F(w,'coautori')):''}${w.sede?' · '+esc(w.sede):''}</small></div><span class="tag ${/stampa|press|concluso|completed|pubblicato|published/.test(w.stato+w.stato_en)?'s':'p'}">${esc(F(w,'stato'))}</span></div>`).join('');
+$('ab-p').innerHTML=AB.lavori.map(w=>`<div class="pub"><div><b>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(F(w,'t'))}</a>`:esc(F(w,'t'))}</b><small>${esc(F(w,'tipo'))}${w.coautori?' · '+esc(F(w,'coautori')):''}${w.sede?' · '+esc(F(w,'sede')):''}</small></div><span class="tag ${/stampa|press|concluso|completed|pubblicato|published/.test(w.stato+w.stato_en)?'s':'p'}">${esc(F(w,'stato'))}</span></div>`).join('');
 }
 
 
