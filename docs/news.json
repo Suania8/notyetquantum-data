@@ -1,0 +1,599 @@
+{
+ "aggiornato": "2026-12-18",
+ "temi": [
+  {
+   "id": "act",
+   "t": "Quantum Act e sovranità europea",
+   "t_en": "Quantum Act and European sovereignty",
+   "d": "Il primo regolamento europeo sul quantum trasforma la sovranità tecnologica in architettura di governance. Da seguire: chi siede nel Quantum Strategy Board, come si posiziona l'Italia senza una dotazione dedicata.",
+   "d_en": "The first EU regulation on quantum turns technological sovereignty into governance architecture. To watch: who sits on the Quantum Strategy Board, how Italy positions itself without dedicated funding."
+  },
+  {
+   "id": "ftqc",
+   "t": "La corsa al calcolo fault-tolerant",
+   "t_en": "The race to fault-tolerant computing",
+   "d": "Annunci di imprese e scadenze di Stato (2028 negli Stati Uniti, 2030 in Germania e in Europa) convergono sullo stesso orizzonte. La prova resta di laboratorio, l'orizzonte si fa calendario.",
+   "d_en": "Company announcements and state deadlines (2028 in the US, 2030 in Germany and Europe) converge on the same horizon. Evidence stays in the lab while the horizon becomes a calendar."
+  },
+  {
+   "id": "capitale",
+   "t": "Capitale e valutazioni",
+   "t_en": "Capital and valuations",
+   "d": "Round da centinaia di milioni e valutazioni miliardarie anticipano mercati ancora da costruire. Le stime sugli investimenti divergono a seconda di chi conta.",
+   "d_en": "Rounds of hundreds of millions and billion-dollar valuations anticipate markets yet to be built. Investment estimates diverge depending on who counts."
+  },
+  {
+   "id": "sicurezza",
+   "t": "Sicurezza, crittografia, difesa",
+   "t_en": "Security, cryptography, defence",
+   "d": "La minaccia futura alla crittografia attuale produce oggi obblighi, piani di migrazione e progetti duali. Un futuro non ancora realizzato orienta già le istituzioni.",
+   "d_en": "The future threat to current cryptography already produces obligations, migration plans and dual-use projects. A future not yet realised is steering institutions today."
+  },
+  {
+   "id": "vantaggio",
+   "t": "Il vantaggio quantistico alla prova",
+   "t_en": "Quantum advantage under test",
+   "d": "Simulazioni classiche riaprono risultati già annunciati mentre imprese e gruppi di ricerca cercano problemi reali in cui la macchina quantistica faccia meglio. Da seguire: chi stabilisce i termini del confronto.",
+   "d_en": "Classical simulations reopen results already announced while companies and research groups look for real problems where the quantum machine does better. To watch: who sets the terms of comparison."
+  }
+ ],
+ "notizie": [
+  {
+   "id": "n-jpmorgan",
+   "data": "2026-12-17",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "JPMorgan punta a completare il passaggio alla crittografia post-quantistica entro luglio 2027",
+   "t_en": "JPMorgan aims to complete its move to post-quantum encryption by July 2027",
+   "fonte": "Reuters, via Yahoo Finance",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html",
+   "stab": 1,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-orca",
+   "data": "2026-12-17",
+   "reg": "ue",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "La britannica ORCA Computing raccoglie 32 milioni di sterline per i suoi acceleratori fotonici",
+   "t_en": "UK firm ORCA Computing raises £32m for its photonic accelerators",
+   "fonte": "Quantum Computing Report",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-cosmo-skymed",
+   "data": "2026-12-17",
+   "reg": "it",
+   "area": "calcolo",
+   "temi": [
+    "vantaggio"
+   ],
+   "t": "Università di Milano e ASI provano un algoritmo ibrido quantistico per pianificare i satelliti COSMO-SkyMed",
+   "t_en": "University of Milan and the Italian Space Agency test a hybrid quantum algorithm to schedule COSMO-SkyMed satellites",
+   "fonte": "MeteoWeb",
+   "frame": "soglia",
+   "attori": [
+    "università",
+    "governo"
+   ],
+   "url": "https://www.meteoweb.eu/2026/12/computer-quantistici-nello-spazio-cosi-lalgoritmo-italiano-batte-la-nasa/1002016704/",
+   "stab": 3,
+   "imm": 3,
+   "prova": "scientifica"
+  },
+  {
+   "id": "n-qphox",
+   "data": "2026-12-16",
+   "reg": "ue",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "QphoX raccoglie 25 milioni di euro per collegare processori quantistici con la fibra ottica",
+   "t_en": "QphoX raises €25m to link quantum processors over optical fibre",
+   "fonte": "Quantum Computing Report",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-quantumct",
+   "data": "2026-12-16",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Il consorzio pubblico-privato QuantumCT compra da D-Wave un computer quantistico a 17 qubit per 15 milioni di dollari",
+   "t_en": "Public-private partnership QuantumCT buys a 17-qubit quantum computer from D-Wave for $15m",
+   "fonte": "Quantum Computing Report",
+   "frame": "mercato",
+   "attori": [
+    "università",
+    "governo",
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-bis",
+   "data": "2026-12-16",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Gli Stati Uniti impongono licenze di esportazione mondiali su refrigerazione, software e ottica per il quantum",
+   "t_en": "The US imposes worldwide export licences on refrigeration, software and optics for quantum",
+   "fonte": "Quantum Computing Report",
+   "frame": "sicurezza",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
+   "stab": 4,
+   "imm": 2,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-ibm",
+   "data": "2026-12-15",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale",
+    "ftqc"
+   ],
+   "t": "IBM prevede 30 miliardi di dollari l'anno di ricavi dal quantum entro un decennio",
+   "t_en": "IBM projects $30bn a year in quantum revenue within a decade",
+   "fonte": "DCD",
+   "frame": "promessa",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+   "stab": 1,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-telia",
+   "data": "2026-12-15",
+   "reg": "ue",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Telia, Nokia e QMill provano una cifratura ibrida su una stazione 5G commerciale in Finlandia",
+   "t_en": "Telia, Nokia and QMill test hybrid encryption on a commercial 5G base station in Finland",
+   "fonte": "Quantum Computing Report",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-c12",
+   "data": "2026-12-14",
+   "reg": "ue",
+   "area": "calcolo",
+   "temi": [
+    "ftqc"
+   ],
+   "t": "C12 lascia il programma francese PROQCIMA: i suoi tempi non coincidono con le scadenze dello Stato",
+   "t_en": "C12 leaves the French PROQCIMA programme: its timeline does not match the state's deadlines",
+   "fonte": "Quantum Computing Report",
+   "frame": "ritardo",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
+   "stab": 2,
+   "imm": 1,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-mimit-bando",
+   "data": "2026-12-14",
+   "reg": "it",
+   "area": "politiche",
+   "temi": [
+    "act",
+    "capitale"
+   ],
+   "t": "Primo bando MIMIT da 20 milioni per il quantum: il decreto è all'esame della Corte dei conti",
+   "t_en": "First €20m quantum call by the Italian industry ministry: the decree is before the Court of Audit",
+   "fonte": "Osservatorio Recovery Plan",
+   "frame": "ritardo",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://www.osservatoriorecovery.it/tecnologie-quantistiche-dal-fondo-sviluppo-e-coesione-20-milioni-per-il-primo-bando-mimit-dopo-il-pnrr-servirebbe-un-piano-da-un-miliardo/",
+   "stab": 2,
+   "imm": 1,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-echoes",
+   "data": "2026-12-12",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "vantaggio"
+   ],
+   "t": "Due ricercatori riproducono su CPU ordinarie il test dei «Quantum Echoes» di Google",
+   "t_en": "Two researchers reproduce Google's \"Quantum Echoes\" benchmark on ordinary CPUs",
+   "fonte": "Quantum Computing Report",
+   "frame": "cautela",
+   "attori": [
+    "università"
+   ],
+   "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+   "stab": 2,
+   "imm": 1,
+   "prova": "scientifica"
+  },
+  {
+   "id": "n-crunchbase",
+   "data": "2026-12-10",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Crunchbase: alle start-up del calcolo quantistico 6,5 miliardi di dollari nel 2026, contro i 4,1 del 2025",
+   "t_en": "Crunchbase: quantum computing start-ups raise $6.5bn in 2026, against $4.1bn in 2025",
+   "fonte": "InfoMoney",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "stima"
+  },
+  {
+   "id": "n-quamcore",
+   "data": "2026-12-14",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "QuamCore raccoglie 34 milioni di dollari in un round Series A-1",
+   "t_en": "QuamCore raises $34 million in a Series A-1 round",
+   "fonte": "Quantum Computing Report",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-egitto",
+   "data": "2026-12-12",
+   "reg": "int",
+   "area": "politiche",
+   "temi": [
+    "act"
+   ],
+   "t": "L'Egitto pubblica la sua prima strategia nazionale quantistica 2027–2030",
+   "t_en": "Egypt publishes its first national quantum strategy 2027–2030",
+   "fonte": "Quantum Computing Report",
+   "frame": "leadership",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
+   "stab": 1,
+   "imm": 3,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-qutech",
+   "data": "2026-12-11",
+   "reg": "ue",
+   "area": "calcolo",
+   "temi": [
+    "ftqc"
+   ],
+   "t": "QuTech dimostra lo shuttling di spin fra registri separati in germanio",
+   "t_en": "QuTech demonstrates spin shuttling between separate registers in germanium",
+   "fonte": "Quantum Computing Report",
+   "frame": "soglia",
+   "attori": [
+    "università"
+   ],
+   "url": "https://quantumcomputingreport.com/news/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "scientifica"
+  },
+  {
+   "id": "n-planqc",
+   "data": "2026-12-11",
+   "reg": "ue",
+   "area": "calcolo",
+   "temi": [
+    "ftqc",
+    "capitale"
+   ],
+   "t": "Planqc UK guida un progetto da 14 milioni di sterline sul calcolo fault-tolerant",
+   "t_en": "Planqc UK leads a £14m fault-tolerant computing project",
+   "fonte": "Quantum Zeitgeist",
+   "frame": "corsa",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://quantumzeitgeist.com/category/quantum-computing-news/",
+   "stab": 1,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-evidim",
+   "data": "2026-12-10",
+   "reg": "it",
+   "area": "politiche",
+   "temi": [
+    "act"
+   ],
+   "t": "Italia alla prova del Quantum Act: secondo un rapporto servono 200 milioni l'anno",
+   "t_en": "Italy facing the Quantum Act: a report says €200m a year is needed",
+   "fonte": "CorCom",
+   "frame": "ritardo",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/",
+   "stab": 1,
+   "imm": 1,
+   "prova": "stima"
+  },
+  {
+   "id": "n-google-mit",
+   "data": "2026-12-09",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "ftqc"
+   ],
+   "t": "Google installerà al MIT il suo primo computer quantistico on-premises",
+   "t_en": "Google to install its first on-premises quantum computer at MIT",
+   "fonte": "The CODEW",
+   "frame": "mercato",
+   "attori": [
+    "impresa",
+    "università"
+   ],
+   "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html",
+   "stab": 2,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-atom",
+   "data": "2026-12-08",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Atom Computing raccoglie 355 milioni di dollari con una valutazione di 5,9 miliardi",
+   "t_en": "Atom Computing raises $355m at a $5.9bn valuation",
+   "fonte": "qputer",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://www.qputer.com/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-eeroq",
+   "data": "2026-12-08",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "ftqc"
+   ],
+   "t": "EeroQ annuncia il chip Maple Lake, «piattaforma per oltre 10.000 qubit futuri»",
+   "t_en": "EeroQ announces the Maple Lake chip, a \"platform for over 10,000 future qubits\"",
+   "fonte": "PR Newswire",
+   "frame": "promessa",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html",
+   "stab": 2,
+   "imm": 3,
+   "prova": "annuncio"
+  },
+  {
+   "id": "n-espresso",
+   "data": "2026-12-08",
+   "reg": "it",
+   "area": "politiche",
+   "temi": [
+    "act",
+    "capitale"
+   ],
+   "t": "L'Espresso: il quantum italiano è «un vetro di Murano», finiti i fondi PNRR",
+   "t_en": "L'Espresso: Italian quantum is \"Murano glass\" as recovery funds run out",
+   "fonte": "L'Espresso",
+   "frame": "ritardo",
+   "attori": [
+    "società civile"
+   ],
+   "url": "https://lespresso.it/c/opinioni/2026/12/8/innovazione-aziende-quantum-finanziamenti-ricerca-universita/66218",
+   "stab": 1,
+   "imm": 1,
+   "prova": "commento"
+  },
+  {
+   "id": "n-helios",
+   "data": "2026-12-05",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "ftqc"
+   ],
+   "t": "Le svolte del 2026: Quantinuum esegue un calcolo fault-tolerant su Helios con GPU NVIDIA",
+   "t_en": "2026 breakthroughs: Quantinuum runs a fault-tolerant computation on Helios with NVIDIA GPUs",
+   "fonte": "Interesting Engineering",
+   "frame": "soglia",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+   "stab": 2,
+   "imm": 3,
+   "prova": "scientifica"
+  },
+  {
+   "id": "n-12stati",
+   "data": "2026-12-03",
+   "reg": "ue",
+   "area": "politiche",
+   "temi": [
+    "act"
+   ],
+   "t": "Dodici Stati membri firmano una nota comune a sostegno del Quantum Act",
+   "t_en": "Twelve Member States sign a joint note backing the Quantum Act",
+   "fonte": "Consiglio dell'UE",
+   "frame": "sovranità",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf",
+   "stab": 1,
+   "imm": 3,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-grand-challenge",
+   "data": "2026-12-01",
+   "reg": "ue",
+   "area": "calcolo",
+   "temi": [
+    "ftqc",
+    "act"
+   ],
+   "t": "EuroHPC seleziona 16 start-up europee per la Quantum Computing Grand Challenge",
+   "t_en": "EuroHPC selects 16 European start-ups for the Quantum Computing Grand Challenge",
+   "fonte": "Quantum Computing Report",
+   "frame": "corsa",
+   "attori": [
+    "governo",
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/amp/",
+   "stab": 3,
+   "imm": 3,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-polimi",
+   "data": "2026-11-26",
+   "reg": "it",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Osservatorio del Politecnico di Milano: il quantum passa dalla ricerca agli ambienti produttivi",
+   "t_en": "Politecnico di Milano observatory: quantum moves from research to production settings",
+   "fonte": "CorCom",
+   "frame": "mercato",
+   "attori": [
+    "università"
+   ],
+   "url": "https://www.corrierecomunicazioni.it/digital-economy/quantum-accelera-la-corsa-alle-applicazioni-pratiche/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "stima"
+  },
+  {
+   "id": "n-act",
+   "data": "2026-11-25",
+   "reg": "ue",
+   "area": "politiche",
+   "temi": [
+    "act",
+    "sicurezza"
+   ],
+   "t": "La Commissione propone il Quantum Act e un Sovereign Tech Equity Fund",
+   "t_en": "Commission proposes the Quantum Act and a Sovereign Tech Equity Fund",
+   "fonte": "The Quantum Insider",
+   "frame": "sovranità",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://thequantuminsider.com/2026/11/25/european-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "istituzionale"
+  },
+  {
+   "id": "n-pasqal",
+   "data": "2026-11-24",
+   "reg": "ue",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza",
+    "ftqc"
+   ],
+   "t": "Pasqal coordina CoPaNA, progetto del Fondo europeo per la difesa sulla correzione d'errore",
+   "t_en": "Pasqal leads CoPaNA, a European Defence Fund project on error correction",
+   "fonte": "HPCwire",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://www.hpcwire.com/off-the-wire/pasqal-leads-eu-backed-project-on-quantum-error-correction/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "annuncio"
+  }
+ ]
+}

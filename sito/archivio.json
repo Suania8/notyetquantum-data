@@ -1,0 +1,1773 @@
+{
+ "edizioni": [
+  {
+   "data": "2026-12-14",
+   "voci": {
+    "sociali": [
+     {
+      "id": "skoff-2026",
+      "data": "2026-11",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Sociologia delle aspettative",
+      "disc_en": "Sociology of expectations",
+      "autori": "Skoff, G., Daymond, J., Maguire, S.",
+      "titolo": "Risk and the discursive construction of quantum technologies in Australia: How geopolitical and economic threats are used in hyping emerging technologies",
+      "sede": "Research Policy, 55(9)",
+      "sintesi": "Analizza l'hype che accompagna il passaggio del quantum dall'università all'industria in Australia. Rischio e responsabilità entrano nel discorso, ma la costruzione del rischio geopolitico ed economico prevale e ridefinisce che cosa conta come sviluppo responsabile.",
+      "sintesi_en": "Examines the hype accompanying quantum's move from academia to industry in Australia. Risk and responsibility both enter the discourse, but the construction of geopolitical and economic risk prevails and redefines what counts as responsible development.",
+      "perche": "Propone un modello discorsivo, fondato sulla sociologia delle aspettative, che si presta a leggere anche il registro della sovranità nel Quantum Act europeo.",
+      "perche_en": "Offers a discursive model grounded in the sociology of expectations that can also read the sovereignty register of the EU Quantum Act.",
+      "url": "https://ideas.repec.org/a/eee/respol/v55y2026i9s0048733326001733.html"
+     },
+     {
+      "id": "karami-cramer-2026",
+      "data": "2026-06",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "STS, comunicazione della scienza",
+      "disc_en": "STS, science communication",
+      "autori": "Karami, M. U., Cramer, J.",
+      "titolo": "The quantum hype in the scientific sphere: expectations of the future of quantum technology in peer-reviewed literature",
+      "sede": "Rivista peer-reviewed, accettato il 18 giugno 2026 (Università di Leiden)",
+      "sede_en": "Peer-reviewed journal, accepted 18 June 2026 (Leiden University)",
+      "sintesi": "Studia le aspettative sul futuro del quantum dentro la letteratura scientifica stessa, usando il concetto STS di aspettativa. I casi d'uso promessi circolano anche fra scienziati lontani dal nucleo della comunità quantistica.",
+      "sintesi_en": "Studies expectations about the quantum future within the scientific literature itself, using the STS concept of expectation. Promised use cases also circulate among scientists far from the core quantum community.",
+      "perche": "Mostra che la densità immaginativa nasce già negli articoli peer-reviewed, prima della stampa: un punto di contatto diretto con le schede del briefing.",
+      "perche_en": "Shows that imaginative density already arises in peer-reviewed papers, before the press: a direct link with the briefing entries.",
+      "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4307617/view"
+     },
+     {
+      "id": "resqt-2026",
+      "data": "2026-09-03",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Etica, innovazione responsabile",
+      "disc_en": "Ethics, responsible innovation",
+      "autori": "Schmidt, A., Artaud, A., Aydinoglu, A. U. et al.",
+      "titolo": "Current and Future Directions for Responsible Quantum Technologies: A ResQT Community Perspective",
+      "sede": "Ethics and Society (Springer), 20(3), 28",
+      "sintesi": "La comunità ResQT chiede che la responsabilità diventi parte integrante dello sviluppo quantistico e non un'aggiunta finale. Trae lezioni dall'intelligenza artificiale e dalle nanotecnologie e discute i divari quantistici.",
+      "sintesi_en": "The ResQT community argues that responsibility should be built into quantum development rather than added at the end. It draws lessons from AI and nanotechnology and discusses quantum divides.",
+      "perche": "È il quadro di riferimento attuale della comunità che lavora su quantum e responsabilità.",
+      "perche_en": "It is the current reference frame of the community working on quantum and responsibility.",
+      "url": "https://link.springer.com/article/10.1007/s11569-026-00522-2"
+     },
+     {
+      "id": "lane-2026",
+      "data": "2026",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Policy, innovazione responsabile",
+      "disc_en": "Policy, responsible innovation",
+      "autori": "Lane, B., Boshuijzen-van Burken, C., de Jong, E., Mittal, A., Sand, M., Seskir, Z., Shelley-Egan, C., Vermaas, P.",
+      "titolo": "Ethical innovation of quantum computing in Europe: A policy intervention",
+      "sede": "Journal of Responsible Technology, 28, 100188",
+      "sintesi": "Intervento di policy sul calcolo quantistico europeo. Raccomanda un coinvolgimento pubblico mirato, lontano dall'hype, in un ambiente comunicativo dominato da intrattenimento, marketing e disinformazione.",
+      "sintesi_en": "A policy intervention on European quantum computing. It recommends targeted public engagement, away from hype, in a communication environment dominated by entertainment, marketing and misinformation.",
+      "perche": "Si colloca nello stesso spazio del Quantum Act: utile per confrontare le raccomandazioni etiche con il testo legislativo.",
+      "perche_en": "It sits in the same space as the Quantum Act: useful to compare ethical recommendations with the legislative text.",
+      "url": "https://repository.tudelft.nl/file/File_9953f82c-3f5e-434c-b280-b5d8a819616b"
+     },
+     {
+      "id": "duale-2026",
+      "data": "2026-06-16",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Etica, difesa",
+      "disc_en": "Ethics, defence",
+      "autori": "",
+      "titolo": "Dual-use, quantum technologies, and responsible innovation: the challenges of responsible quantum in defence",
+      "sede": "EPJ Quantum Technology, 13, 71",
+      "sintesi": "Esamina le tecnologie quantistiche alla luce del duplice uso civile e militare e propone di integrare l'innovazione responsabile nel loro sviluppo, con valutazioni etiche sensibili al contesto.",
+      "sintesi_en": "Examines quantum technologies in light of civil and military dual use and proposes building responsible innovation into their development, with context-sensitive ethical assessment.",
+      "perche": "Il registro della sicurezza è fra i più frequenti nei documenti istituzionali dell'osservatorio.",
+      "perche_en": "The security register is among the most frequent in the observatory's institutional documents.",
+      "url": "https://link.springer.com/article/10.1140/epjqt/s40507-026-00531-w"
+     },
+     {
+      "id": "mccrea-2026",
+      "data": "2026-04-02",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Sociologia, partecipazione pubblica",
+      "disc_en": "Sociology, public engagement",
+      "autori": "McCrea, R., Coates, R., Golley, S. et al.",
+      "titolo": "Shaping Quantum Futures: When, Who and Why Australians Engage with Quantum Innovation",
+      "sede": "Digital Society (Springer), 5, 13",
+      "sintesi": "Survey sulla popolazione australiana: consapevolezza del quantum, percezione di rischi e benefici e disponibilità a partecipare alle diverse fasi dello sviluppo. La curiosità pubblica è un'occasione per un coinvolgimento precoce.",
+      "sintesi_en": "A survey of the Australian public: awareness of quantum, perceived risks and benefits and willingness to take part in different stages of development. Public curiosity is an opening for early engagement.",
+      "perche": "Dà voce alla quarta elica, quasi assente nelle notizie che l'osservatorio registra.",
+      "perche_en": "It gives voice to the fourth helix, nearly absent from the news the observatory records.",
+      "url": "https://link.springer.com/article/10.1007/s44206-026-00251-9"
+     },
+     {
+      "id": "barea-2026",
+      "data": "2026-01-29",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Etica, studi sull'innovazione",
+      "disc_en": "Ethics, innovation studies",
+      "autori": "Barea, M. A.",
+      "titolo": "Quantum for Whom? Situating Ethical Risks in Quantum Technologies' Innovation Context",
+      "sede": "NanoEthics (Springer), 20, 7",
+      "sintesi": "Rassegna critica interpretativa: i fondamenti etici del quantum si stanno già formando dentro il suo contesto di innovazione, prima che le tecnologie siano mature.",
+      "sintesi_en": "A critical interpretive review: the ethical foundations of quantum are already being shaped by its innovation context, before the technologies mature.",
+      "perche": "La domanda «per chi?» è la stessa che l'osservatorio pone a strategie e investimenti.",
+      "perche_en": "The question \"for whom?\" is the one the observatory puts to strategies and investment.",
+      "url": "https://link.springer.com/article/10.1007/s11569-026-00496-1"
+     },
+     {
+      "id": "meinsma-2026",
+      "data": "2026-01-28",
+      "tema": "quantum",
+      "tipo": "Tesi di dottorato",
+      "tipo_en": "PhD thesis",
+      "disc": "Comunicazione della scienza",
+      "disc_en": "Science communication",
+      "autori": "Meinsma, A. L.",
+      "titolo": "In a State of Superposition: Exploring (In)Effective Public Communication About Quantum Technology",
+      "sede": "Università di Leiden",
+      "sede_en": "Leiden University",
+      "sintesi": "Verifica empiricamente quattro problemi della comunicazione pubblica del quantum, fra cui la rappresentazione come qualcosa di enigmatico e il ricorso a una cornice ristretta di bene pubblico.",
+      "sintesi_en": "Empirically tests four problems in public communication of quantum, including framing it as enigmatic and using a narrow public-good frame.",
+      "perche": "Offre categorie già validate per codificare i registri narrativi delle notizie.",
+      "perche_en": "Provides validated categories for coding the narrative registers of news.",
+      "url": "https://www.universiteitleiden.nl/en/research/research-output/science/in-a-state-of-superposition-exploring-ineffective-public-communication-about-quantum-technology"
+     },
+     {
+      "id": "csiro-2026",
+      "data": "2026-06",
+      "tema": "quantum",
+      "tipo": "Rapporto",
+      "tipo_en": "Report",
+      "disc": "Dialogo pubblico",
+      "disc_en": "Public dialogue",
+      "autori": "CSIRO",
+      "titolo": "Exploring Public Dialogue on Quantum Technologies: Insights and lessons from a pilot engagement",
+      "sede": "CSIRO, Australia",
+      "sintesi": "Un dialogo pubblico pilota mostra che anche chi conosce poco il quantum partecipa in modo significativo ragionando su valori ed esperienza quotidiana, senza bisogno di competenze tecniche.",
+      "sintesi_en": "A pilot public dialogue shows that people with little knowledge of quantum take part meaningfully by reasoning through values and everyday experience, without technical expertise.",
+      "perche": "Un esempio concreto di come la società civile può entrare nel futuro quantistico prima che sia deciso.",
+      "perche_en": "A concrete example of how civil society can enter the quantum future before it is decided.",
+      "url": "https://www.csiro.au/-/media/Science-Connect/Public-dialogue/CSIRO-Exploring-Public-Dialogue-on-Quantum-Technologies.pdf"
+     },
+     {
+      "id": "jlia-2026",
+      "data": "2026-09-23",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Economia politica, governance",
+      "disc_en": "Political economy, governance",
+      "autori": "",
+      "titolo": "Technological Sovereignty and the New Digital Geopolitics: Comparative Quantum Governance in China, the United States, and the European Union",
+      "sede": "Journal of Liberty and International Affairs, 12(2), 165–185",
+      "sintesi": "Confronta documenti di policy e standard 2018–2026 di Cina, Stati Uniti e Unione europea e propone un quadro configurazionale fra direzione statale, mercato e standard internazionali.",
+      "sintesi_en": "Compares 2018–2026 policy documents and standards in China, the United States and the European Union and proposes a configurational framework across state direction, markets and international standards.",
+      "perche": "Utile per leggere comparativamente i documenti raccolti nella pagina Politiche.",
+      "perche_en": "Useful for a comparative reading of the documents on the Policies page.",
+      "url": "https://e-jlia.com/index.php/jlia/article/view/2373"
+     },
+     {
+      "id": "alauzen-2026",
+      "data": "2026-07",
+      "tema": "quantum",
+      "tipo": "Paper a convegno",
+      "tipo_en": "Conference paper",
+      "disc": "Sociologia, STS",
+      "disc_en": "Sociology, STS",
+      "autori": "Alauzen, M., Saulpic, D.",
+      "titolo": "The quantum computer trap. Critical stance for a sociology of the \"second quantum revolution\"",
+      "sede": "EASST 2026",
+      "sintesi": "A partire dal caso francese, legge la corsa al computer quantistico come una trappola che tiene insieme particelle, scienziati, denaro pubblico e questioni democratiche, frutto di una depoliticizzazione precoce.",
+      "sintesi_en": "Drawing on the French case, reads the quest for quantum computing as a trap holding together particles, scientists, public money and democratic concerns, the result of early depoliticisation.",
+      "perche": "Dialoga con la strategia francese e con il rapporto della Cour des comptes registrati nell'osservatorio.",
+      "perche_en": "Speaks to the French strategy and the Cour des comptes report recorded in the observatory.",
+      "url": "https://nomadit.co.uk/conference/easst2026/paper/101021"
+     },
+     {
+      "id": "vicsek-2026",
+      "data": "2026",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Sociologia delle aspettative, media",
+      "disc_en": "Sociology of expectations, media",
+      "autori": "Vicsek, L. et al.",
+      "titolo": "Disappointment or hype? Framing artificial intelligence in the US elite news media",
+      "sede": "Global Media and Communication",
+      "sintesi": "Analizza come la stampa d'élite statunitense racconta l'intelligenza artificiale fra hype e delusione, nella prospettiva della sociologia delle aspettative.",
+      "sintesi_en": "Analyses how US elite news media frame artificial intelligence between hype and disappointment, from a sociology of expectations perspective.",
+      "perche": "Un modello di analisi dei frame giornalistici trasferibile al quantum.",
+      "perche_en": "A framework for news framing analysis transferable to quantum.",
+      "url": "https://research-portal.uu.nl/en/publications/disappointment-or-hype-framing-artificial-intelligence-in-the-us-/"
+     },
+     {
+      "id": "bareis-2026",
+      "data": "2026",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Hype studies",
+      "disc_en": "Hype studies",
+      "autori": "Bareis, J.",
+      "titolo": "Ask Me Anything: How ChatGPT Got Hyped Into Being",
+      "sede": "International Journal of Communication, 20",
+      "sintesi": "Ricostruisce come l'hype attorno a ChatGPT sia stato prodotto fra siti aziendali, figure della Silicon Valley e stampa.",
+      "sintesi_en": "Reconstructs how the hype around ChatGPT was produced across company websites, Silicon Valley figures and the press.",
+      "perche": "Mostra il percorso dal laboratorio alla sfera pubblica che il quantum potrebbe ripetere.",
+      "perche_en": "Shows the path from lab to public sphere that quantum may repeat.",
+      "url": "https://ijoc.org/index.php/ijoc/article/download/23922/5204/106156?inline=1"
+     },
+     {
+      "id": "pollock-williams-2026",
+      "data": "2026",
+      "tema": "emergenti",
+      "tipo": "Libro",
+      "tipo_en": "Book",
+      "disc": "Hype studies, sociologia economica",
+      "disc_en": "Hype studies, economic sociology",
+      "autori": "Pollock, N., Williams, R.",
+      "titolo": "After Hype: The Business of Taming the Digital Economy",
+      "sede": "In uscita",
+      "sede_en": "Forthcoming",
+      "sintesi": "Sostiene che l'hype è passato dai margini al centro dell'economia digitale e che esiste un mercato organizzato per gestirlo.",
+      "sintesi_en": "Argues that hype has moved from the margins to the mainstream of the digital economy and that an organised market exists to manage it.",
+      "perche": "Le classifiche degli analisti di mercato entrano anche negli indicatori del quantum.",
+      "perche_en": "Market analysts' rankings also enter quantum indicators.",
+      "url": "https://www.business-school.ed.ac.uk/about/news/hype-not-noise-why-hype-studies"
+     }
+    ],
+    "schede": [
+     {
+      "id": "qkd-rete-coerente",
+      "a": "qkd",
+      "t": "Rete coerente multiutente",
+      "tipo": "Sperimentale",
+      "pr": true,
+      "inserita": "2026-12-14",
+      "cite": "Zhou, L. et al., «Long-distance coherent quantum communication network surpassing the repeaterless network capacity bound», Nature Photonics, 10 dicembre 2026.",
+      "rev": "Completata. Accettato il 19 ottobre 2026, versione di riferimento pubblicata il 10 dicembre.",
+      "res": "Riferimenti di frequenza locali e pairing dopo la misura consentono connessioni QKD parallele in una rete coerente. Gli autori riportano il superamento del limite di capacità di rete senza ripetitori e collegamenti fino a 442 km.",
+      "lim": "Verificati abstract e metadati editoriali indicizzati; testo integrale non accessibile. La distanza massima non va assimilata automaticamente alla lunghezza della fibra installata. Il risultato non dimostra quantum repeaters.",
+      "mat": "Avanzamento verso reti QKD multiutente. Prestazioni operative continuative e scalabilità del dispiegamento richiedono ulteriori evidenze. Valutazione provvisoria.",
+      "accesso": "Abstract e metadati editoriali",
+      "accesso_liv": 2,
+      "stab": 3,
+      "imm": 3,
+      "soglia": "superamento",
+      "lettura": "Il titolo mobilita un limite teorico superato e la scala della rete. È il caso in cui la promessa infrastrutturale (la rete quantistica) si appoggia su una prova peer-reviewed ma ancora di laboratorio: l'oggetto 'rete' è annunciato prima di essere stabilizzato sul campo.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Multi-user coherent network",
+      "rev_en": "Completed. Accepted 19 October 2026, version of record published 10 December.",
+      "res_en": "Local frequency references and post-measurement pairing allow parallel QKD links in a coherent network. The authors report surpassing the repeaterless network capacity bound, with links up to 442 km.",
+      "lim_en": "Abstract and indexed editorial metadata checked; full text not accessible. Maximum distance should not be read as installed fibre length. The result does not demonstrate quantum repeaters.",
+      "mat_en": "A step toward multi-user QKD networks. Continuous operation and deployment at scale need further evidence. Provisional assessment.",
+      "lettura_en": "The title mobilises a theoretical bound surpassed and the scale of the network. Here the infrastructural promise (the quantum network) rests on peer-reviewed but laboratory evidence: the 'network' object is announced before it is stabilised in the field."
+     },
+     {
+      "id": "qkd-twin-field-gaussiana",
+      "a": "qkd",
+      "t": "Twin-field con modulazione gaussiana",
+      "tipo": "Teorico",
+      "pr": false,
+      "inserita": "2026-12-14",
+      "cite": "Wu, M. et al., «Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States», arXiv:2612.09679, dicembre 2026.",
+      "rev": "Preprint; peer review non documentata nella fonte consultata.",
+      "res": "Proposta teorica che estende il vantaggio twin-field a stati coerenti con modulazione gaussiana. Le simulazioni superano il limite repeaterless oltre 300 km; viene formulata sicurezza composable contro collective attacks.",
+      "lim": "Consultato il manoscritto. Non è una dimostrazione sperimentale; l'analisi contro collective attacks non equivale a sicurezza verificata contro ogni attacco in un dispositivo reale.",
+      "mat": "Ampliamento dello spazio teorico dei protocolli; nessun aumento immediato della prontezza operativa.",
+      "accesso": "Manoscritto integrale",
+      "accesso_liv": 3,
+      "stab": 1,
+      "imm": 2,
+      "soglia": "superamento",
+      "lettura": "Il superamento del limite avviene in simulazione. La soglia diventa una risorsa discorsiva disponibile prima di qualsiasi dispositivo: un futuro tecnico formulato interamente sulla carta.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Twin-field with Gaussian modulation",
+      "rev_en": "Preprint; peer review not documented in the source consulted.",
+      "res_en": "A theoretical proposal extending the twin-field advantage to Gaussian-modulated coherent states. Simulations beat the repeaterless bound beyond 300 km; composable security against collective attacks is formulated.",
+      "lim_en": "Manuscript consulted. Not an experimental demonstration; security against collective attacks is not verified security against every attack on a real device.",
+      "mat_en": "Widens the theoretical space of protocols; no immediate gain in operational readiness.",
+      "lettura_en": "The bound is surpassed in simulation. The threshold becomes a discursive resource available before any device: a technical future written entirely on paper."
+     },
+     {
+      "id": "ftqc-kirigami",
+      "a": "ftqc",
+      "t": "Logica universale con decoding in tempo reale",
+      "tipo": "Sperimentale",
+      "pr": false,
+      "inserita": "2026-12-14",
+      "cite": "Brown, N. C. et al., «Real-time decoding of quantum kirigami for fast computation with a high-rate code», arXiv:2612.02257v1, depositato il 1° dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Dimostrazione integrata su Helios, processore a ioni intrappolati, con decoding GPU in tempo reale e codice qLDPC di Bring [[30,8,3]]. Il lavoro combina operazioni logiche, risorse non-Clifford e code surgery.",
+      "lim": "Consultati abstract e metadati arXiv. Il singolo codice a distanza 3 non dimostra da solo soppressione scalabile degli errori aumentando la distanza. Prestazioni su circuiti lunghi, overhead complessivo e generalizzazione richiedono valutazione ulteriore.",
+      "mat": "Progresso nell'integrazione fra controllo classico e calcolo logico. Non basta per concludere che sia disponibile FTQC su larga scala o vantaggio applicativo.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 2,
+      "imm": 3,
+      "soglia": "integrazione",
+      "lettura": "La 'computazione veloce' entra nel titolo di un preprint su un codice a distanza 3. L'integrazione fra hardware quantistico e GPU classiche diventa la prova di un percorso verso FTQC: la scalabilità viene tradotta in una questione di architettura, prima che di fisica.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Universal logic with real-time decoding",
+      "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+      "res_en": "Integrated demonstration on Helios, a trapped-ion processor, with real-time GPU decoding and the Bring [[30,8,3]] qLDPC code. The work combines logical operations, non-Clifford resources and code surgery.",
+      "lim_en": "arXiv abstract and metadata consulted. A single distance-3 code does not by itself show scalable error suppression as distance grows. Long circuits, overall overhead and generalisation need further assessment.",
+      "mat_en": "Progress in integrating classical control and logical computation. Not enough to conclude that large-scale FTQC or application advantage is available.",
+      "lettura_en": "'Fast computation' enters the title of a preprint on a distance-3 code. The integration of quantum hardware and classical GPUs becomes evidence of a path to FTQC: scalability is translated into a matter of architecture before physics."
+     },
+     {
+      "id": "sens-squeezing-meccanico",
+      "a": "sens",
+      "t": "Squeezing meccanico vicino al regime quantistico",
+      "tipo": "Sperimentale",
+      "pr": true,
+      "inserita": "2026-12-14",
+      "cite": "Lane, B. B. et al., «Conditional squeezing of a mechanical oscillator approaching the quantum regime», Nature Physics, 7 dicembre 2026.",
+      "rev": "Completata. Accettato il 15 ottobre 2026, versione di riferimento pubblicata il 7 dicembre.",
+      "res": "Un cantilever GaAs da 50 ng raggiunge un'incertezza minima pari a 1,07 ± 0,04 volte il valore di zero-point. Il protocollo di misura e filtraggio avvicina oscillatori macroscopici al quantum squeezing.",
+      "lim": "Consultati abstract e metadati editoriali; testo integrale ad accesso riservato. Gli autori descrivono conditional classical squeezing e precisano che il regime quantum-squeezed non è pienamente raggiunto.",
+      "mat": "Progresso sperimentale verso il regime quantistico. Non dimostra ancora un vantaggio operativo di quantum-enhanced sensing.",
+      "accesso": "Abstract e metadati editoriali",
+      "accesso_liv": 2,
+      "stab": 3,
+      "imm": 2,
+      "soglia": "avvicinamento",
+      "lettura": "Il caso più cauto: gli autori stessi dichiarano che la soglia non è raggiunta. La vicinanza al regime quantistico resta comunque un argomento spendibile per le aspettative sul sensing, ed è qui che conviene seguire la circolazione pubblica.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Mechanical squeezing near the quantum regime",
+      "rev_en": "Completed. Accepted 15 October 2026, version of record published 7 December.",
+      "res_en": "A 50 ng GaAs cantilever reaches a minimum uncertainty of 1.07 ± 0.04 times the zero-point value. The measurement and filtering protocol brings macroscopic oscillators close to quantum squeezing.",
+      "lim_en": "Abstract and editorial metadata consulted; full text paywalled. The authors describe conditional classical squeezing and state that the quantum-squeezed regime is not fully reached.",
+      "mat_en": "Experimental progress toward the quantum regime. Does not yet show an operational advantage for quantum-enhanced sensing.",
+      "lettura_en": "The most cautious case: the authors themselves state the threshold is not reached. Closeness to the quantum regime is still a usable argument for sensing expectations, which is why its public circulation is worth following."
+     }
+    ],
+    "documenti": [
+     {
+      "id": "eu-quantum-act",
+      "liv": "ue",
+      "paese": "EU",
+      "tipo": "proposta",
+      "data": "2026-11-25",
+      "titolo": "Proposta di regolamento Quantum Act, COM(2026) 965",
+      "titolo_en": "Proposal for a Regulation: Quantum Act, COM(2026) 965",
+      "ente": "Commissione europea",
+      "fondi": "Prevede un Sovereign Tech Equity Fund e progetti strategici transfrontalieri",
+      "fondi_en": "Lays the ground for a Sovereign Tech Equity Fund and cross-border Strategic Projects",
+      "sintesi": "Primo strumento legislativo europeo sulle tecnologie quantistiche. Coordina programmi nazionali ed europei tramite un Quantum Strategy Board, rafforza le catene di fornitura e accompagna la transizione alla crittografia post-quantistica. Ora è all'esame di Parlamento e Consiglio.",
+      "sintesi_en": "The first EU legislative instrument on quantum technologies. It coordinates national and EU programmes through a Quantum Strategy Board, strengthens supply chains and steers the transition to post-quantum cryptography. Now before Parliament and Council.",
+      "frame": [
+       "sovranità",
+       "competitività",
+       "sicurezza"
+      ],
+      "url": "https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act"
+     },
+     {
+      "id": "eu-12-stati",
+      "liv": "ue",
+      "paese": "EU",
+      "tipo": "dichiarazione",
+      "data": "2026-12-01",
+      "titolo": "«A common European quantum ambition»: nota di dodici Stati membri al Consiglio Competitività",
+      "titolo_en": "\"A common European quantum ambition\": note by twelve Member States to the Competitiveness Council",
+      "ente": "Consiglio dell'UE (Danimarca, Austria, Belgio, Cipro, Estonia, Francia, Finlandia, Ungheria, Italia, Lettonia, Slovacchia, Spagna)",
+      "fondi": "",
+      "sintesi": "Gli Stati firmatari accolgono la proposta di Quantum Act e chiedono che diventi il ponte fra eccellenza di laboratorio e scala industriale, con fonderie quantistiche e infrastrutture strategiche comuni.",
+      "sintesi_en": "The signatories welcome the Quantum Act proposal and ask that it bridge laboratory excellence and industrial scale, with quantum foundries and shared strategic infrastructure.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf"
+     },
+     {
+      "id": "eu-strategy-2025",
+      "liv": "ue",
+      "paese": "EU",
+      "tipo": "strategia",
+      "data": "2025-07-02",
+      "titolo": "Quantum Europe Strategy: Quantum Europe in a Changing World, COM(2025) 363",
+      "titolo_en": "Quantum Europe Strategy: Quantum Europe in a Changing World, COM(2025) 363",
+      "ente": "Commissione europea",
+      "fondi": "Richiama 11 miliardi di euro di investimenti pubblici europei già effettuati",
+      "fondi_en": "Refers to €11 billion of European public investment to date",
+      "fondi_eur": 11,
+      "sintesi": "Obiettivo: fare dell'Europa un leader globale entro il 2030. Cinque aree: ricerca e innovazione, infrastrutture, ecosistema, spazio e duale, competenze. Annuncia il Quantum Act e due Grand Challenge (calcolo fault-tolerant e PNT quantistico).",
+      "sintesi_en": "Goal: make Europe a global leader by 2030. Five areas: research and innovation, infrastructures, ecosystem, space and dual use, skills. Announces the Quantum Act and two Grand Challenges (fault-tolerant computing and quantum PNT).",
+      "frame": [
+       "leadership",
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://digital-strategy.ec.europa.eu/en/library/quantum-europe-strategy"
+     },
+     {
+      "id": "eu-eurohpc",
+      "liv": "ue",
+      "paese": "EU",
+      "tipo": "regolamento",
+      "data": "2025-12-09",
+      "titolo": "Modifica del regolamento EuroHPC per estenderlo alle tecnologie quantistiche",
+      "titolo_en": "Amendment of the EuroHPC Regulation extending it to quantum technologies",
+      "ente": "Consiglio dell'UE",
+      "fondi": "160 milioni di euro trasferiti da Horizon Europe (Cluster 4)",
+      "fondi_en": "€160 million transferred from Horizon Europe (Cluster 4)",
+      "sintesi": "Il Consiglio adotta l'orientamento generale che sposta la ricerca quantistica europea dentro l'impresa comune EuroHPC, che dal 2026 diventa la principale piattaforma attuativa.",
+      "sintesi_en": "The Council adopts the general approach moving EU quantum R&I into the EuroHPC Joint Undertaking, which becomes the main implementation platform from 2026.",
+      "frame": [
+       "infrastruttura"
+      ],
+      "url": "https://www.consilium.europa.eu/en/meetings/compet/2025/12/09"
+     },
+     {
+      "id": "it-strategia",
+      "liv": "naz",
+      "paese": "IT",
+      "tipo": "strategia",
+      "data": "2025-09-05",
+      "titolo": "Strategia italiana per le tecnologie quantistiche",
+      "titolo_en": "Italian Strategy for Quantum Technologies",
+      "ente": "MUR, MIMIT, Difesa, MAECI, ACN, DTD",
+      "fondi": "Nessuna dotazione dedicata indicata; secondo stime di settore servono circa 200 milioni l'anno",
+      "fondi_en": "No dedicated budget stated; sector estimates put the need at about €200 million a year",
+      "sintesi": "Adottata dal Comitato interministeriale per la transizione digitale e pubblicata il 5 settembre 2025. Quattro assi: sviluppo scientifico e industriale, ecosistema integrato, internazionalizzazione e sicurezza, governance.",
+      "sintesi_en": "Adopted by the Interministerial Committee for Digital Transition and published on 5 September 2025. Four pillars: scientific and industrial development, an integrated ecosystem, internationalisation and security, governance.",
+      "frame": [
+       "sovranità",
+       "sicurezza",
+       "competitività"
+      ],
+      "url": "https://www.mur.gov.it/it/strategia-italiana-le-tecnologie-quantistiche"
+     },
+     {
+      "id": "fr-maj-2026",
+      "liv": "naz",
+      "paese": "FR",
+      "tipo": "strategia",
+      "data": "2026-05-22",
+      "titolo": "Aggiornamento della Stratégie nationale quantique e nuovo impegno France 2030",
+      "titolo_en": "Update of the Stratégie nationale quantique and new France 2030 commitment",
+      "ente": "Governo francese",
+      "fondi": "1 miliardo di euro aggiuntivo 2026–2030; 1,7 miliardi pubblici complessivi",
+      "fondi_en": "€1 billion more for 2026–2030; €1.7 billion public in total",
+      "fondi_eur": 1.7,
+      "sintesi": "Cinque anni dopo il lancio, la Francia rilancia verso «l'ordinateur quantique universel souverain» e una filiera europea. Impegno pubblico-privato oltre 3 miliardi al 2030.",
+      "sintesi_en": "Five years after launch, France doubles down on a sovereign universal quantum computer and a European supply chain. Public-private commitment above €3 billion by 2030.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://www.info.gouv.fr/actualite/souverainete-technologique-la-france-investit-1-milliard-d-euros-supplementaire-dans-la-strategie-nationale-quantique"
+     },
+     {
+      "id": "fr-cour-comptes",
+      "liv": "naz",
+      "paese": "FR",
+      "tipo": "valutazione",
+      "data": "2026-07-01",
+      "titolo": "Cour des comptes, «Le soutien à l'informatique quantique: premier bilan et perspectives»",
+      "titolo_en": "Cour des comptes, \"Public support for quantum computing: first assessment and outlook\"",
+      "ente": "Cour des comptes",
+      "fondi": "",
+      "sintesi": "Primo bilancio pubblico della strategia francese: pilotaggio plurale, progetti lungo tutta la catena del valore, ruolo del privato nella formazione dottorale.",
+      "sintesi_en": "First public audit of the French strategy: plural steering, projects along the whole value chain, the role of private funding in doctoral training.",
+      "frame": [
+       "valutazione"
+      ],
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/304300.pdf"
+     },
+     {
+      "id": "de-roadmap",
+      "liv": "naz",
+      "paese": "DE",
+      "tipo": "roadmap",
+      "data": "2026-05-01",
+      "titolo": "Hightech Agenda Deutschland: Technologie-Roadmap Quantentechnologien",
+      "titolo_en": "High-Tech Agenda Germany: Quantum Technologies Technology Roadmap",
+      "ente": "BMFTR",
+      "fondi": "",
+      "sintesi": "Concretizza gli obiettivi della Hightech Agenda: almeno due computer quantistici con correzione d'errore di livello europeo entro il 2030, consorzi scienza-industria, centri di trasferimento, formazione.",
+      "sintesi_en": "Specifies the High-Tech Agenda goals: at least two error-corrected quantum computers at top European level by 2030, science-industry consortia, transfer centres, skills.",
+      "frame": [
+       "leadership",
+       "competitività"
+      ],
+      "url": "https://hightech-agenda-deutschland.de/fileadmin/Redaktion/Media_Kit/Leporellos/Leporello_Quantentechnologien_HTAD-Roadmaps.pdf"
+     },
+     {
+      "id": "de-handlungskonzept",
+      "liv": "naz",
+      "paese": "DE",
+      "tipo": "strategia",
+      "data": "2023-04-28",
+      "titolo": "Handlungskonzept Quantentechnologien der Bundesregierung",
+      "titolo_en": "Federal Government Action Concept on Quantum Technologies",
+      "ente": "Governo federale",
+      "fondi": "Quadro di finanziamento fino al 2026",
+      "fondi_en": "Funding framework through 2026",
+      "sintesi": "Il quadro federale che ha guidato i finanziamenti fino al 2026, con l'obiettivo di portare Germania ed Europa ai vertici e di formare personale qualificato.",
+      "sintesi_en": "The federal framework guiding funding to 2026, aiming to put Germany and Europe at the top and to build a skilled workforce.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://dserver.bundestag.de/btd/20/066/2006610.pdf"
+     },
+     {
+      "id": "uk-2bn",
+      "liv": "naz",
+      "paese": "GB",
+      "tipo": "programma",
+      "data": "2026-03-17",
+      "titolo": "Pacchetto fino a 2 miliardi di sterline e programma ProQure",
+      "titolo_en": "Up to £2 billion package and ProQure programme",
+      "ente": "Governo del Regno Unito, UKRI",
+      "fondi": "Fino a 2 miliardi di sterline (circa 2,3 miliardi di euro)",
+      "fondi_en": "Up to £2 billion (about €2.3 billion)",
+      "fondi_eur": 2.3,
+      "sintesi": "Programma di procurement pubblico per scalare il calcolo quantistico nazionale. A dicembre 140 milioni di sterline assegnati a undici aziende nella prima fase.",
+      "sintesi_en": "A public procurement programme to scale national quantum computing. In December £140 million went to eleven companies in phase one.",
+      "frame": [
+       "leadership",
+       "competitività"
+      ],
+      "url": "https://www.ukri.org/news/uk-leads-the-world-into-the-quantum-age/"
+     },
+     {
+      "id": "es-estrategia",
+      "liv": "naz",
+      "paese": "ES",
+      "tipo": "strategia",
+      "data": "2025-04-24",
+      "titolo": "Estrategia de Tecnologías Cuánticas de España 2025–2030",
+      "titolo_en": "Spain's Quantum Technologies Strategy 2025–2030",
+      "ente": "Ministero per la Trasformazione digitale; Ministero della Scienza",
+      "fondi": "Oltre 800 milioni di euro 2025–2030",
+      "fondi_en": "Over €800 million for 2025–2030",
+      "fondi_eur": 0.8,
+      "sintesi": "Prima strategia nazionale spagnola, presentata al Forum tecnologico OCSE di Madrid. Lega competitività nazionale e sovranità digitale europea.",
+      "sintesi_en": "Spain's first national strategy, launched at the OECD Global Technology Forum in Madrid. It links national competitiveness and European digital sovereignty.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2025/20250424-quantum-technologies-strategy.aspx"
+     },
+     {
+      "id": "dk-strategi",
+      "liv": "naz",
+      "paese": "DK",
+      "tipo": "strategia",
+      "data": "2023-09-01",
+      "titolo": "National Strategy for Quantum Technology 2023–2027",
+      "titolo_en": "National Strategy for Quantum Technology 2023–2027",
+      "ente": "Governo danese",
+      "fondi": "1 miliardo di corone (circa 0,13 miliardi di euro)",
+      "fondi_en": "DKK 1 billion (about €0.13 billion)",
+      "fondi_eur": 0.13,
+      "sintesi": "Doppio binario fra ricerca fondamentale e commercializzazione; prevede Quantum House Denmark come centro di prova nazionale e uno sviluppo sicuro e responsabile.",
+      "sintesi_en": "A dual track of basic research and commercialisation; sets up Quantum House Denmark as a national test centre and stresses secure, responsible development.",
+      "frame": [
+       "ricerca",
+       "responsabilità"
+      ],
+      "url": "https://nordforsk.org/node/1688"
+     },
+     {
+      "id": "fi-strategia",
+      "liv": "naz",
+      "paese": "FI",
+      "tipo": "strategia",
+      "data": "2025-04-24",
+      "titolo": "Strategia finlandese per le tecnologie quantistiche",
+      "titolo_en": "Finland's Quantum Technology Strategy",
+      "ente": "Governo finlandese",
+      "fondi": "",
+      "sintesi": "Otto interventi su formazione, infrastrutture e accesso dell'industria ai sistemi quantistici; la Finlandia punta su focalizzazione e agilità più che sugli aiuti di Stato.",
+      "sintesi_en": "Eight measures on education, infrastructure and industry access to quantum systems; Finland bets on focus and agility rather than state aid.",
+      "frame": [
+       "competitività"
+      ],
+      "url": "https://thequantuminsider.com/2025/04/25/finlands-quantum-strategy-published-outlines-eight-measures-to-strengthen-nations-leadership-position-in-quantum/"
+     },
+     {
+      "id": "nl-nonpaper",
+      "liv": "naz",
+      "paese": "NL",
+      "tipo": "posizione",
+      "data": "2026-04-17",
+      "titolo": "Non-paper dei Paesi Bassi: priorità per un Quantum Act ambizioso",
+      "titolo_en": "Dutch non-paper: priorities for an ambitious EU Quantum Act",
+      "ente": "Governo dei Paesi Bassi",
+      "fondi": "",
+      "sintesi": "Chiede di allineare finanziamenti nazionali, transfrontalieri ed europei, in particolare per start-up e scale-up.",
+      "sintesi_en": "Calls for aligning national, cross-border and EU funding, especially for start-ups and scale-ups.",
+      "frame": [
+       "competitività"
+      ],
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1249277.pdf"
+     },
+     {
+      "id": "us-eo",
+      "liv": "int",
+      "paese": "US",
+      "tipo": "ordine esecutivo",
+      "data": "2026-06-22",
+      "titolo": "Executive Order «Ushering in the Next Frontier of Quantum Innovation»",
+      "titolo_en": "Executive Order \"Ushering in the Next Frontier of Quantum Innovation\"",
+      "ente": "Casa Bianca",
+      "fondi": "",
+      "sintesi": "Ordina l'aggiornamento della National Quantum Strategy entro 180 giorni e avvia uno sforzo nazionale per il primo computer quantistico capace di aprire «l'era della scoperta scientifica quantistica».",
+      "sintesi_en": "Orders an update of the National Quantum Strategy within 180 days and launches a national effort for the first quantum computer able to open the era of quantum-enabled discovery.",
+      "frame": [
+       "leadership",
+       "sicurezza"
+      ],
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
+     },
+     {
+      "id": "us-nqi",
+      "liv": "int",
+      "paese": "US",
+      "tipo": "proposta",
+      "data": "2026-01-08",
+      "titolo": "National Quantum Initiative Reauthorization Act of 2026 (Senato)",
+      "titolo_en": "National Quantum Initiative Reauthorization Act of 2026 (Senate)",
+      "ente": "Senato degli Stati Uniti",
+      "fondi": "",
+      "sintesi": "Proposta bipartisan per rinnovare il quadro federale del 2018, con nuovi centri NIST sul sensing e forte enfasi su manifattura interna e competizione globale.",
+      "sintesi_en": "Bipartisan bill renewing the 2018 federal framework, with new NIST sensing centres and a strong focus on domestic manufacturing and global competition.",
+      "frame": [
+       "competitività",
+       "sicurezza"
+      ],
+      "url": "https://quantumcomputingreport.com/senators-introduce-bipartisan-national-quantum-initiative-reauthorization-act-of-2026/"
+     },
+     {
+      "id": "cn-fyp15",
+      "liv": "int",
+      "paese": "CN",
+      "tipo": "piano",
+      "data": "2026-03-12",
+      "titolo": "15° Piano quinquennale 2026–2030",
+      "titolo_en": "15th Five-Year Plan 2026–2030",
+      "ente": "Assemblea nazionale del popolo",
+      "fondi": "",
+      "sintesi": "Il quantum è la prima delle «industrie del futuro». Le risorse si spostano dalla ricerca universitaria al sostegno alla commercializzazione: appalti pubblici, sussidi alla manifattura, applicazioni.",
+      "sintesi_en": "Quantum ranks first among \"future industries\". Resources shift from university research to commercialisation: public procurement, manufacturing subsidies, deployments.",
+      "frame": [
+       "leadership",
+       "competitività"
+      ],
+      "url": "https://www.china-briefing.com/news/chinas-quantum-technology-15th-fyp-commercialization/"
+     },
+     {
+      "id": "eg-strategia",
+      "liv": "int",
+      "paese": "EG",
+      "tipo": "strategia",
+      "data": "2026-12-11",
+      "titolo": "National Quantum Technology Strategy 2027–2030",
+      "titolo_en": "National Quantum Technology Strategy 2027–2030",
+      "ente": "Ministero delle comunicazioni (MCIT), Egitto",
+      "fondi": "",
+      "sintesi": "Prima strategia egiziana: cinque pilastri, tredici iniziative, piattaforma ibrida quantistico-classica e nove progetti pilota entro il 2030, con preparazione alla crittografia post-quantistica.",
+      "sintesi_en": "Egypt's first strategy: five pillars, thirteen initiatives, a hybrid quantum-classical platform and nine pilots by 2030, with post-quantum cryptography readiness.",
+      "frame": [
+       "leadership",
+       "sicurezza"
+      ],
+      "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/"
+     },
+     {
+      "id": "oecd-rec",
+      "liv": "int",
+      "paese": "OECD",
+      "tipo": "raccomandazione",
+      "data": "2026-05-28",
+      "titolo": "Raccomandazione OCSE sulle tecnologie quantistiche",
+      "titolo_en": "OECD Recommendation on Quantum Technologies",
+      "ente": "Consiglio OCSE",
+      "fondi": "",
+      "sintesi": "Primo standard intergovernativo per lo sviluppo e l'uso responsabile delle tecnologie quantistiche.",
+      "sintesi_en": "The first intergovernmental standard for the responsible development and use of quantum technologies.",
+      "frame": [
+       "responsabilità"
+      ],
+      "url": "https://cigionlineorg.substack.com/p/why-quantum-governance-needs-more"
+     },
+     {
+      "id": "oecd-overview",
+      "liv": "int",
+      "paese": "OECD",
+      "tipo": "rapporto",
+      "data": "2026-01-15",
+      "titolo": "An overview of national strategies and policies for quantum technologies",
+      "titolo_en": "An overview of national strategies and policies for quantum technologies",
+      "ente": "OCSE",
+      "fondi": "Circa 55,7 miliardi di dollari di sostegno pubblico annunciato nel mondo dal 2013",
+      "fondi_en": "About USD 55.7 billion of public support announced worldwide since 2013",
+      "sintesi": "Al novembre 2025, 18 Paesi OCSE più l'Unione europea hanno adottato una strategia formale. Il rapporto confronta governance, strumenti e il bilanciamento fra apertura, competizione e sicurezza.",
+      "sintesi_en": "As of November 2025, 18 OECD countries plus the EU had adopted a formal strategy. The report compares governance, policy tools and the balance between openness, competition and security.",
+      "frame": [
+       "governance"
+      ],
+      "url": "https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html"
+     },
+     {
+      "id": "g7-kananaskis",
+      "liv": "int",
+      "paese": "G7",
+      "tipo": "dichiarazione",
+      "data": "2025-06-17",
+      "titolo": "Kananaskis Common Vision for the Future of Quantum Technologies",
+      "titolo_en": "Kananaskis Common Vision for the Future of Quantum Technologies",
+      "ente": "Leader del G7",
+      "fondi": "",
+      "sintesi": "Istituisce un gruppo di lavoro congiunto G7, bandi volontari comuni, dialoghi di policy e valutazioni degli impatti sociali verso applicazioni commerciali e di difesa.",
+      "sintesi_en": "Sets up a G7 joint working group, voluntary joint calls, policy dialogues and societal impact assessments as applications move toward commercial and defence use.",
+      "frame": [
+       "governance",
+       "sicurezza"
+      ],
+      "url": "https://g7.canada.ca/en/news-and-media/news/kananaskis-common-vision-for-the-future-of-quantum-technologies"
+     },
+     {
+      "id": "g7-banche",
+      "liv": "int",
+      "paese": "G7",
+      "tipo": "rapporto",
+      "data": "2026-05-11",
+      "titolo": "G7 Central Banks, «Preparing for Quantum Technologies: Key Considerations for Financial Sector Participants»",
+      "titolo_en": "G7 Central Banks, \"Preparing for Quantum Technologies: Key Considerations for Financial Sector Participants\"",
+      "ente": "Gruppo di lavoro G7 delle banche centrali (Banque de France, Bank of Canada)",
+      "fondi": "",
+      "sintesi": "Primo rapporto pubblico delle banche centrali del G7: il quantum diventa questione sistemica per la stabilità finanziaria, fra opportunità e rischi crittografici.",
+      "sintesi_en": "The first public report by G7 central banks: quantum becomes a systemic issue for financial stability, between opportunity and cryptographic risk.",
+      "frame": [
+       "sicurezza"
+      ],
+      "url": "https://www.banque-france.fr/en/press-release/g7-central-banks-publish-first-reference-report-quantum-technologies-and-their-implications"
+     }
+    ],
+    "notizie": [
+     {
+      "id": "n-quamcore",
+      "data": "2026-12-14",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "QuamCore raccoglie 34 milioni di dollari in un round Series A-1",
+      "t_en": "QuamCore raises $34 million in a Series A-1 round",
+      "fonte": "The Quantum Insider",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://thequantuminsider.com/news/",
+      "stab": 2,
+      "imm": 2,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-egitto",
+      "data": "2026-12-12",
+      "reg": "int",
+      "area": "politiche",
+      "temi": [
+       "act"
+      ],
+      "t": "L'Egitto pubblica la sua prima strategia nazionale quantistica 2027–2030",
+      "t_en": "Egypt publishes its first national quantum strategy 2027–2030",
+      "fonte": "Quantum Computing Report",
+      "frame": "leadership",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
+      "stab": 1,
+      "imm": 3,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-qutech",
+      "data": "2026-12-11",
+      "reg": "ue",
+      "area": "calcolo",
+      "temi": [
+       "ftqc"
+      ],
+      "t": "QuTech dimostra lo shuttling di spin fra registri separati in germanio",
+      "t_en": "QuTech demonstrates spin shuttling between separate registers in germanium",
+      "fonte": "Quantum Computing Report",
+      "frame": "soglia",
+      "attori": [
+       "università"
+      ],
+      "url": "https://quantumcomputingreport.com/news/",
+      "stab": 2,
+      "imm": 2,
+      "prova": "scientifica"
+     },
+     {
+      "id": "n-planqc",
+      "data": "2026-12-11",
+      "reg": "ue",
+      "area": "calcolo",
+      "temi": [
+       "ftqc",
+       "capitale"
+      ],
+      "t": "Planqc UK guida un progetto da 14 milioni di sterline sul calcolo fault-tolerant",
+      "t_en": "Planqc UK leads a £14m fault-tolerant computing project",
+      "fonte": "Quantum Zeitgeist",
+      "frame": "corsa",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://quantumzeitgeist.com/category/quantum-computing-news/",
+      "stab": 1,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-evidim",
+      "data": "2026-12-10",
+      "reg": "it",
+      "area": "politiche",
+      "temi": [
+       "act"
+      ],
+      "t": "Italia alla prova del Quantum Act: secondo un rapporto servono 200 milioni l'anno",
+      "t_en": "Italy facing the Quantum Act: a report says €200m a year is needed",
+      "fonte": "CorCom",
+      "frame": "ritardo",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/",
+      "stab": 1,
+      "imm": 1,
+      "prova": "stima"
+     },
+     {
+      "id": "n-google-mit",
+      "data": "2026-12-09",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "ftqc"
+      ],
+      "t": "Google installerà al MIT il suo primo computer quantistico on-premises",
+      "t_en": "Google to install its first on-premises quantum computer at MIT",
+      "fonte": "The CODEW",
+      "frame": "mercato",
+      "attori": [
+       "impresa",
+       "università"
+      ],
+      "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html",
+      "stab": 2,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-atom",
+      "data": "2026-12-08",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Atom Computing raccoglie 355 milioni di dollari con una valutazione di 5,9 miliardi",
+      "t_en": "Atom Computing raises $355m at a $5.9bn valuation",
+      "fonte": "qputer",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://www.qputer.com/",
+      "stab": 2,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-eeroq",
+      "data": "2026-12-08",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "ftqc"
+      ],
+      "t": "EeroQ annuncia il chip Maple Lake, «piattaforma per oltre 10.000 qubit futuri»",
+      "t_en": "EeroQ announces the Maple Lake chip, a \"platform for over 10,000 future qubits\"",
+      "fonte": "PR Newswire",
+      "frame": "promessa",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html",
+      "stab": 2,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-espresso",
+      "data": "2026-12-08",
+      "reg": "it",
+      "area": "politiche",
+      "temi": [
+       "act",
+       "capitale"
+      ],
+      "t": "L'Espresso: il quantum italiano è «un vetro di Murano», finiti i fondi PNRR",
+      "t_en": "L'Espresso: Italian quantum is \"Murano glass\" as recovery funds run out",
+      "fonte": "L'Espresso",
+      "frame": "ritardo",
+      "attori": [
+       "società civile"
+      ],
+      "url": "https://lespresso.it/c/opinioni/2026/12/8/innovazione-aziende-quantum-finanziamenti-ricerca-universita/66218",
+      "stab": 1,
+      "imm": 1,
+      "prova": "commento"
+     },
+     {
+      "id": "n-helios",
+      "data": "2026-12-05",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "ftqc"
+      ],
+      "t": "Le svolte del 2026: Quantinuum esegue un calcolo fault-tolerant su Helios con GPU NVIDIA",
+      "t_en": "2026 breakthroughs: Quantinuum runs a fault-tolerant computation on Helios with NVIDIA GPUs",
+      "fonte": "Interesting Engineering",
+      "frame": "soglia",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+      "stab": 2,
+      "imm": 3,
+      "prova": "scientifica"
+     },
+     {
+      "id": "n-12stati",
+      "data": "2026-12-03",
+      "reg": "ue",
+      "area": "politiche",
+      "temi": [
+       "act"
+      ],
+      "t": "Dodici Stati membri firmano una nota comune a sostegno del Quantum Act",
+      "t_en": "Twelve Member States sign a joint note backing the Quantum Act",
+      "fonte": "Consiglio dell'UE",
+      "frame": "sovranità",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf",
+      "stab": 1,
+      "imm": 3,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-grand-challenge",
+      "data": "2026-12-01",
+      "reg": "ue",
+      "area": "calcolo",
+      "temi": [
+       "ftqc",
+       "act"
+      ],
+      "t": "EuroHPC seleziona 16 start-up europee per la Quantum Computing Grand Challenge",
+      "t_en": "EuroHPC selects 16 European start-ups for the Quantum Computing Grand Challenge",
+      "fonte": "Quantum Computing Report",
+      "frame": "corsa",
+      "attori": [
+       "governo",
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/amp/",
+      "stab": 3,
+      "imm": 3,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-polimi",
+      "data": "2026-11-26",
+      "reg": "it",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Osservatorio del Politecnico di Milano: il quantum passa dalla ricerca agli ambienti produttivi",
+      "t_en": "Politecnico di Milano observatory: quantum moves from research to production settings",
+      "fonte": "CorCom",
+      "frame": "mercato",
+      "attori": [
+       "università"
+      ],
+      "url": "https://www.corrierecomunicazioni.it/digital-economy/quantum-accelera-la-corsa-alle-applicazioni-pratiche/",
+      "stab": 2,
+      "imm": 3,
+      "prova": "stima"
+     },
+     {
+      "id": "n-act",
+      "data": "2026-11-25",
+      "reg": "ue",
+      "area": "politiche",
+      "temi": [
+       "act",
+       "sicurezza"
+      ],
+      "t": "La Commissione propone il Quantum Act e un Sovereign Tech Equity Fund",
+      "t_en": "Commission proposes the Quantum Act and a Sovereign Tech Equity Fund",
+      "fonte": "The Quantum Insider",
+      "frame": "sovranità",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://thequantuminsider.com/2026/11/25/european-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund/",
+      "stab": 2,
+      "imm": 3,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-pasqal",
+      "data": "2026-11-24",
+      "reg": "ue",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza",
+       "ftqc"
+      ],
+      "t": "Pasqal coordina CoPaNA, progetto del Fondo europeo per la difesa sulla correzione d'errore",
+      "t_en": "Pasqal leads CoPaNA, a European Defence Fund project on error correction",
+      "fonte": "HPCwire",
+      "frame": "sicurezza",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://www.hpcwire.com/off-the-wire/pasqal-leads-eu-backed-project-on-quantum-error-correction/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "annuncio"
+     }
+    ]
+   },
+   "verifiche": [
+    {
+     "data": "2026-12-14",
+     "testo": "Avvio dal briefing dell'11 dicembre, controllo delle fonti delle quattro schede iniziali e recupero del riferimento FTQC del 1° dicembre. Prima codifica sociotecnica delle schede. La rilevazione della circolazione pubblica parte con l'aggiornamento del 18 dicembre. Nessuna conclusione generale di assenza di novità.",
+     "testo_en": "Started from the 11 December briefing, checked the sources of the four initial entries and recovered the 1 December FTQC reference. First sociotechnical coding of the entries. Tracking of public circulation starts with the 18 December update. No general claim that nothing else happened."
+    },
+    {
+     "data": "2026-12-14",
+     "testo": "Prima rilevazione di documenti istituzionali (22), notizie (15) e indicatori. Fonti consultate tramite pagine ufficiali e testate specializzate; alcune cifre di mercato provengono da fonti secondarie e sono segnalate come tali.",
+     "testo_en": "First collection of institutional documents (22), news items (15) and indicators. Sources consulted through official pages and specialist outlets; some market figures come from secondary sources and are flagged as such."
+    },
+    {
+     "data": "2026-12-15",
+     "testo": "Il briefing si apre con le pubblicazioni di sociologia, STS, etica e comunicazione sul quantum e sulle tecnologie emergenti (14 voci 2026). Le pubblicazioni di fisica e matematica restano in una sezione successiva. Per due articoli gli autori non sono indicati nelle fonti consultate.",
+     "testo_en": "The briefing now opens with sociology, STS, ethics and communication publications on quantum and emerging technologies (14 items, 2026). Physics and mathematics publications follow in a later section. For two articles authors are not listed in the sources consulted."
+    }
+   ],
+   "avvio": true
+  },
+  {
+   "data": "2026-12-18",
+   "voci": {
+    "sociali": [
+     {
+      "id": "scharlach-2026",
+      "data": "2026-11-24",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "STS, governance dell'IA",
+      "disc_en": "STS, AI governance",
+      "autori": "Scharlach, R., Reynolds, CJ, Kuznetsova, V., Hallinan, B., Katzenbach, C.",
+      "titolo": "The devil is in the details: The AI Act and the politics of value specification in European AI governance",
+      "sede": "Big Data & Society, 13(4)",
+      "sintesi": "Confronta l'AI Act con le dichiarazioni di policy europee di cinque imprese dell'intelligenza artificiale. Attori pubblici e privati richiamano gli stessi valori, ma divergono su che cosa significhino «miglioramento» e «autenticità» e su chi risponda di accuratezza e controllo.",
+      "sintesi_en": "Compares the AI Act with the EU policy statements of five AI companies. Public and private actors invoke the same values but diverge on what \"improvement\" and \"authenticity\" mean and on who answers for accuracy and control.",
+      "perche": "Il metodo si può trasferire al Quantum Act, dove la parola sovranità attende ancora una specificazione condivisa.",
+      "perche_en": "The method can be transferred to the Quantum Act, where the word sovereignty still awaits a shared specification.",
+      "url": "https://journals.sagepub.com/doi/10.1177/20539517261509270"
+     },
+     {
+      "id": "muller-stevens-2026",
+      "data": "2026-11-18",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "STS, studi sulla sicurezza",
+      "disc_en": "STS, security studies",
+      "autori": "Muller, L. P., Stevens, T.",
+      "titolo": "Contesting sociotechnical imaginaries: the technopolitics of artificial intelligence/cybersecurity convergence",
+      "sede": "Security Dialogue (advance article)",
+      "sintesi": "Ricostruisce, con documenti governativi e 37 interviste, come fra 2022 e 2024 il Regno Unito abbia legato intelligenza artificiale e cybersicurezza. Gli immaginari delle grandi imprese orientano la politica pubblica e restringono le visioni alternative del futuro.",
+      "sintesi_en": "Using government documents and 37 interviews, traces how the UK tied artificial intelligence to cybersecurity between 2022 and 2024. Corporate imaginaries steer public policy and narrow alternative visions of the future.",
+      "perche": "Segue un immaginario mentre si stabilizza nelle istituzioni, il passaggio che l'osservatorio studia per la crittografia post-quantistica.",
+      "perche_en": "It follows an imaginary as it stabilises within institutions, the passage the observatory studies for post-quantum cryptography.",
+      "url": "https://academic.oup.com/sd/advance-article/doi/10.1093/secdia/xhag013/9089986"
+     },
+     {
+      "id": "leo-liu-2026",
+      "data": "2026-11-07",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Immaginari sociotecnici",
+      "disc_en": "Sociotechnical imaginaries",
+      "autori": "Leo-Liu, J., Yang, Y., Gu, Q.",
+      "titolo": "Dreams of rebirth: revisiting China's AI imaginaries in the post-DeepSeek era",
+      "sede": "Big Data & Society, 13(4)",
+      "sintesi": "Trentatré interviste a esperti, 65 podcast e lavoro sul campo in quattro città mostrano un immaginario che gli autori chiamano «rebirthism»: la Silicon Valley perde la sua aura mentre l'innovazione nazionale ne acquista una nuova.",
+      "sintesi_en": "Thirty-three expert interviews, 65 podcasts and fieldwork in four cities reveal an imaginary the authors call \"rebirthism\": Silicon Valley loses its aura while domestic innovation gains a new one.",
+      "perche": "Aiuta a leggere il posto del quantum fra le industrie del futuro nel 15° Piano quinquennale cinese.",
+      "perche_en": "It helps read the place of quantum among the future industries of China's 15th Five-Year Plan.",
+      "url": "https://journals.sagepub.com/doi/10.1177/20539517261500657"
+     },
+     {
+      "id": "schmidt-arte-2026",
+      "data": "2026-10-28",
+      "tema": "quantum",
+      "tipo": "Preprint",
+      "tipo_en": "Preprint",
+      "disc": "Arte e tecnologia",
+      "disc_en": "Art and technology",
+      "autori": "Schmidt, A., Ok, O., Zeynioğlu, D. İ., Seskir, Z. C.",
+      "titolo": "Mapping Artistic Engagement with Quantum Technologies",
+      "sede": "arXiv:2610.37054",
+      "sintesi": "Classifica 281 opere realizzate fra il 2010 e l'agosto 2025, dall'ispirazione quantistica all'uso diretto dell'hardware. Il corpus cresce dopo il 2019 e pochi artisti ne producono una parte ampia.",
+      "sintesi_en": "Classifies 281 works made between 2010 and August 2025, from quantum inspiration to direct use of hardware. The corpus grows after 2019, with a few artists producing a large share.",
+      "perche": "L'arte è un luogo in cui il futuro quantistico prende forma pubblica fuori dai laboratori e dai ministeri.",
+      "perche_en": "Art is a place where the quantum future takes public form outside laboratories and ministries.",
+      "url": "https://arxiv.org/abs/2610.37054"
+     },
+     {
+      "id": "huizing-lemstra-2026",
+      "data": "2026-10-12",
+      "tema": "quantum",
+      "tipo": "Preprint",
+      "tipo_en": "Preprint",
+      "disc": "Governance",
+      "disc_en": "Governance",
+      "autori": "Huizing Lemstra, S. K., Propp, T. B.",
+      "titolo": "Foundations for a Lens of Quantum Governance",
+      "sede": "arXiv:2610.16939",
+      "sintesi": "Sostiene che il quantum incide sulla governance attraverso i suoi requisiti tecnici e infrastrutturali, che spostano rapporti di autorità e responsabilità già esistenti. Applica questa lente a cinque casi, dal calcolo al sensing duale.",
+      "sintesi_en": "Argues that quantum affects governance through its technical and infrastructural requirements, which shift existing relations of authority and accountability. Applies this lens to five cases, from computing to dual-use sensing.",
+      "perche": "Ridimensiona l'idea che il quantum richieda istituzioni del tutto nuove, presupposto frequente nelle strategie.",
+      "perche_en": "It tempers the idea that quantum needs entirely new institutions, a frequent assumption in strategies.",
+      "url": "https://arxiv.org/abs/2610.16939"
+     },
+     {
+      "id": "loffler-2026",
+      "data": "2026-08-21",
+      "tema": "quantum",
+      "tipo": "Preprint",
+      "tipo_en": "Preprint",
+      "disc": "Comunicazione della scienza",
+      "disc_en": "Science communication",
+      "autori": "Löffler, F., van Veenen, L., Karami, M. U., Cramer, J.",
+      "titolo": "Making Sense of Quantum Technology: Nuance and Comparison in Non-Expert Stakeholder Communication",
+      "sede": "arXiv:2608.20808",
+      "sintesi": "Dodici interviste semistrutturate a figure non esperte, fra cui decisori pubblici e giornalisti. Il quantum viene raccontato in termini socioeconomici e per confronto con altre tecnologie emergenti come l'intelligenza artificiale.",
+      "sintesi_en": "Twelve semi-structured interviews with non-expert stakeholders, including policymakers and journalists. Quantum is framed in socioeconomic terms and by comparison with other emerging technologies such as artificial intelligence.",
+      "perche": "Documenta la traduzione del quantum presso chi scrive le politiche e le notizie raccolte dall'osservatorio.",
+      "perche_en": "It documents how quantum is translated by those who write the policies and news the observatory collects.",
+      "url": "https://arxiv.org/abs/2608.20808"
+     },
+     {
+      "id": "rothe-2026",
+      "data": "2026-05-13",
+      "tema": "emergenti",
+      "tipo": "Capitolo",
+      "tipo_en": "Chapter",
+      "disc": "Immaginari sociotecnici, digital twin",
+      "disc_en": "Sociotechnical imaginaries, digital twins",
+      "autori": "Rothe, D.",
+      "titolo": "Tinkering With the Planet: The Contested Imaginaries of a Digital Twin Earth",
+      "sede": "In Becker, S., Fladvad, B. (a cura di), Contested Imaginaries of Future Technologies, Palgrave Macmillan, 163–188",
+      "sede_en": "In Becker, S., Fladvad, B. (eds), Contested Imaginaries of Future Technologies, Palgrave Macmillan, 163–188",
+      "sintesi": "Studia il progetto europeo di un gemello digitale della Terra, che unisce satelliti, modelli e intelligenza artificiale per prevedere i rischi ambientali. Si basa su osservazione di eventi, analisi del discorso di policy e 22 interviste.",
+      "sintesi_en": "Studies the European project of a digital twin of the Earth, combining satellites, models and artificial intelligence to predict environmental risk. Based on event observation, policy discourse analysis and 22 interviews.",
+      "perche": "Un altro caso europeo in cui un'infrastruttura esiste come visione contesa prima che come sistema in uso.",
+      "perche_en": "Another European case where an infrastructure exists as a contested vision before it exists as a working system.",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-11497-6_7"
+     },
+     {
+      "id": "jrc-media-2026",
+      "data": "2026",
+      "tema": "quantum",
+      "tipo": "Rapporto",
+      "tipo_en": "Report",
+      "disc": "Analisi dei media",
+      "disc_en": "Media analysis",
+      "autori": "Reitis-Münstermann, T., Damjanovski, A., Kotseva, B., Bergamini, M., Caielli, A., Kovacikova, K.",
+      "titolo": "Quantum Technologies: Comparative Analysis of Media Narratives and the Scientific Landscape",
+      "sede": "JRC ed European Science-Media Hub, JRC147828",
+      "sede_en": "JRC and European Science-Media Hub, JRC147828",
+      "sintesi": "Analizza 22.838 articoli di testate generaliste pubblicati fra dicembre 2024 e aprile 2026. L'attenzione si concentra sugli annunci delle imprese statunitensi e sull'hardware di calcolo, mentre crittografia post-quantistica, sensing e comunicazione, più vicini all'uso, restano poco coperti.",
+      "sintesi_en": "Analyses 22,838 mainstream articles published between December 2024 and April 2026. Attention clusters on US corporate announcements and computing hardware, while post-quantum cryptography, sensing and communication, closer to deployment, receive little coverage.",
+      "perche": "Conferma su larga scala che densità immaginativa e stabilizzazione sociotecnica seguono strade diverse.",
+      "perche_en": "It confirms on a large scale that imaginative density and sociotechnical stabilisation follow different paths.",
+      "url": "https://sciencemediahub.eu/files/live/sites/eprsStoaEsmh/files/2026/08/JRC147828_final%20v._ESMH-JRC_JRC147828_Quantum_final_pubsy.pdf"
+     },
+     {
+      "id": "suter-2026",
+      "data": "2026",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Comunicazione, analisi del discorso",
+      "disc_en": "Communication, discourse analysis",
+      "autori": "Suter, V., Ma, C., Pöhlmann, G.-M., Meckel, M.",
+      "titolo": "Narratives on quantum technologies: a cross-domain analysis of media, business, and policy discourses",
+      "sede": "Data & Policy, 8, e1",
+      "sintesi": "Applica topic modelling e analisi tematica ad articoli di stampa, 163 rapporti aziendali e 36 documenti governativi. Imprese e governi insistono su traguardi tecnici e competizione, spesso a spese di etica ed equità. Gli estremi utopici e distopici tipici dell'IA sono quasi assenti.",
+      "sintesi_en": "Applies topic modelling and thematic analysis to media articles, 163 business reports and 36 government documents. Companies and governments stress technical milestones and competition, often at the expense of ethics and equity. The utopian and dystopian extremes typical of AI are largely absent.",
+      "perche": "Offre un termine di confronto per i registri narrativi codificati nel toolkit.",
+      "perche_en": "It offers a benchmark for the narrative registers coded in the toolkit.",
+      "url": "https://www.cambridge.org/core/journals/data-and-policy/article/narratives-on-quantum-technologies-a-crossdomain-analysis-of-media-business-and-policy-discourses/EEA8FD7B3B30F6FDDF1564AEE2D82A2C"
+     }
+    ],
+    "schede": [
+     {
+      "id": "qkd-dimensione-chiave",
+      "a": "qkd",
+      "t": "Dimensione della chiave scelta dopo la rilevazione",
+      "tipo": "Teorico",
+      "pr": false,
+      "inserita": "2026-12-18",
+      "cite": "Chaturvedi, A. et al., «Decoupling physical and key dimensions in quantum key distribution», arXiv:2612.16702v1, depositato l'11 dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Un secondo passaggio di sifting separa la dimensione fisica dei fotoni da quella della chiave, che viene scelta dopo la rilevazione. Con parametri realistici di sistemi a quattro dimensioni gli autori stimano il 70% di chiave netta in più a parità di dati acquisiti.",
+      "lim": "Consultato l'abstract. Il guadagno è una stima su parametri realistici; l'abstract non riporta un esperimento dedicato.",
+      "mat": "Modifica di protocollo che secondo gli autori si può aggiungere ai sistemi decoy-state già installati. La verifica sul campo resta da fare.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 1,
+      "imm": 2,
+      "soglia": "superamento",
+      "lettura": "La promessa riguarda apparati che esistono già: il miglioramento passa dall'elaborazione dei dati e non chiede una nuova infrastruttura. È un futuro a bassa intensità, raro nel racconto pubblico della QKD.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Key dimension chosen after detection",
+      "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+      "res_en": "A second sifting step separates the physical dimension of the photons from that of the key, which is chosen after detection. With realistic parameters for four-dimensional systems the authors estimate 70% more net key from the same acquired data.",
+      "lim_en": "Abstract consulted. The gain is an estimate based on realistic parameters; the abstract reports no dedicated experiment.",
+      "mat_en": "A protocol change the authors say can be added to decoy-state systems already deployed. Field verification is still to come.",
+      "lettura_en": "The promise concerns devices that already exist: improvement comes through data processing and asks for no new infrastructure. It is a low-intensity future, rare in the public story of QKD."
+     },
+     {
+      "id": "ftqc-coherent-core",
+      "a": "ftqc",
+      "t": "Simulazione classica dei Quantum Echoes di Google",
+      "tipo": "Teorico",
+      "pr": false,
+      "inserita": "2026-12-18",
+      "cite": "Bermejo, P., Cerezo, M., «Coherent-core simulation of out-of-time-order correlators», arXiv:2612.17283v1, depositato l'11 dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Un metodo di simulazione classica calcola i correlatori usati da Google sul processore Willow, per circuiti a 40, 65 e 95 qubit. Gli autori riportano un rapporto segnale-rumore superiore a quello di Willow e chiedono di riconsiderare l'uso di questi correlatori come prova di vantaggio quantistico.",
+      "lim": "Consultati l'abstract e una sintesi giornalistica tecnica. Secondo quest'ultima il confronto a 65 qubit poggia su una proiezione e i risultati a 95 qubit dipendono dal riferimento scelto. Il lavoro non dimostra che ogni vantaggio quantistico sia riproducibile in modo classico.",
+      "mat": "Nessun effetto diretto sulla costruzione di macchine fault-tolerant. Il lavoro sposta il confine fra ciò che richiede un processore quantistico e ciò che non lo richiede.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 1,
+      "imm": 1,
+      "soglia": "superamento",
+      "lettura": "Una soglia annunciata nel 2025 torna in discussione. Il vantaggio quantistico appare qui come un esito provvisorio, che dipende da quanto bene sappiamo fare la stessa cosa con macchine ordinarie.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Classical simulation of Google's Quantum Echoes",
+      "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+      "res_en": "A classical simulation method computes the correlators Google used on its Willow processor, for circuits of 40, 65 and 95 qubits. The authors report a higher signal-to-noise ratio than Willow and call for a reassessment of these correlators as evidence of quantum advantage.",
+      "lim_en": "Abstract and a technical news summary consulted. According to the latter, the 65-qubit comparison rests on a projection and the 95-qubit results depend on the chosen reference. The work does not show that every quantum advantage can be reproduced classically.",
+      "mat_en": "No direct effect on building fault-tolerant machines. The work moves the boundary between what requires a quantum processor and what does not.",
+      "lettura_en": "A threshold announced in 2025 is reopened. Quantum advantage appears here as a provisional outcome, depending on how well the same task can be done with ordinary machines."
+     },
+     {
+      "id": "sens-molecola-singola",
+      "a": "sens",
+      "t": "Spin di singole molecole a temperatura ambiente",
+      "tipo": "Sperimentale",
+      "pr": false,
+      "inserita": "2026-12-18",
+      "cite": "Zolg, J. et al., «Single-Molecule Optical Spin Detection at Room Temperature», arXiv:2612.22258v1, depositato il 14 dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Una molecola organica progettata ad hoc consente controllo coerente e lettura ottica dello spin a temperatura ambiente, fino alla singola molecola. Gli autori riportano un contrasto fino al 25% e una stabilità con emivita di circa 191 giorni.",
+      "lim": "Consultati abstract e metadati arXiv. Il risultato riguarda il controllo dello spin; l'abstract non documenta un sensore completo né un confronto operativo con i centri NV del diamante. Parte degli autori è legata all'impresa NVision, che ne ha curato l'annuncio.",
+      "mat": "Nuova piattaforma di laboratorio per il sensing molecolare, senza criogenia. Le applicazioni indicate dall'impresa restano da dimostrare.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 2,
+      "imm": 2,
+      "soglia": "avvicinamento",
+      "lettura": "La temperatura ambiente avvicina il laboratorio alla vita ordinaria. Nell'abstract il futuro resta contenuto; nella comunicazione dell'impresa la stessa molecola entra già nella navigazione senza satelliti e nell'ispezione dei semiconduttori.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Single-molecule spins at room temperature",
+      "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+      "res_en": "A purpose-designed organic molecule allows coherent control and optical readout of spin at room temperature, down to the single molecule. The authors report contrast of up to 25% and stability with a half-life of about 191 days.",
+      "lim_en": "arXiv abstract and metadata consulted. The result concerns spin control; the abstract documents neither a complete sensor nor an operational comparison with diamond NV centres. Some authors are linked to the company NVision, which publicised the result.",
+      "mat_en": "A new laboratory platform for molecular sensing without cryogenics. The applications named by the company remain to be shown.",
+      "lettura_en": "Room temperature brings the laboratory closer to ordinary life. In the abstract the future is contained; in the company's communication the same molecule already enters satellite-free navigation and semiconductor inspection."
+     }
+    ],
+    "documenti": [
+     {
+      "id": "it-mimit-report",
+      "liv": "naz",
+      "paese": "IT",
+      "tipo": "rapporto",
+      "data": "2026-11-25",
+      "titolo": "Ecosistema industriale italiano delle tecnologie quantistiche: aggiornamento 2026",
+      "titolo_en": "Italian industrial ecosystem for quantum technologies: 2026 update",
+      "ente": "MIMIT, con l'Osservatorio Quantum Computing & Communication del Politecnico di Milano",
+      "fondi": "Rileva 228,9 milioni di euro del MUR nel 2021-2024",
+      "fondi_en": "Records €228.9 million from the research ministry in 2021-2024",
+      "sintesi": "Consultazione di 55 soggetti e censimento di 22 imprese native con sede in Italia. Segnala forniture lente, carenza di profili ingegneristici ibridi e un vuoto di finanziamento fra prototipo e prodotto.",
+      "sintesi_en": "A consultation of 55 stakeholders and a count of 22 quantum-native companies based in Italy. It reports slow supplies, a shortage of hybrid engineering profiles and a funding gap between prototype and product.",
+      "frame": [
+       "competitività",
+       "valutazione"
+      ],
+      "url": "https://www.mimit.gov.it/images/stories/documenti/allegati/2026_Report_Quantum.pdf"
+     },
+     {
+      "id": "nl-strategie",
+      "liv": "naz",
+      "paese": "NL",
+      "tipo": "strategia",
+      "data": "2026-10-05",
+      "titolo": "Rijksbrede Quantumstrategie: strategia quantistica dell'intero governo",
+      "titolo_en": "Rijksbrede Quantumstrategie: government-wide Quantum Strategy",
+      "ente": "Governo dei Paesi Bassi (coordinamento del Ministero degli Affari economici e del Clima)",
+      "fondi": "Nessun nuovo programma finanziato; richiama 614,9 milioni di euro già assegnati a Quantum Delta NL",
+      "fondi_en": "No newly funded programme; refers to €614.9 million already allocated to Quantum Delta NL",
+      "sintesi": "Fissa al 2035 la leadership tecnologica e una minore dipendenza da fornitori esterni all'Unione. Chiede alle amministrazioni piani di migrazione alla crittografia post-quantistica entro il 2027 e, per gli usi ad alto rischio, il completamento entro il 2030.",
+      "sintesi_en": "Sets 2035 as the date for technological leadership and lower dependence on non-EU suppliers. Asks public bodies for post-quantum migration plans by 2027 and completion by 2030 for high-risk uses.",
+      "frame": [
+       "leadership",
+       "sovranità",
+       "sicurezza"
+      ],
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D48409"
+     },
+     {
+      "id": "us-bis-export",
+      "liv": "int",
+      "paese": "US",
+      "tipo": "regolamento",
+      "data": "2026-12-15",
+      "titolo": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (interim final rule)",
+      "titolo_en": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (interim final rule)",
+      "ente": "Bureau of Industry and Security, Dipartimento del Commercio",
+      "fondi": "",
+      "sintesi": "Introduce un obbligo di licenza mondiale per grandi sistemi di refrigerazione a elio, software per chip criogenici e componenti ottici ultrastabili, oltre a una tecnologia per semiconduttori. In vigore dal 15 dicembre, con commenti aperti fino al 16 febbraio 2027.",
+      "sintesi_en": "Introduces a worldwide licence requirement for large helium refrigeration systems, cryogenic chip design software and ultra-stable optical components, plus one semiconductor technology. In force since 15 December, with comments open until 16 February 2027.",
+      "frame": [
+       "sicurezza"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+     }
+    ],
+    "notizie": [
+     {
+      "id": "n-jpmorgan",
+      "data": "2026-12-17",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "JPMorgan punta a completare il passaggio alla crittografia post-quantistica entro luglio 2027",
+      "t_en": "JPMorgan aims to complete its move to post-quantum encryption by July 2027",
+      "fonte": "Reuters, via Yahoo Finance",
+      "frame": "sicurezza",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html",
+      "stab": 1,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-orca",
+      "data": "2026-12-17",
+      "reg": "ue",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "La britannica ORCA Computing raccoglie 32 milioni di sterline per i suoi acceleratori fotonici",
+      "t_en": "UK firm ORCA Computing raises £32m for its photonic accelerators",
+      "fonte": "Quantum Computing Report",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+      "stab": 2,
+      "imm": 2,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-cosmo-skymed",
+      "data": "2026-12-17",
+      "reg": "it",
+      "area": "calcolo",
+      "temi": [
+       "vantaggio"
+      ],
+      "t": "Università di Milano e ASI provano un algoritmo ibrido quantistico per pianificare i satelliti COSMO-SkyMed",
+      "t_en": "University of Milan and the Italian Space Agency test a hybrid quantum algorithm to schedule COSMO-SkyMed satellites",
+      "fonte": "MeteoWeb",
+      "frame": "soglia",
+      "attori": [
+       "università",
+       "governo"
+      ],
+      "url": "https://www.meteoweb.eu/2026/12/computer-quantistici-nello-spazio-cosi-lalgoritmo-italiano-batte-la-nasa/1002016704/",
+      "stab": 3,
+      "imm": 3,
+      "prova": "scientifica"
+     },
+     {
+      "id": "n-qphox",
+      "data": "2026-12-16",
+      "reg": "ue",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "QphoX raccoglie 25 milioni di euro per collegare processori quantistici con la fibra ottica",
+      "t_en": "QphoX raises €25m to link quantum processors over optical fibre",
+      "fonte": "Quantum Computing Report",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
+      "stab": 2,
+      "imm": 2,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-quantumct",
+      "data": "2026-12-16",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Il consorzio pubblico-privato QuantumCT compra da D-Wave un computer quantistico a 17 qubit per 15 milioni di dollari",
+      "t_en": "Public-private partnership QuantumCT buys a 17-qubit quantum computer from D-Wave for $15m",
+      "fonte": "Quantum Computing Report",
+      "frame": "mercato",
+      "attori": [
+       "università",
+       "governo",
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-bis",
+      "data": "2026-12-16",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Gli Stati Uniti impongono licenze di esportazione mondiali su refrigerazione, software e ottica per il quantum",
+      "t_en": "The US imposes worldwide export licences on refrigeration, software and optics for quantum",
+      "fonte": "Quantum Computing Report",
+      "frame": "sicurezza",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
+      "stab": 4,
+      "imm": 2,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-ibm",
+      "data": "2026-12-15",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale",
+       "ftqc"
+      ],
+      "t": "IBM prevede 30 miliardi di dollari l'anno di ricavi dal quantum entro un decennio",
+      "t_en": "IBM projects $30bn a year in quantum revenue within a decade",
+      "fonte": "DCD",
+      "frame": "promessa",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+      "stab": 1,
+      "imm": 3,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-telia",
+      "data": "2026-12-15",
+      "reg": "ue",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Telia, Nokia e QMill provano una cifratura ibrida su una stazione 5G commerciale in Finlandia",
+      "t_en": "Telia, Nokia and QMill test hybrid encryption on a commercial 5G base station in Finland",
+      "fonte": "Quantum Computing Report",
+      "frame": "sicurezza",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
+      "stab": 2,
+      "imm": 2,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-c12",
+      "data": "2026-12-14",
+      "reg": "ue",
+      "area": "calcolo",
+      "temi": [
+       "ftqc"
+      ],
+      "t": "C12 lascia il programma francese PROQCIMA: i suoi tempi non coincidono con le scadenze dello Stato",
+      "t_en": "C12 leaves the French PROQCIMA programme: its timeline does not match the state's deadlines",
+      "fonte": "Quantum Computing Report",
+      "frame": "ritardo",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
+      "stab": 2,
+      "imm": 1,
+      "prova": "annuncio"
+     },
+     {
+      "id": "n-mimit-bando",
+      "data": "2026-12-14",
+      "reg": "it",
+      "area": "politiche",
+      "temi": [
+       "act",
+       "capitale"
+      ],
+      "t": "Primo bando MIMIT da 20 milioni per il quantum: il decreto è all'esame della Corte dei conti",
+      "t_en": "First €20m quantum call by the Italian industry ministry: the decree is before the Court of Audit",
+      "fonte": "Osservatorio Recovery Plan",
+      "frame": "ritardo",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://www.osservatoriorecovery.it/tecnologie-quantistiche-dal-fondo-sviluppo-e-coesione-20-milioni-per-il-primo-bando-mimit-dopo-il-pnrr-servirebbe-un-piano-da-un-miliardo/",
+      "stab": 2,
+      "imm": 1,
+      "prova": "istituzionale"
+     },
+     {
+      "id": "n-echoes",
+      "data": "2026-12-12",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "vantaggio"
+      ],
+      "t": "Due ricercatori riproducono su CPU ordinarie il test dei «Quantum Echoes» di Google",
+      "t_en": "Two researchers reproduce Google's \"Quantum Echoes\" benchmark on ordinary CPUs",
+      "fonte": "Quantum Computing Report",
+      "frame": "cautela",
+      "attori": [
+       "università"
+      ],
+      "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+      "stab": 2,
+      "imm": 1,
+      "prova": "scientifica"
+     },
+     {
+      "id": "n-crunchbase",
+      "data": "2026-12-10",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Crunchbase: alle start-up del calcolo quantistico 6,5 miliardi di dollari nel 2026, contro i 4,1 del 2025",
+      "t_en": "Crunchbase: quantum computing start-ups raise $6.5bn in 2026, against $4.1bn in 2025",
+      "fonte": "InfoMoney",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "stima"
+     }
+    ]
+   },
+   "verifiche": [
+    {
+     "data": "2026-12-18",
+     "testo": "Scienze sociali: nove nuove voci, in parte uscite nei mesi scorsi e recuperate ora; aggiornata la sede di Karami e Cramer. Per due articoli di Big Data & Society sono stati letti abstract riportati da un indice bibliografico, perché il sito dell'editore non era accessibile. Fisica: tre preprint letti in abstract; le pagine di Nature non erano consultabili. Rivisti i due preprint già in elenco, ancora alla versione 1, e avviata la ricerca di riprese pubbliche. Politiche: controllati gli atti del Consiglio sul Quantum Act; la pagina dell'Osservatorio legislativo del Parlamento non era accessibile, quindi commissione e relatore non sono verificati. L'aggiornamento della strategia statunitense scade il 19 dicembre e non è comparso nelle ricerche svolte. Notizie: dodici nuove voci, quasi tutte da testate di settore. La copertura è parziale e non consente conclusioni su ciò che non compare.",
+     "testo_en": "Social sciences: nine new items, some published in recent months and recovered now; venue of Karami and Cramer updated. For two Big Data & Society articles, abstracts were read through a bibliographic index because the publisher's site was not accessible. Physics: three preprints read in abstract; Nature pages could not be consulted. The two preprints already listed were reviewed, both still at version 1, and the search for public circulation began. Policy: Council documents on the Quantum Act checked; the Parliament's Legislative Observatory page was not accessible, so committee and rapporteur are unverified. The update of the US strategy is due on 19 December and did not appear in the searches made. News: twelve new items, almost all from specialist outlets. Coverage is partial and supports no conclusion about what does not appear."
+    }
+   ]
+  }
+ ],
+ "visti": {
+  "sociali": [
+   "alauzen-2026",
+   "barea-2026",
+   "bareis-2026",
+   "csiro-2026",
+   "duale-2026",
+   "huizing-lemstra-2026",
+   "jlia-2026",
+   "jrc-media-2026",
+   "karami-cramer-2026",
+   "lane-2026",
+   "leo-liu-2026",
+   "loffler-2026",
+   "mccrea-2026",
+   "meinsma-2026",
+   "muller-stevens-2026",
+   "pollock-williams-2026",
+   "resqt-2026",
+   "rothe-2026",
+   "scharlach-2026",
+   "schmidt-arte-2026",
+   "skoff-2026",
+   "suter-2026",
+   "vicsek-2026"
+  ],
+  "schede": [
+   "ftqc-coherent-core",
+   "ftqc-kirigami",
+   "qkd-dimensione-chiave",
+   "qkd-rete-coerente",
+   "qkd-twin-field-gaussiana",
+   "sens-molecola-singola",
+   "sens-squeezing-meccanico"
+  ],
+  "documenti": [
+   "cn-fyp15",
+   "de-handlungskonzept",
+   "de-roadmap",
+   "dk-strategi",
+   "eg-strategia",
+   "es-estrategia",
+   "eu-12-stati",
+   "eu-eurohpc",
+   "eu-quantum-act",
+   "eu-strategy-2025",
+   "fi-strategia",
+   "fr-cour-comptes",
+   "fr-maj-2026",
+   "g7-banche",
+   "g7-kananaskis",
+   "it-mimit-report",
+   "it-strategia",
+   "nl-nonpaper",
+   "nl-strategie",
+   "oecd-overview",
+   "oecd-rec",
+   "uk-2bn",
+   "us-bis-export",
+   "us-eo",
+   "us-nqi"
+  ],
+  "notizie": [
+   "n-12stati",
+   "n-act",
+   "n-atom",
+   "n-bis",
+   "n-c12",
+   "n-cosmo-skymed",
+   "n-crunchbase",
+   "n-echoes",
+   "n-eeroq",
+   "n-egitto",
+   "n-espresso",
+   "n-evidim",
+   "n-google-mit",
+   "n-grand-challenge",
+   "n-helios",
+   "n-ibm",
+   "n-jpmorgan",
+   "n-mimit-bando",
+   "n-orca",
+   "n-pasqal",
+   "n-planqc",
+   "n-polimi",
+   "n-qphox",
+   "n-quamcore",
+   "n-quantumct",
+   "n-qutech",
+   "n-telia"
+  ]
+ }
+}

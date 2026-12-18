@@ -1,0 +1,71 @@
+{
+ "nome": "Suania Acampa",
+ "ruolo": "Professoressa associata di Sociologia generale (GSPS-05/A), Università Telematica Pegaso",
+ "ruolo_en": "Associate Professor of General Sociology (GSPS-05/A), Pegaso Online University",
+ "bio": "Sono una sociologa digitale e studio le tecnologie sia come oggetti di ricerca sia come strumenti per farla. Lavoro all'incrocio fra metodi digitali e scienze sociali computazionali, dentro la cornice degli studi sociali su scienza e tecnologia (STS). Al centro del mio lavoro c'è il modo in cui le tecnologie emergenti, in particolare l'intelligenza artificiale e le tecnologie quantistiche, vengono immaginate e raccontate prima di stabilizzarsi.\n\nSono stata ricercatrice post-doc all'Università di Napoli Federico II, dove ho condotto il progetto «Tales of the Future», e ricercatrice all'Istituto Nazionale di Fisica Nucleare. Ho svolto periodi di ricerca come visiting all'Università della Svizzera italiana (USI) e all'Universidad Complutense de Madrid.\n\nFra i riconoscimenti ricevuti ci sono il Seal of Excellence di Horizon Europe, l'AIS Young Scholars Award, lo Young Polis Award e il Premio Antonio Preto dell'Autorità per le garanzie nelle comunicazioni (AGCOM).\n\nHo ideato l'osservatorio e ne curo la direzione scientifica.",
+ "bio_en": "I am a digital sociologist and I study technologies both as objects of research and as tools for doing it. My work sits at the intersection of digital methods and computational social science, within the framework of science and technology studies (STS). At its core is how emerging technologies, artificial intelligence and quantum technologies above all, are imagined and narrated before they stabilise.\n\nI was a postdoctoral researcher at the University of Naples Federico II, where I led the project “Tales of the Future”, and a researcher at the Italian National Institute for Nuclear Physics. I have held visiting research positions at USI Università della Svizzera italiana and at the Complutense University of Madrid.\n\nMy awards include the Horizon Europe Seal of Excellence, the AIS Young Scholars Award, the Young Polis Award and the Antonio Preto Prize of the Italian Communications Regulatory Authority (AGCOM).\n\nI conceived the observatory and lead it scientifically.",
+ "affiliazioni": [
+  "Università Telematica Pegaso",
+  "Southern Centre for Digital Transformation, Università di Napoli Federico II",
+  "Università di Napoli Parthenope"
+ ],
+ "contatti": {
+  "email": "suania.acampa@unipegaso.it",
+  "orcid": "",
+  "scholar": "",
+  "linkedin": "https://www.linkedin.com/in/suania-acampa/",
+  "researchgate": "https://www.researchgate.net/profile/Suania-Acampa",
+  "web": ""
+ },
+ "lavori": [
+  {
+   "t": "Definitions of artificial intelligence and quantum technologies: A comparative thematic analysis of the strategic documents of 29 European countries",
+   "coautori": "con Biagio Aragona",
+   "coautori_en": "with Biagio Aragona",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "sede": "Futures, 175, 103722 (2026)",
+   "stato": "pubblicato",
+   "stato_en": "published",
+   "url": "https://doi.org/10.1016/j.futures.2025.103722"
+  },
+  {
+   "t": "Tecnologie emergenti e ricerca sociale. Prospettive teoriche e pratiche metodologiche",
+   "t_en": "Tecnologie emergenti e ricerca sociale [Emerging technologies and social research. Theoretical perspectives and methodological practices]",
+   "coautori": "curato con Enrica Amaturo, Biagio Aragona e Francesco Amato",
+   "coautori_en": "edited with Enrica Amaturo, Biagio Aragona and Francesco Amato",
+   "tipo": "Volume curato",
+   "tipo_en": "Edited volume",
+   "sede": "FrancoAngeli, open access",
+   "stato": "pubblicato",
+   "stato_en": "published",
+   "url": "https://series.francoangeli.it/index.php/oa/catalog/view/1679/2322/9244"
+  },
+  {
+   "t": "Sociological Perspectives on Quantum Futures: The Making of Emerging Technologies",
+   "tipo": "Monografia",
+   "tipo_en": "Monograph",
+   "sede": "Routledge",
+   "stato": "in preparazione",
+   "stato_en": "in preparation"
+  },
+  {
+   "t": "Humanistic AI and Quantum Sovereignty: National Imaginaries and Future Visions in Italian Technology Narratives",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "sede": "Society Register",
+   "stato": "in corso di stampa",
+   "stato_en": "in press"
+  },
+  {
+   "t": "Plurality, Connectivity, and the Fourth Helix: Narrating AI and Quantum Technologies in the Digital Public Sphere",
+   "coautori": "con Biagio Aragona",
+   "coautori_en": "with Biagio Aragona",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "sede": "",
+   "stato": "in preparazione",
+   "stato_en": "in preparation"
+  }
+ ]
+}

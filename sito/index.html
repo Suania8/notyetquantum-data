@@ -521,7 +521,6 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 .pub b{font-weight:500;font-size:17px}
 .pub small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
 .ab-links{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 0}.ab-links a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}.ab-links a:hover{border-color:var(--sky)}
-.cf{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.cf label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--soft)}.cf .full{grid-column:1/-1}.cf input,.cf textarea{font:inherit;font-size:16px;color:var(--ink);background:rgba(5,15,31,.6);border:1px solid var(--line);border-radius:8px;padding:10px 12px}.cf input:focus,.cf textarea:focus{outline:2px solid var(--sky);outline-offset:1px}.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.cf-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.cf-send{background:var(--pink);border-color:var(--pink);font-weight:600;padding:0 22px}#cf-msg{font-size:14px;color:var(--soft)}@media(max-width:860px){.cf{grid-template-columns:1fr}}
 @media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.pub{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="page" id="p-about" data-p="about" hidden>
@@ -535,15 +534,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <div class="panel" style="grid-column:1/-1"><h3 id="ab-n"></h3><div class="r" id="ab-r"></div><div id="ab-b"></div><p class="ab-links" id="ab-c"></p></div>
 <div class="panel" style="grid-column:1/-1"><h3><span class="it">Lavori sul quantum, usciti e in uscita</span><span class="en">Quantum work, published and forthcoming</span></h3><div class="pubs" id="ab-p"></div></div>
 <div class="panel" style="grid-column:1/-1" id="contatti"><h3><span class="it">Scrivici</span><span class="en">Get in touch</span></h3>
-<p style="color:var(--soft);margin:10px 0 0"><span class="it">Per segnalazioni, collaborazioni o domande sull'osservatorio. Rispondiamo da <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span><span class="en">For tips, collaborations or questions about the observatory. We reply from <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span></p>
-<form id="cf" class="cf" novalidate>
-<label><span class="it">Nome</span><span class="en">Name</span><input name="nome" required maxlength="120" autocomplete="name"></label>
-<label><span class="it">Email</span><span class="en">Email</span><input name="email" type="email" required maxlength="200" autocomplete="email"></label>
-<label class="full"><span class="it">Oggetto</span><span class="en">Subject</span><input name="oggetto" maxlength="200"></label>
-<label class="full"><span class="it">Messaggio</span><span class="en">Message</span><textarea name="messaggio" required rows="6" maxlength="5000"></textarea></label>
-<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-<div class="full cf-row"><button type="submit" class="chip cf-send"><span class="it">Invia</span><span class="en">Send</span></button><span id="cf-msg" role="status" aria-live="polite"></span></div>
-</form></div>
+<p style="color:var(--soft);margin:10px 0 0"><span class="it">Per segnalazioni, collaborazioni o domande sull'osservatorio scrivi a <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span><span class="en">For tips, collaborations or questions about the observatory, write to <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span></p></div>
 </div>
 </div>
 <div class="band"></div>
@@ -854,28 +845,34 @@ $('ab-p').innerHTML=AB.lavori.map(w=>`<div class="pub"><div><b>${w.url?`<a href=
 }
 
 
-document.getElementById('cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=$('cf-msg'),fd=new FormData(f);
-if(!f.nome.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())||!f.messaggio.value.trim()){m.textContent=L('Compila nome, email valida e messaggio.','Please fill in name, a valid email and a message.');return}
-const b=f.querySelector('button');b.disabled=true;m.textContent=L('Invio in corso…','Sending…');
-const mailto=()=>{const sub=encodeURIComponent(f.oggetto.value||'Not Yet'),body=encodeURIComponent(f.messaggio.value+'\n\n'+f.nome.value+' <'+f.email.value+'>');m.innerHTML=L('Invio automatico non disponibile. <a href="mailto:info@notyetquantum.eu?subject='+sub+'&body='+body+'">Apri il messaggio nella tua posta</a>.','Automatic sending is unavailable. <a href="mailto:info@notyetquantum.eu?subject='+sub+'&body='+body+'">Open the message in your email</a>.')};
-try{const r=await fetch('contact.php',{method:'POST',body:fd});const j=await r.json();if(j.ok){f.reset();m.textContent=L('Grazie, messaggio inviato.','Thank you, your message has been sent.')}else mailto()}catch(_){mailto()}finally{b.disabled=false}});
 /* router + lang */
 const PAGES=['home','policy','data','news','briefing','toolkit','approach','about'];
 const R={home,policy,data,news,briefing,toolkit,approach,about};
 let ready=false;
+const RT={en:{home:'/',policy:'/policy/',data:'/data/',news:'/news/',briefing:'/briefing/',toolkit:'/toolkit/',approach:'/why-sociology/',about:'/initiative/'},it:{home:'/it/',policy:'/it/politiche/',data:'/it/dati/',news:'/it/notizie/',briefing:'/it/briefing/',toolkit:'/it/toolkit/',approach:'/it/perche-la-sociologia/',about:'/it/iniziativa/'}};
+const where=()=>{const p=location.pathname.replace(/index\.html$/,'');for(const l in RT)for(const k in RT[l])if(RT[l][k]===p)return{l,k};return null};
+const PATHMODE=/notyetquantum\.eu$/.test(location.hostname)&&!!where();
+document.querySelectorAll('a[href^="#"]').forEach(a=>{const k=a.getAttribute('href').slice(1);if(PAGES.includes(k))a.dataset.k=k});
+if(PATHMODE){LANG=where().l;const h=(location.hash||'').slice(1);if(PAGES.includes(h))history.replaceState(null,'',RT[LANG][h])}
+function cur(){if(PATHMODE){const w=where();return w?w.k:'home'}const p=(location.hash||'#home').slice(1);return PAGES.includes(p)?p:'home'}
+function links(){if(PATHMODE)document.querySelectorAll('a[data-k]').forEach(a=>a.setAttribute('href',RT[LANG][a.dataset.k]))}
+function ttl(p){const TT={home:'',policy:L('Politiche quantistiche','Quantum policy'),data:L('Dati','Data'),news:L('Notizie','News'),briefing:L('Briefing scientifico','Science briefing'),toolkit:'Toolkit',approach:L('Perché la sociologia','Why sociology'),about:L("L'iniziativa",'The initiative')};document.title=(TT[p]?TT[p]+' · ':'')+'Not Yet · '+L('Osservatorio sociotecnico sui futuri quantistici','Sociotechnical Observatory on Quantum Futures')}
 function route(){
-let p=(location.hash||'#home').slice(1);if(!PAGES.includes(p))p='home';
+const p=cur();
 document.querySelectorAll('.page').forEach(s=>s.hidden=s.dataset.p!==p);
-document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.k===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 if(ready)R[p]();
-const TT={home:'',policy:L('Politiche quantistiche','Quantum policy'),data:L('Dati','Data'),news:L('Notizie','News'),briefing:L('Briefing scientifico','Science briefing'),toolkit:'Toolkit',approach:L('Perché la sociologia','Why sociology'),about:L("L'iniziativa",'The initiative')};document.title=(TT[p]?TT[p]+' · ':'')+'Not Yet · '+L('Osservatorio sociotecnico sui futuri quantistici','Sociotechnical Observatory on Quantum Futures');
+ttl(p);
 scrollTo(0,0);
 }
 function setLang(l){LANG=l;document.documentElement.classList.toggle('en',l==='en');document.documentElement.lang=l;$('lang').textContent=l==='en'?'IT':'EN';$('lang').setAttribute('aria-label',l==='en'?'Passa all\'italiano':'Switch to English');AREE.sens=L('Sensing e metrologia','Sensing and metrology');try{localStorage.setItem('ny-lang2',l)}catch(e){}
+links();
 $('f-u').textContent=ready?L('Ultimo aggiornamento: ','Last update: ')+fd(D.aggiornato,{day:'numeric',month:'long',year:'numeric'}):'';
-if(ready){document.querySelectorAll('.anim').forEach(a=>a.classList.remove('in'));const p=(location.hash||'#home').slice(1);R[PAGES.includes(p)?p:'home']()}}
-$('lang').addEventListener('click',()=>setLang(LANG==='en'?'it':'en'));
-addEventListener('hashchange',route);
+if(ready){document.querySelectorAll('.anim').forEach(a=>a.classList.remove('in'));R[cur()]()}}
+$('lang').addEventListener('click',()=>{const k=cur(),l=LANG==='en'?'it':'en';if(PATHMODE)history.pushState(null,'',RT[l][k]);setLang(l);ttl(k)});
+document.addEventListener('click',e=>{if(!PATHMODE)return;const a=e.target.closest('a[data-k]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();const u=RT[LANG][a.dataset.k];if(u!==location.pathname)history.pushState(null,'',u);route()});
+addEventListener('popstate',()=>{if(!PATHMODE)return;const w=where();if(w&&w.l!==LANG)setLang(w.l);route()});
+addEventListener('hashchange',()=>{if(!PATHMODE)route()});
 setLang(LANG);route();
 const GH='https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/';const loc=f=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});const get=f=>{const c=new AbortController();const t=setTimeout(()=>c.abort(),6000);return fetch(GH+f+'?t='+Date.now(),{signal:c.signal}).then(r=>{clearTimeout(t);if(!r.ok)throw new Error(f);return r.json()}).catch(()=>loc(f))};
 Promise.all(['data.json','policy.json','news.json','indicators.json','about.json'].map(get)).then(([a,b,c,d,e])=>{D=a;POL=b;NEWS=c;IND=d;AB=e;ready=true;setLang(LANG);approach()}).catch(()=>{$('home-w').innerHTML=`<p class="empty">${L('Non è stato possibile caricare i dati. Ricarica la pagina.','Could not load data. Please reload.')}</p>`});
