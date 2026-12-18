@@ -1,12 +1,102 @@
 {
- "aggiornato": "2026-12-14",
- "prossimo": "2026-12-18",
+ "aggiornato": "2026-12-18",
+ "prossimo": "2026-12-25",
  "aree": {
   "qkd": "QKD",
   "ftqc": "NISQ → FTQC",
   "sens": "Sensing e metrologia"
  },
  "schede": [
+  {
+   "id": "qkd-dimensione-chiave",
+   "a": "qkd",
+   "t": "Dimensione della chiave scelta dopo la rilevazione",
+   "tipo": "Teorico",
+   "pr": false,
+   "inserita": "2026-12-18",
+   "cite": "Chaturvedi, A. et al., «Decoupling physical and key dimensions in quantum key distribution», arXiv:2612.16702v1, depositato l'11 dicembre 2026.",
+   "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+   "res": "Un secondo passaggio di sifting separa la dimensione fisica dei fotoni da quella della chiave, che viene scelta dopo la rilevazione. Con parametri realistici di sistemi a quattro dimensioni gli autori stimano il 70% di chiave netta in più a parità di dati acquisiti.",
+   "lim": "Consultato l'abstract. Il guadagno è una stima su parametri realistici; l'abstract non riporta un esperimento dedicato.",
+   "mat": "Modifica di protocollo che secondo gli autori si può aggiungere ai sistemi decoy-state già installati. La verifica sul campo resta da fare.",
+   "accesso": "Abstract e metadati arXiv",
+   "accesso_liv": 1,
+   "stab": 1,
+   "imm": 2,
+   "soglia": "superamento",
+   "lettura": "La promessa riguarda apparati che esistono già: il miglioramento passa dall'elaborazione dei dati e non chiede una nuova infrastruttura. È un futuro a bassa intensità, raro nel racconto pubblico della QKD.",
+   "circ": {
+    "istituzionale": null,
+    "stampa": null,
+    "strategici": null
+   },
+   "t_en": "Key dimension chosen after detection",
+   "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+   "res_en": "A second sifting step separates the physical dimension of the photons from that of the key, which is chosen after detection. With realistic parameters for four-dimensional systems the authors estimate 70% more net key from the same acquired data.",
+   "lim_en": "Abstract consulted. The gain is an estimate based on realistic parameters; the abstract reports no dedicated experiment.",
+   "mat_en": "A protocol change the authors say can be added to decoy-state systems already deployed. Field verification is still to come.",
+   "lettura_en": "The promise concerns devices that already exist: improvement comes through data processing and asks for no new infrastructure. It is a low-intensity future, rare in the public story of QKD."
+  },
+  {
+   "id": "ftqc-coherent-core",
+   "a": "ftqc",
+   "t": "Simulazione classica dei Quantum Echoes di Google",
+   "tipo": "Teorico",
+   "pr": false,
+   "inserita": "2026-12-18",
+   "cite": "Bermejo, P., Cerezo, M., «Coherent-core simulation of out-of-time-order correlators», arXiv:2612.17283v1, depositato l'11 dicembre 2026.",
+   "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+   "res": "Un metodo di simulazione classica calcola i correlatori usati da Google sul processore Willow, per circuiti a 40, 65 e 95 qubit. Gli autori riportano un rapporto segnale-rumore superiore a quello di Willow e chiedono di riconsiderare l'uso di questi correlatori come prova di vantaggio quantistico.",
+   "lim": "Consultati l'abstract e una sintesi giornalistica tecnica. Secondo quest'ultima il confronto a 65 qubit poggia su una proiezione e i risultati a 95 qubit dipendono dal riferimento scelto. Il lavoro non dimostra che ogni vantaggio quantistico sia riproducibile in modo classico.",
+   "mat": "Nessun effetto diretto sulla costruzione di macchine fault-tolerant. Il lavoro sposta il confine fra ciò che richiede un processore quantistico e ciò che non lo richiede.",
+   "accesso": "Abstract e metadati arXiv",
+   "accesso_liv": 1,
+   "stab": 1,
+   "imm": 1,
+   "soglia": "superamento",
+   "lettura": "Una soglia annunciata nel 2025 torna in discussione. Il vantaggio quantistico appare qui come un esito provvisorio, che dipende da quanto bene sappiamo fare la stessa cosa con macchine ordinarie.",
+   "circ": {
+    "istituzionale": null,
+    "stampa": null,
+    "strategici": null
+   },
+   "t_en": "Classical simulation of Google's Quantum Echoes",
+   "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+   "res_en": "A classical simulation method computes the correlators Google used on its Willow processor, for circuits of 40, 65 and 95 qubits. The authors report a higher signal-to-noise ratio than Willow and call for a reassessment of these correlators as evidence of quantum advantage.",
+   "lim_en": "Abstract and a technical news summary consulted. According to the latter, the 65-qubit comparison rests on a projection and the 95-qubit results depend on the chosen reference. The work does not show that every quantum advantage can be reproduced classically.",
+   "mat_en": "No direct effect on building fault-tolerant machines. The work moves the boundary between what requires a quantum processor and what does not.",
+   "lettura_en": "A threshold announced in 2025 is reopened. Quantum advantage appears here as a provisional outcome, depending on how well the same task can be done with ordinary machines."
+  },
+  {
+   "id": "sens-molecola-singola",
+   "a": "sens",
+   "t": "Spin di singole molecole a temperatura ambiente",
+   "tipo": "Sperimentale",
+   "pr": false,
+   "inserita": "2026-12-18",
+   "cite": "Zolg, J. et al., «Single-Molecule Optical Spin Detection at Room Temperature», arXiv:2612.22258v1, depositato il 14 dicembre 2026.",
+   "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+   "res": "Una molecola organica progettata ad hoc consente controllo coerente e lettura ottica dello spin a temperatura ambiente, fino alla singola molecola. Gli autori riportano un contrasto fino al 25% e una stabilità con emivita di circa 191 giorni.",
+   "lim": "Consultati abstract e metadati arXiv. Il risultato riguarda il controllo dello spin; l'abstract non documenta un sensore completo né un confronto operativo con i centri NV del diamante. Parte degli autori è legata all'impresa NVision, che ne ha curato l'annuncio.",
+   "mat": "Nuova piattaforma di laboratorio per il sensing molecolare, senza criogenia. Le applicazioni indicate dall'impresa restano da dimostrare.",
+   "accesso": "Abstract e metadati arXiv",
+   "accesso_liv": 1,
+   "stab": 2,
+   "imm": 2,
+   "soglia": "avvicinamento",
+   "lettura": "La temperatura ambiente avvicina il laboratorio alla vita ordinaria. Nell'abstract il futuro resta contenuto; nella comunicazione dell'impresa la stessa molecola entra già nella navigazione senza satelliti e nell'ispezione dei semiconduttori.",
+   "circ": {
+    "istituzionale": null,
+    "stampa": null,
+    "strategici": null
+   },
+   "t_en": "Single-molecule spins at room temperature",
+   "rev_en": "Preprint; no peer-reviewed publication listed in the record consulted.",
+   "res_en": "A purpose-designed organic molecule allows coherent control and optical readout of spin at room temperature, down to the single molecule. The authors report contrast of up to 25% and stability with a half-life of about 191 days.",
+   "lim_en": "arXiv abstract and metadata consulted. The result concerns spin control; the abstract documents neither a complete sensor nor an operational comparison with diamond NV centres. Some authors are linked to the company NVision, which publicised the result.",
+   "mat_en": "A new laboratory platform for molecular sensing without cryogenics. The applications named by the company remain to be shown.",
+   "lettura_en": "Room temperature brings the laboratory closer to ordinary life. In the abstract the future is contained; in the company's communication the same molecule already enters satellite-free navigation and semiconductor inspection."
+  },
   {
    "id": "qkd-rete-coerente",
    "a": "qkd",
@@ -84,7 +174,7 @@
    "stab": 2,
    "imm": 3,
    "soglia": "integrazione",
-   "lettura": "La 'computazione veloce' entra nel titolo di un preprint su un codice a distanza 3. L'integrazione fra hardware quantistico e GPU classiche diventa la prova di un percorso verso FTQC: la scalabilità viene tradotta in una questione di architettura, prima che di fisica.",
+   "lettura": "La 'computazione veloce' entra nel titolo di un preprint su un codice a distanza 3. L'integrazione fra hardware quantistico e GPU classiche diventa la prova di un percorso verso FTQC: la scalabilità viene tradotta in una questione di architettura, prima che di fisica. Nella comunicazione di Quantinuum il risultato è collegato ad Apollo, il sistema fault-tolerant promesso per il 2029.",
    "circ": {
     "istituzionale": null,
     "stampa": null,
@@ -95,7 +185,7 @@
    "res_en": "Integrated demonstration on Helios, a trapped-ion processor, with real-time GPU decoding and the Bring [[30,8,3]] qLDPC code. The work combines logical operations, non-Clifford resources and code surgery.",
    "lim_en": "arXiv abstract and metadata consulted. A single distance-3 code does not by itself show scalable error suppression as distance grows. Long circuits, overall overhead and generalisation need further assessment.",
    "mat_en": "Progress in integrating classical control and logical computation. Not enough to conclude that large-scale FTQC or application advantage is available.",
-   "lettura_en": "'Fast computation' enters the title of a preprint on a distance-3 code. The integration of quantum hardware and classical GPUs becomes evidence of a path to FTQC: scalability is translated into a matter of architecture before physics."
+   "lettura_en": "'Fast computation' enters the title of a preprint on a distance-3 code. The integration of quantum hardware and classical GPUs becomes evidence of a path to FTQC: scalability is translated into a matter of architecture before physics. In Quantinuum's communication the result is linked to Apollo, the fault-tolerant system promised for 2029."
   },
   {
    "id": "sens-squeezing-meccanico",
@@ -114,7 +204,7 @@
    "stab": 3,
    "imm": 2,
    "soglia": "avvicinamento",
-   "lettura": "Il caso più cauto: gli autori stessi dichiarano che la soglia non è raggiunta. La vicinanza al regime quantistico resta comunque un argomento spendibile per le aspettative sul sensing, ed è qui che conviene seguire la circolazione pubblica.",
+   "lettura": "Il caso più cauto: gli autori stessi dichiarano che la soglia non è raggiunta. La vicinanza al regime quantistico resta comunque un argomento spendibile per le aspettative sul sensing, ed è qui che conviene seguire la circolazione pubblica. Nella divulgazione l'oggetto diventa il più grande portato vicino allo stato quantistico e il discorso si sposta sulla natura quantistica della gravità.",
    "circ": {
     "istituzionale": null,
     "stampa": null,
@@ -125,7 +215,7 @@
    "res_en": "A 50 ng GaAs cantilever reaches a minimum uncertainty of 1.07 ± 0.04 times the zero-point value. The measurement and filtering protocol brings macroscopic oscillators close to quantum squeezing.",
    "lim_en": "Abstract and editorial metadata consulted; full text paywalled. The authors describe conditional classical squeezing and state that the quantum-squeezed regime is not fully reached.",
    "mat_en": "Experimental progress toward the quantum regime. Does not yet show an operational advantage for quantum-enhanced sensing.",
-   "lettura_en": "The most cautious case: the authors themselves state the threshold is not reached. Closeness to the quantum regime is still a usable argument for sensing expectations, which is why its public circulation is worth following."
+   "lettura_en": "The most cautious case: the authors themselves state the threshold is not reached. Closeness to the quantum regime is still a usable argument for sensing expectations, which is why its public circulation is worth following. In popular coverage the object becomes the largest yet brought close to a quantum state, and the discussion moves to the quantum nature of gravity."
   }
  ],
  "storico": [
@@ -160,6 +250,46 @@
    "nota": "Progresso fisico; vantaggio applicativo non dimostrato. Posizione iniziale: stabilizzazione 3, densità immaginativa 2.",
    "evento_en": "Entry",
    "nota_en": "Physical progress; application advantage not shown. Initial position: stabilisation 3, imaginative density 2."
+  },
+  {
+   "data": "2026-12-18",
+   "id": "qkd-dimensione-chiave",
+   "evento": "Inserimento",
+   "nota": "Nuova scheda da preprint dell'11-14 dicembre. Posizione iniziale: stabilizzazione 1, densità immaginativa 2.",
+   "evento_en": "Entry",
+   "nota_en": "New entry from a preprint of 11-14 December. Initial position: stabilisation 1, imaginative density 2."
+  },
+  {
+   "data": "2026-12-18",
+   "id": "ftqc-coherent-core",
+   "evento": "Inserimento",
+   "nota": "Nuova scheda da preprint dell'11-14 dicembre. Posizione iniziale: stabilizzazione 1, densità immaginativa 1.",
+   "evento_en": "Entry",
+   "nota_en": "New entry from a preprint of 11-14 December. Initial position: stabilisation 1, imaginative density 1."
+  },
+  {
+   "data": "2026-12-18",
+   "id": "sens-molecola-singola",
+   "evento": "Inserimento",
+   "nota": "Nuova scheda da preprint dell'11-14 dicembre. Posizione iniziale: stabilizzazione 2, densità immaginativa 2.",
+   "evento_en": "Entry",
+   "nota_en": "New entry from a preprint of 11-14 December. Initial position: stabilisation 2, imaginative density 2."
+  },
+  {
+   "data": "2026-12-18",
+   "id": "ftqc-kirigami",
+   "evento": "Circolazione pubblica",
+   "nota": "Ripresa del 2 dicembre sul blog di Quantinuum e su Quantum Computing Report. Resta un preprint alla versione 1. Codifica invariata.",
+   "evento_en": "Public circulation",
+   "nota_en": "Picked up on 2 December by the Quantinuum blog and Quantum Computing Report. Still a version 1 preprint. Coding unchanged."
+  },
+  {
+   "data": "2026-12-18",
+   "id": "sens-squeezing-meccanico",
+   "evento": "Circolazione pubblica",
+   "nota": "Ripresa dal 7 dicembre su ScienceDaily e altre testate divulgative. La cautela sulla soglia resta presente nel testo di ScienceDaily. Codifica invariata.",
+   "evento_en": "Public circulation",
+   "nota_en": "Picked up from 7 December by ScienceDaily and other popular outlets. Caution about the threshold remains in the ScienceDaily text. Coding unchanged."
   }
  ],
  "verifiche": [
@@ -177,9 +307,169 @@
    "data": "2026-12-15",
    "testo": "Il briefing si apre con le pubblicazioni di sociologia, STS, etica e comunicazione sul quantum e sulle tecnologie emergenti (14 voci 2026). Le pubblicazioni di fisica e matematica restano in una sezione successiva. Per due articoli gli autori non sono indicati nelle fonti consultate.",
    "testo_en": "The briefing now opens with sociology, STS, ethics and communication publications on quantum and emerging technologies (14 items, 2026). Physics and mathematics publications follow in a later section. For two articles authors are not listed in the sources consulted."
+  },
+  {
+   "data": "2026-12-18",
+   "testo": "Scienze sociali: nove nuove voci, in parte uscite nei mesi scorsi e recuperate ora; aggiornata la sede di Karami e Cramer. Per due articoli di Big Data & Society sono stati letti abstract riportati da un indice bibliografico, perché il sito dell'editore non era accessibile. Fisica: tre preprint letti in abstract; le pagine di Nature non erano consultabili. Rivisti i due preprint già in elenco, ancora alla versione 1, e avviata la ricerca di riprese pubbliche. Politiche: controllati gli atti del Consiglio sul Quantum Act; la pagina dell'Osservatorio legislativo del Parlamento non era accessibile, quindi commissione e relatore non sono verificati. L'aggiornamento della strategia statunitense scade il 19 dicembre e non è comparso nelle ricerche svolte. Notizie: dodici nuove voci, quasi tutte da testate di settore. La copertura è parziale e non consente conclusioni su ciò che non compare.",
+   "testo_en": "Social sciences: nine new items, some published in recent months and recovered now; venue of Karami and Cramer updated. For two Big Data & Society articles, abstracts were read through a bibliographic index because the publisher's site was not accessible. Physics: three preprints read in abstract; Nature pages could not be consulted. The two preprints already listed were reviewed, both still at version 1, and the search for public circulation began. Policy: Council documents on the Quantum Act checked; the Parliament's Legislative Observatory page was not accessible, so committee and rapporteur are unverified. The update of the US strategy is due on 19 December and did not appear in the searches made. News: twelve new items, almost all from specialist outlets. Coverage is partial and supports no conclusion about what does not appear."
   }
  ],
  "sociali": [
+  {
+   "id": "scharlach-2026",
+   "data": "2026-11-24",
+   "tema": "emergenti",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "disc": "STS, governance dell'IA",
+   "disc_en": "STS, AI governance",
+   "autori": "Scharlach, R., Reynolds, CJ, Kuznetsova, V., Hallinan, B., Katzenbach, C.",
+   "titolo": "The devil is in the details: The AI Act and the politics of value specification in European AI governance",
+   "sede": "Big Data & Society, 13(4)",
+   "sintesi": "Confronta l'AI Act con le dichiarazioni di policy europee di cinque imprese dell'intelligenza artificiale. Attori pubblici e privati richiamano gli stessi valori, ma divergono su che cosa significhino «miglioramento» e «autenticità» e su chi risponda di accuratezza e controllo.",
+   "sintesi_en": "Compares the AI Act with the EU policy statements of five AI companies. Public and private actors invoke the same values but diverge on what \"improvement\" and \"authenticity\" mean and on who answers for accuracy and control.",
+   "perche": "Il metodo si può trasferire al Quantum Act, dove la parola sovranità attende ancora una specificazione condivisa.",
+   "perche_en": "The method can be transferred to the Quantum Act, where the word sovereignty still awaits a shared specification.",
+   "url": "https://journals.sagepub.com/doi/10.1177/20539517261509270"
+  },
+  {
+   "id": "muller-stevens-2026",
+   "data": "2026-11-18",
+   "tema": "emergenti",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "disc": "STS, studi sulla sicurezza",
+   "disc_en": "STS, security studies",
+   "autori": "Muller, L. P., Stevens, T.",
+   "titolo": "Contesting sociotechnical imaginaries: the technopolitics of artificial intelligence/cybersecurity convergence",
+   "sede": "Security Dialogue (advance article)",
+   "sintesi": "Ricostruisce, con documenti governativi e 37 interviste, come fra 2022 e 2024 il Regno Unito abbia legato intelligenza artificiale e cybersicurezza. Gli immaginari delle grandi imprese orientano la politica pubblica e restringono le visioni alternative del futuro.",
+   "sintesi_en": "Using government documents and 37 interviews, traces how the UK tied artificial intelligence to cybersecurity between 2022 and 2024. Corporate imaginaries steer public policy and narrow alternative visions of the future.",
+   "perche": "Segue un immaginario mentre si stabilizza nelle istituzioni, il passaggio che l'osservatorio studia per la crittografia post-quantistica.",
+   "perche_en": "It follows an imaginary as it stabilises within institutions, the passage the observatory studies for post-quantum cryptography.",
+   "url": "https://academic.oup.com/sd/advance-article/doi/10.1093/secdia/xhag013/9089986"
+  },
+  {
+   "id": "leo-liu-2026",
+   "data": "2026-11-07",
+   "tema": "emergenti",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "disc": "Immaginari sociotecnici",
+   "disc_en": "Sociotechnical imaginaries",
+   "autori": "Leo-Liu, J., Yang, Y., Gu, Q.",
+   "titolo": "Dreams of rebirth: revisiting China's AI imaginaries in the post-DeepSeek era",
+   "sede": "Big Data & Society, 13(4)",
+   "sintesi": "Trentatré interviste a esperti, 65 podcast e lavoro sul campo in quattro città mostrano un immaginario che gli autori chiamano «rebirthism»: la Silicon Valley perde la sua aura mentre l'innovazione nazionale ne acquista una nuova.",
+   "sintesi_en": "Thirty-three expert interviews, 65 podcasts and fieldwork in four cities reveal an imaginary the authors call \"rebirthism\": Silicon Valley loses its aura while domestic innovation gains a new one.",
+   "perche": "Aiuta a leggere il posto del quantum fra le industrie del futuro nel 15° Piano quinquennale cinese.",
+   "perche_en": "It helps read the place of quantum among the future industries of China's 15th Five-Year Plan.",
+   "url": "https://journals.sagepub.com/doi/10.1177/20539517261500657"
+  },
+  {
+   "id": "schmidt-arte-2026",
+   "data": "2026-10-28",
+   "tema": "quantum",
+   "tipo": "Preprint",
+   "tipo_en": "Preprint",
+   "disc": "Arte e tecnologia",
+   "disc_en": "Art and technology",
+   "autori": "Schmidt, A., Ok, O., Zeynioğlu, D. İ., Seskir, Z. C.",
+   "titolo": "Mapping Artistic Engagement with Quantum Technologies",
+   "sede": "arXiv:2610.37054",
+   "sintesi": "Classifica 281 opere realizzate fra il 2010 e l'agosto 2025, dall'ispirazione quantistica all'uso diretto dell'hardware. Il corpus cresce dopo il 2019 e pochi artisti ne producono una parte ampia.",
+   "sintesi_en": "Classifies 281 works made between 2010 and August 2025, from quantum inspiration to direct use of hardware. The corpus grows after 2019, with a few artists producing a large share.",
+   "perche": "L'arte è un luogo in cui il futuro quantistico prende forma pubblica fuori dai laboratori e dai ministeri.",
+   "perche_en": "Art is a place where the quantum future takes public form outside laboratories and ministries.",
+   "url": "https://arxiv.org/abs/2610.37054"
+  },
+  {
+   "id": "huizing-lemstra-2026",
+   "data": "2026-10-12",
+   "tema": "quantum",
+   "tipo": "Preprint",
+   "tipo_en": "Preprint",
+   "disc": "Governance",
+   "disc_en": "Governance",
+   "autori": "Huizing Lemstra, S. K., Propp, T. B.",
+   "titolo": "Foundations for a Lens of Quantum Governance",
+   "sede": "arXiv:2610.16939",
+   "sintesi": "Sostiene che il quantum incide sulla governance attraverso i suoi requisiti tecnici e infrastrutturali, che spostano rapporti di autorità e responsabilità già esistenti. Applica questa lente a cinque casi, dal calcolo al sensing duale.",
+   "sintesi_en": "Argues that quantum affects governance through its technical and infrastructural requirements, which shift existing relations of authority and accountability. Applies this lens to five cases, from computing to dual-use sensing.",
+   "perche": "Ridimensiona l'idea che il quantum richieda istituzioni del tutto nuove, presupposto frequente nelle strategie.",
+   "perche_en": "It tempers the idea that quantum needs entirely new institutions, a frequent assumption in strategies.",
+   "url": "https://arxiv.org/abs/2610.16939"
+  },
+  {
+   "id": "loffler-2026",
+   "data": "2026-08-21",
+   "tema": "quantum",
+   "tipo": "Preprint",
+   "tipo_en": "Preprint",
+   "disc": "Comunicazione della scienza",
+   "disc_en": "Science communication",
+   "autori": "Löffler, F., van Veenen, L., Karami, M. U., Cramer, J.",
+   "titolo": "Making Sense of Quantum Technology: Nuance and Comparison in Non-Expert Stakeholder Communication",
+   "sede": "arXiv:2608.20808",
+   "sintesi": "Dodici interviste semistrutturate a figure non esperte, fra cui decisori pubblici e giornalisti. Il quantum viene raccontato in termini socioeconomici e per confronto con altre tecnologie emergenti come l'intelligenza artificiale.",
+   "sintesi_en": "Twelve semi-structured interviews with non-expert stakeholders, including policymakers and journalists. Quantum is framed in socioeconomic terms and by comparison with other emerging technologies such as artificial intelligence.",
+   "perche": "Documenta la traduzione del quantum presso chi scrive le politiche e le notizie raccolte dall'osservatorio.",
+   "perche_en": "It documents how quantum is translated by those who write the policies and news the observatory collects.",
+   "url": "https://arxiv.org/abs/2608.20808"
+  },
+  {
+   "id": "rothe-2026",
+   "data": "2026-05-13",
+   "tema": "emergenti",
+   "tipo": "Capitolo",
+   "tipo_en": "Chapter",
+   "disc": "Immaginari sociotecnici, digital twin",
+   "disc_en": "Sociotechnical imaginaries, digital twins",
+   "autori": "Rothe, D.",
+   "titolo": "Tinkering With the Planet: The Contested Imaginaries of a Digital Twin Earth",
+   "sede": "In Becker, S., Fladvad, B. (a cura di), Contested Imaginaries of Future Technologies, Palgrave Macmillan, 163–188",
+   "sede_en": "In Becker, S., Fladvad, B. (eds), Contested Imaginaries of Future Technologies, Palgrave Macmillan, 163–188",
+   "sintesi": "Studia il progetto europeo di un gemello digitale della Terra, che unisce satelliti, modelli e intelligenza artificiale per prevedere i rischi ambientali. Si basa su osservazione di eventi, analisi del discorso di policy e 22 interviste.",
+   "sintesi_en": "Studies the European project of a digital twin of the Earth, combining satellites, models and artificial intelligence to predict environmental risk. Based on event observation, policy discourse analysis and 22 interviews.",
+   "perche": "Un altro caso europeo in cui un'infrastruttura esiste come visione contesa prima che come sistema in uso.",
+   "perche_en": "Another European case where an infrastructure exists as a contested vision before it exists as a working system.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-11497-6_7"
+  },
+  {
+   "id": "jrc-media-2026",
+   "data": "2026",
+   "tema": "quantum",
+   "tipo": "Rapporto",
+   "tipo_en": "Report",
+   "disc": "Analisi dei media",
+   "disc_en": "Media analysis",
+   "autori": "Reitis-Münstermann, T., Damjanovski, A., Kotseva, B., Bergamini, M., Caielli, A., Kovacikova, K.",
+   "titolo": "Quantum Technologies: Comparative Analysis of Media Narratives and the Scientific Landscape",
+   "sede": "JRC ed European Science-Media Hub, JRC147828",
+   "sede_en": "JRC and European Science-Media Hub, JRC147828",
+   "sintesi": "Analizza 22.838 articoli di testate generaliste pubblicati fra dicembre 2024 e aprile 2026. L'attenzione si concentra sugli annunci delle imprese statunitensi e sull'hardware di calcolo, mentre crittografia post-quantistica, sensing e comunicazione, più vicini all'uso, restano poco coperti.",
+   "sintesi_en": "Analyses 22,838 mainstream articles published between December 2024 and April 2026. Attention clusters on US corporate announcements and computing hardware, while post-quantum cryptography, sensing and communication, closer to deployment, receive little coverage.",
+   "perche": "Conferma su larga scala che densità immaginativa e stabilizzazione sociotecnica seguono strade diverse.",
+   "perche_en": "It confirms on a large scale that imaginative density and sociotechnical stabilisation follow different paths.",
+   "url": "https://sciencemediahub.eu/files/live/sites/eprsStoaEsmh/files/2026/08/JRC147828_final%20v._ESMH-JRC_JRC147828_Quantum_final_pubsy.pdf"
+  },
+  {
+   "id": "suter-2026",
+   "data": "2026",
+   "tema": "quantum",
+   "tipo": "Articolo",
+   "tipo_en": "Article",
+   "disc": "Comunicazione, analisi del discorso",
+   "disc_en": "Communication, discourse analysis",
+   "autori": "Suter, V., Ma, C., Pöhlmann, G.-M., Meckel, M.",
+   "titolo": "Narratives on quantum technologies: a cross-domain analysis of media, business, and policy discourses",
+   "sede": "Data & Policy, 8, e1",
+   "sintesi": "Applica topic modelling e analisi tematica ad articoli di stampa, 163 rapporti aziendali e 36 documenti governativi. Imprese e governi insistono su traguardi tecnici e competizione, spesso a spese di etica ed equità. Gli estremi utopici e distopici tipici dell'IA sono quasi assenti.",
+   "sintesi_en": "Applies topic modelling and thematic analysis to media articles, 163 business reports and 36 government documents. Companies and governments stress technical milestones and competition, often at the expense of ethics and equity. The utopian and dystopian extremes typical of AI are largely absent.",
+   "perche": "Offre un termine di confronto per i registri narrativi codificati nel toolkit.",
+   "perche_en": "It offers a benchmark for the narrative registers coded in the toolkit.",
+   "url": "https://www.cambridge.org/core/journals/data-and-policy/article/narratives-on-quantum-technologies-a-crossdomain-analysis-of-media-business-and-policy-discourses/EEA8FD7B3B30F6FDDF1564AEE2D82A2C"
+  },
   {
    "id": "skoff-2026",
    "data": "2026-11",
@@ -207,13 +497,12 @@
    "disc_en": "STS, science communication",
    "autori": "Karami, M. U., Cramer, J.",
    "titolo": "The quantum hype in the scientific sphere: expectations of the future of quantum technology in peer-reviewed literature",
-   "sede": "Rivista peer-reviewed, accettato il 18 giugno 2026 (Università di Leiden)",
-   "sede_en": "Peer-reviewed journal, accepted 18 June 2026 (Leiden University)",
+   "sede": "Digital Society (Springer)",
    "sintesi": "Studia le aspettative sul futuro del quantum dentro la letteratura scientifica stessa, usando il concetto STS di aspettativa. I casi d'uso promessi circolano anche fra scienziati lontani dal nucleo della comunità quantistica.",
    "sintesi_en": "Studies expectations about the quantum future within the scientific literature itself, using the STS concept of expectation. Promised use cases also circulate among scientists far from the core quantum community.",
    "perche": "Mostra che la densità immaginativa nasce già negli articoli peer-reviewed, prima della stampa: un punto di contatto diretto con le schede del briefing.",
    "perche_en": "Shows that imaginative density already arises in peer-reviewed papers, before the press: a direct link with the briefing entries.",
-   "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4307617/view"
+   "url": "https://link.springer.com/article/10.1007/s44206-026-00269-z"
   },
   {
    "id": "resqt-2026",

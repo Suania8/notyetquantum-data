@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-14",
+"aggiornato": "2026-12-18",
 "conteggi_2025": [
 {"fonte": "McKinsey", "v": 12.6, "cosa": "investimenti in start-up quantistiche, inclusi mercati dei capitali", "cosa_en": "investment in quantum start-ups, including capital-market deals", "url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point"},
 {"fonte": "Dealroom", "v": 5.0, "cosa": "finanziamenti globali alle tecnologie quantistiche", "cosa_en": "global funding for quantum technologies", "url": "https://sifted.eu/articles/quantonation-220m-fund"},
@@ -50,6 +50,22 @@
 {"id": "p-eg", "chi": "Egitto, MCIT", "chi_en": "Egypt, MCIT", "anno": 2030, "attore": "governo",
 "c": "Nove dimostratori quantistici in energia, finanza, sanità, trasporti", "c_en": "Nine quantum demonstrators in energy, finance, health, transport", "area": "tutte", "url": "https://dig.watch/updates/egypt-national-quantum-technology-strategy"},
 {"id": "p-mck", "chi": "McKinsey", "chi_en": "McKinsey", "anno": 2035, "attore": "consulenza",
-"c": "Tra 1.300 e 2.700 miliardi di dollari di valore economico in gioco", "c_en": "$1.3–2.7 trillion of economic value at stake", "area": "tutte", "url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf"}
+"c": "Tra 1.300 e 2.700 miliardi di dollari di valore economico in gioco", "c_en": "$1.3–2.7 trillion of economic value at stake", "area": "tutte", "url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf"},
+{"id": "p-jpm", "chi": "JPMorgan Chase", "chi_en": "JPMorgan Chase", "anno": 2027, "attore": "impresa",
+"c": "Passaggio completo alla crittografia post-quantistica entro luglio", "c_en": "Complete move to post-quantum encryption by July", "area": "tutte", "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html"},
+{"id": "p-quantinuum", "chi": "Quantinuum", "chi_en": "Quantinuum", "anno": 2029, "attore": "impresa",
+"c": "Apollo, primo computer quantistico universale pienamente fault-tolerant", "c_en": "Apollo, first universal, fully fault-tolerant quantum computer", "area": "ftqc", "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"},
+{"id": "p-ibm-ftqc", "chi": "IBM", "chi_en": "IBM", "anno": 2029, "attore": "impresa",
+"c": "Un computer quantistico fault-tolerant", "c_en": "A fault-tolerant quantum computer", "area": "ftqc", "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/"},
+{"id": "p-eu-act-qubit", "chi": "Commissione europea, proposta di Quantum Act", "chi_en": "European Commission, Quantum Act proposal", "anno": 2030, "attore": "governo",
+"c": "Circa 100 qubit logici con correzione d'errore per sistema, entro il 2030 o poco dopo", "c_en": "About 100 error-corrected logical qubits per system, by 2030 or soon after", "area": "ftqc", "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf"},
+{"id": "p-eu-act-reti", "chi": "Commissione europea, proposta di Quantum Act", "chi_en": "European Commission, Quantum Act proposal", "anno": 2030, "attore": "governo",
+"c": "Prime reti quantistiche metropolitane interoperabili, con impianti pilota fino a circa 50 km", "c_en": "First interoperable metropolitan quantum networks, with pilot facilities up to about 50 km", "area": "qkd", "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf"},
+{"id": "p-ibm-ordini", "chi": "IBM", "chi_en": "IBM", "anno": 2030, "attore": "impresa",
+"c": "Circa 5 miliardi di dollari di ordini quantistici annui", "c_en": "About $5 billion in annual quantum orders", "area": "tutte", "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/"},
+{"id": "p-quamcore", "chi": "QuamCore", "chi_en": "QuamCore", "anno": 2030, "attore": "impresa",
+"c": "Un milione di qubit in un solo criostato", "c_en": "One million qubits in a single cryostat", "area": "ftqc", "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/"},
+{"id": "p-nl", "chi": "Paesi Bassi, Rijksbrede Quantumstrategie", "chi_en": "Netherlands, government-wide Quantum Strategy", "anno": 2035, "attore": "governo",
+"c": "Leadership tecnologica e minore dipendenza da fornitori esterni all'Unione", "c_en": "Technological leadership and lower dependence on non-EU suppliers", "area": "tutte", "url": "https://www.hollandhightech.nl/en/news-calendar/news/with-its-government-wide-quantum-strategy-the-cabinet-is-committed-to-dutch-leadership-by-2035"}
 ]
 }
