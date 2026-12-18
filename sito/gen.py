@@ -138,6 +138,47 @@ def split_script(s):
     return s[:i], s[i:]
 
 
+def prerender_lists(s, lang):
+    """Inserisce nei contenitori delle sezioni una versione statica dei dati,
+    leggibile dai motori di ricerca; lo script della pagina la sostituisce al caricamento."""
+    d, p, n = load('data.json'), load('policy.json'), load('news.json')
+    def ul(items):
+        return '<ul class="arch-list">' + ''.join(items) + '</ul>'
+    docs = sorted(p.get('documenti', []), key=lambda x: str(x.get('data', '')), reverse=True)
+    blocks = {
+        'docs': ul(li(F(x, 'titolo', lang), x.get('url'), [x.get('ente', ''), fdate(x['data'], lang) if x.get('data') else ''], F(x, 'sintesi', lang), '', lang) for x in docs),
+        'nl': ul(li(F(x, 't', lang), x.get('url'), [x.get('fonte', ''), fdate(x['data'], lang) if x.get('data') else ''], '', '', lang)
+                 for x in sorted(n.get('notizie', []), key=lambda x: str(x.get('data', '')), reverse=True)),
+        'soc': ul(li(x.get('titolo', ''), x.get('url'), [x.get('autori', ''), F(x, 'sede', lang), fdate(x['data'], lang) if x.get('data') else ''], F(x, 'sintesi', lang), F(x, 'perche', lang), lang)
+                  for x in sorted(d.get('sociali', []), key=lambda x: str(x.get('data', '')), reverse=True)),
+        'cards': ul(li(F(x, 't', lang), x.get('url'), [x.get('cite', '')], F(x, 'res', lang), '', lang) for x in d.get('schede', [])),
+    }
+    for k, h in blocks.items():
+        s = re.sub(r'(id="%s"[^>]*>)' % k, lambda m: m.group(1) + h, s, count=1)
+    return s
+
+
+def jsonld_page(lang, key, title, desc, urls, extra=None):
+    url = SITE + urls[lang]
+    g = [{"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
+          "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#org"}}]
+    if key != 'home':
+        crumbs = [{"@type": "ListItem", "position": 1, "name": "Not Yet", "item": SITE + RT[lang]['home']}]
+        if extra and extra.get('crumb_archive'):
+            crumbs.append({"@type": "ListItem", "position": 2, "name": TITLE[lang]['archive'], "item": SITE + RT[lang]['archive']})
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title.split(' · ')[0], "item": url})
+        g.append({"@type": "BreadcrumbList", "itemListElement": crumbs})
+    if extra and extra.get('items'):
+        g.append({"@type": "ItemList", "name": title.split(' · ')[0], "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": u, "name": nm} for i, (nm, u) in enumerate(extra['items'][:50]) if u]})
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False) + '</script>\n'
+
+
+def feed_links(lang):
+    return ('<link rel="alternate" type="application/rss+xml" title="Not Yet (EN)" href="/archive/feed.xml">\n'
+            '<link rel="alternate" type="application/rss+xml" title="Not Yet (IT)" href="/it/archivio/feed.xml">\n')
+
+
 def section_page(lang, page):
     title = (TITLE[lang][page] + ' · ' if TITLE[lang][page] else '') + SITENAME[lang]
     s = head(SRC, lang, page, title, DESC[lang][page], {l: RT[l][page] for l in RT})
@@ -147,6 +188,17 @@ def section_page(lang, page):
         p = m.group(2)
         return '<section class="page" id="p-%s" data-p="%s"%s>' % (p, p, '' if p == page else ' hidden')
     s = re.sub(r'<section class="page" id="p-([a-z]+)" data-p="([a-z]+)"( hidden)?>', sec, s)
+    s = prerender_lists(s, lang)
+    items = None
+    if page == 'briefing':
+        d = load('data.json')
+        items = [(x.get('titolo', ''), x.get('url')) for x in d.get('sociali', [])]
+    elif page == 'policy':
+        items = [(F(x, 'titolo', lang), x.get('url')) for x in load('policy.json').get('documenti', [])]
+    elif page == 'news':
+        items = [(F(x, 't', lang), x.get('url')) for x in load('news.json').get('notizie', [])]
+    s = s.replace('</head>', jsonld_page(lang, page, title, DESC[lang][page], {l: RT[l][page] for l in RT}, {'items': items} if items else None)
+                  + feed_links(lang) + ARCH_CSS + '\n</head>', 1)
     body, tail = split_script(s)
     return body_links(body, lang) + tail
 
@@ -247,7 +299,7 @@ def shell(lang, key, title, desc, urls, main_html, updated):
     body = re.sub(btn_re, '<a class="lang" id="lang" href="%s" hreflang="%s" aria-label="%s">%s</a>' % (
         urls[other], other, 'Passa all\'italiano' if lang == 'en' else 'Switch to English', other.upper()), body, count=1)
     body = body.replace('<p id="f-u"></p>', '<p id="f-u">%s%s</p>' % (L10N[lang]['upd'], fdate(updated, lang)), 1)
-    body = body.replace('</head>', ARCH_CSS + '\n</head>', 1)
+    body = body.replace('</head>', jsonld_page(lang, key, title, desc, urls, {'crumb_archive': urls[lang] != RT[lang]['archive']}) + feed_links(lang) + ARCH_CSS + '\n</head>', 1)
     # script minimo: logo animato e sfondo, presi dallo script del sito
     js = tail[len('<script>'):tail.index('</script>')]
     start = js.index("const LG=")
@@ -320,7 +372,7 @@ def add_edition(arch, date):
 # ---------------------------------------------------------------- costruzione
 
 def write(rel, content, binary=False):
-    path = os.path.join(OUT, rel.strip('/'), 'index.html') if rel.endswith('/') else os.path.join(OUT, rel)
+    path = os.path.join(OUT, rel.strip('/'), 'index.html') if rel.endswith('/') else os.path.join(OUT, rel.lstrip('/'))
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'wb' if binary else 'w', **({} if binary else {'encoding': 'utf-8'})) as f:
         f.write(content)
@@ -355,6 +407,35 @@ def main():
     nf = SRC.replace('<meta name="robots" content="index,follow,max-image-preview:large">', '<meta name="robots" content="noindex">', 1)
     write('404.html', head(nf, 'en', 'home', 'Page not found · ' + SITENAME['en'], DESC['en']['home'], {'en': '/', 'it': '/it/'})
           .replace("const loc=f=>fetch(f,", "const loc=f=>fetch('/'+f,", 1))
+
+    # feed RSS dell'archivio
+    for lang in RT:
+        T = L10N[lang]
+        items = []
+        for ed in sorted(arch['edizioni'], key=lambda e: e['data'], reverse=True)[:30]:
+            u = SITE + ed_path(ed, lang)
+            dt = datetime.datetime.fromisoformat(ed['data']).replace(hour=9).strftime('%a, %d %b %Y %H:%M:%S +0100')
+            n_ = sum(len(v) for v in ed['voci'].values())
+            summ = ' '.join(F(v, 'testo', lang) for v in ed.get('verifiche', [])) or '%d %s' % (n_, T['items'])
+            items.append('<item><title>%s</title><link>%s</link><guid>%s</guid><pubDate>%s</pubDate><description>%s</description></item>'
+                         % (E(ed_title(ed, lang)), u, u, dt, E(summ)))
+        rss = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+               '<title>%s</title><link>%s</link><description>%s</description><language>%s</language>'
+               '<atom:link href="%s" rel="self" type="application/rss+xml"/>%s</channel></rss>\n') % (
+            E(TITLE[lang]['archive'] + ' · ' + SITENAME[lang]), SITE + RT[lang]['archive'], E(DESC[lang]['archive']),
+            lang, SITE + RT[lang]['archive'] + 'feed.xml', ''.join(items))
+        write(RT[lang]['archive'] + 'feed.xml', rss)
+    llms = ['# Not Yet · Sociotechnical Observatory on Quantum Futures', '',
+            '> ' + DESC['en']['home'], '',
+            'Bilingual site (English and Italian). Data are updated every Friday and published as open JSON files.', '',
+            '## Sections']
+    for page in PAGES:
+        llms.append('- [%s](%s): %s' % (TITLE['en'][page] or 'Home', SITE + RT['en'][page], DESC['en'][page]))
+    llms += ['', '## Data', '']
+    for f in DATA_FILES[:4]:
+        llms.append('- [%s](https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/%s)' % (f, f))
+    llms += ['', '## Archive', '', '- [Weekly updates](%s)' % (SITE + RT['en']['archive'])]
+    write('llms.txt', '\n'.join(llms) + '\n')
 
     # sitemap
     urls = []
