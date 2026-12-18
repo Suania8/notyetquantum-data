@@ -127,8 +127,8 @@ def body_links(body, lang):
     # link all'archivio nel piè di pagina
     arch = '<a href="%s">%s</a>' % (RT[lang]['archive'], 'Archivio' if lang == 'it' else 'Archive')
     body = re.sub(r'(<div class="fl">.*?)(\n</div>)', lambda m: m.group(1) + arch + m.group(2), body, count=1, flags=re.S)
-    lic = ('Dati aperti con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a>'
-           if lang == 'it' else 'Open data under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> licence')
+    lic = ('Dati aperti con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> · DOI <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener" style="color:inherit">10.5281/zenodo.25385094</a>'
+           if lang == 'it' else 'Open data under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> licence · DOI <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener" style="color:inherit">10.5281/zenodo.25385094</a>')
     body = body.replace('<p id="f-u">', '<p style="font-size:13px;color:var(--soft);margin:6px 0 0">%s</p><p id="f-u">' % lic, 1)
     if lang == 'it':
         body = body.replace('<button class="lang" id="lang" type="button" aria-label="Passa all\'italiano">IT</button>',
