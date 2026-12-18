@@ -1,0 +1,45 @@
+# Release mensile per Zenodo: il primo sabato di ogni mese, se i dati sono cambiati
+# dall'ultima release, crea una nuova release su GitHub. Zenodo la archivia e
+# assegna una nuova versione al DOI 10.5281/zenodo.25385094.
+name: Release mensile dei dati
+
+on:
+  schedule:
+    - cron: "17 9 * * 6"   # ogni sabato alle 9:17 UTC; il controllo sotto tiene solo il primo del mese
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Controlla se serve una release
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%d)" -gt 7 ]; then
+            echo "Non è il primo sabato del mese."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          last=$(git describe --tags --abbrev=0 2>/dev/null || true)
+          if [ -n "$last" ] && git diff --quiet "$last" HEAD -- data.json policy.json news.json indicators.json sito/archivio.json; then
+            echo "Nessun dato nuovo dopo $last."; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+          echo "tag=v$(date -u +%Y.%m.%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Crea la release
+        if: steps.check.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mesi=(gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre)
+          m=$(date -u +%-m); y=$(date -u +%Y)
+          agg=$(python3 -c "import json;print(json.load(open('data.json')).get('aggiornato',''))")
+          gh release create "${{ steps.check.outputs.tag }}" \
+            --title "Dati di ${mesi[$((m-1))]} $y" \
+            --notes "Monthly release of Not Yet, Sociotechnical Observatory on Quantum Futures. Data updated to $agg. Released under CC BY 4.0. Website: https://www.notyetquantum.eu"
