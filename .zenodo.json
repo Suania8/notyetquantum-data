@@ -1,0 +1,11 @@
+{
+  "title": "Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research",
+  "upload_type": "dataset",
+  "description": "<p>Weekly updated data from Not Yet, a sociotechnical observatory on quantum futures conceived and led by Suania Acampa. The release contains institutional documents on quantum technologies (EU, national, international), news items coded by sociotechnical stabilisation, imaginative density and type of evidence, investment indicators and dated promises, and a briefing on social science and physics research. Bilingual (English and Italian). Website: https://www.notyetquantum.eu</p>",
+  "creators": [{"name": "Acampa, Suania", "affiliation": "Pegaso University"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["quantum technologies", "science and technology studies", "sociotechnical imaginaries", "sociology of expectations", "technology policy"],
+  "related_identifiers": [{"identifier": "https://www.notyetquantum.eu", "relation": "isSupplementTo", "scheme": "url"}]
+}

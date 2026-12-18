@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research"
+type: dataset
+authors:
+  - family-names: Acampa
+    given-names: Suania
+    affiliation: "Pegaso University"
+license: CC-BY-4.0
+url: "https://www.notyetquantum.eu"
+repository-code: "https://github.com/Suania8/notyetquantum-data"
+keywords:
+  - quantum technologies
+  - science and technology studies
+  - sociotechnical imaginaries
+  - sociology of expectations
+  - technology policy
+abstract: >-
+  Weekly updated data from the Not Yet observatory: institutional documents on
+  quantum technologies, news items coded by sociotechnical stabilisation,
+  imaginative density and type of evidence, investment indicators, dated
+  promises, and a briefing on social science and physics research.

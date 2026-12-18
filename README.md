@@ -11,3 +11,9 @@ The site reads these JSON files directly from this repository. They are updated 
 | `news.json` | News and priority issues, with stabilisation, imaginary and evidence codings |
 | `indicators.json` | Indicators and promises tracked over time |
 | `about.json` | The initiative: contacts and publications |
+
+## Licence and citation
+
+The data are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please cite them as indicated in `CITATION.cff`: Acampa, S., *Not Yet · Sociotechnical Observatory on Quantum Futures*, https://www.notyetquantum.eu.
+
+The public website is generated from `sito/` into `docs/` by `python3 sito/gen.py` and served by GitHub Pages.
