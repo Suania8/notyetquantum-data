@@ -7,12 +7,13 @@ Bilingual site (English and Italian). Data are updated every Friday and publishe
 ## Sections
 - [Home](https://www.notyetquantum.eu/): Not Yet is a sociotechnical observatory on quantum futures. Every week it follows quantum technology policy, news, research and dated promises through the Science and Technology Studies lens. Conceived and led by Suania Acampa.
 - [Quantum policy](https://www.notyetquantum.eu/policy/): European, national and international quantum technology strategies, laws and statements, on a map and a timeline, read through the frames they use to describe the quantum future.
-- [Data and method](https://www.notyetquantum.eu/data/): Public investment, European public funds, patents and public opinion on quantum technologies, the distance between observed figures and projections, and the method of the observatory: sources, codebook, assisted coding and limits.
+- [Data](https://www.notyetquantum.eu/data/): Public investment, European public funds, patents and public opinion on quantum technologies, with the distance between observed figures and projections.
 - [News](https://www.notyetquantum.eu/news/): Weekly quantum technology news from Europe, Italy and the world, organised by priority issues and coded by narrative register, stabilisation and type of evidence.
 - [Science briefing](https://www.notyetquantum.eu/briefing/): A weekly briefing on new social science research on quantum and emerging technologies, followed by key results in quantum key distribution, fault tolerant computing and sensing.
 - [Toolkit](https://www.notyetquantum.eu/toolkit/): Interactive tools for a sociological reading of quantum technologies: the expectations barometer, the promise ledger, the actor network, the historical trend and a critical reader for any news item.
 - [Why sociology](https://www.notyetquantum.eu/why-sociology/): Why sociology should study quantum technologies now, while choices about who will control them and whom they will serve are still open. A plain language introduction.
 - [The initiative](https://www.notyetquantum.eu/initiative/): Not Yet is an independent research initiative conceived and led by sociologist Suania Acampa, born from the post-doc project Tales of the Future at the University of Naples Federico II.
+- [Method and data collection](https://www.notyetquantum.eu/method/): How the Not Yet observatory collects and codes its data: sources, weekly collection, theory-driven codebook, supervised automatic coding, limits, open data on Zenodo and how to cite them.
 
 ## Data
 

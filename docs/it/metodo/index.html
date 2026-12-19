@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodo e raccolta dei dati · Not Yet · Osservatorio sociotecnico sui futuri quantistici</title>
+<meta name="description" content="Come l&#x27;osservatorio Not Yet raccoglie e codifica i dati: fonti, rilevazione settimanale, codebook theory driven, codifica automatica supervisionata, limiti, dati aperti su Zenodo e come citarli.">
+<link rel="canonical" href="https://www.notyetquantum.eu/it/metodo/">
+<link rel="alternate" hreflang="en" href="https://www.notyetquantum.eu/method/">
+<link rel="alternate" hreflang="it" href="https://www.notyetquantum.eu/it/metodo/">
+<link rel="alternate" hreflang="x-default" href="https://www.notyetquantum.eu/method/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Suania Acampa">
+<meta name="theme-color" content="#050f1f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Not Yet">
+<meta property="og:title" content="Metodo e raccolta dei dati · Not Yet · Osservatorio sociotecnico sui futuri quantistici">
+<meta property="og:description" content="Come l&#x27;osservatorio Not Yet raccoglie e codifica i dati: fonti, rilevazione settimanale, codebook theory driven, codifica automatica supervisionata, limiti, dati aperti su Zenodo e come citarli.">
+<meta property="og:url" content="https://www.notyetquantum.eu/it/metodo/">
+<meta property="og:image" content="https://www.notyetquantum.eu/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Not Yet, Osservatorio sociotecnico sui futuri quantistici">
+<meta property="og:locale" content="it_IT"><meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.notyetquantum.eu/#website", "url": "https://www.notyetquantum.eu/", "name": "Not Yet · Sociotechnical Observatory on Quantum Futures", "alternateName": "Not Yet · Osservatorio sociotecnico sui futuri quantistici", "inLanguage": ["en", "it"], "publisher": {"@id": "https://www.notyetquantum.eu/#org"}}, {"@context": "https://schema.org", "@type": "ResearchOrganization", "@id": "https://www.notyetquantum.eu/#org", "name": "Not Yet · Sociotechnical Observatory on Quantum Futures", "alternateName": ["Not Yet", "Osservatorio sociotecnico sui futuri quantistici"], "url": "https://www.notyetquantum.eu/", "logo": "https://www.notyetquantum.eu/logo.png", "email": "info@notyetquantum.eu", "description": "Not Yet is a sociotechnical observatory on quantum futures. Every week it follows quantum technology policy, news, research and dated promises through the Science and Technology Studies lens. Conceived and led by Suania Acampa.", "knowsAbout": ["Quantum technologies", "Science and Technology Studies", "Sociology of technology", "Sociotechnical imaginaries", "Emerging technologies", "Technology policy", "EU Quantum Act"], "founder": {"@id": "https://www.notyetquantum.eu/#suania-acampa"}, "sameAs": ["https://www.wikidata.org/wiki/Q142789591", "https://www.linkedin.com/company/notyetquantum/", "https://www.instagram.com/notyetquantum/"]}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.notyetquantum.eu/#suania-acampa", "name": "Suania Acampa", "jobTitle": "Associate Professor of Sociology", "affiliation": {"@type": "CollegeOrUniversity", "name": "Pegaso University"}, "knowsAbout": ["Digital sociology", "Methodology of social sciences", "Science and Technology Studies", "Artificial intelligence", "Quantum technologies"], "sameAs": ["https://www.linkedin.com/in/suania-acampa/", "https://www.researchgate.net/profile/Suania-Acampa"]}, {"@context": "https://schema.org", "@type": "Dataset", "name": "Not Yet quantum futures indicators, policies and news codings", "description": "Weekly updated JSON data on quantum technology policy documents, news items coded by sociotechnical stabilisation and imaginative density, indicators and dated promises.", "url": "https://www.notyetquantum.eu/data/", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "identifier": "https://doi.org/10.5281/zenodo.25385094", "sameAs": "https://doi.org/10.5281/zenodo.25385094", "keywords": ["quantum technologies", "science and technology studies", "sociotechnical imaginaries", "technology policy", "sociology of expectations"], "creator": {"@id": "https://www.notyetquantum.eu/#org"}, "inLanguage": ["en", "it"], "isAccessibleForFree": true, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/indicators.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/policy.json"}]}]</script>
+<meta name="claude:search" content="Sito bilingue (italiano e inglese) di un osservatorio di sociologia e studi sociali della scienza sui futuri delle tecnologie quantistiche. Ha pagine su documenti istituzionali europei, nazionali e internazionali con mappa dei paesi, dati su investimenti e impegni pubblici, notizie e temi prioritari, briefing scientifico settimanale, un toolkit interattivo per la lettura sociologica, l'approccio teorico e metodologico e una pagina sulla curatrice. Sfondo blu notte animato con onde di interferenza e particelle, logo atomico animato, grafici che si muovono. Simile a un osservatorio di policy come OECD.AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050f1f;--sea:#0a2540;--panel:rgba(10,37,64,.78);--panel2:rgba(15,47,82,.9);--ink:#eaf4fc;--soft:#a9c3dc;--sky:#8fd3ff;--pink:#ff5c8a;--line:#1f4168;--ue:#8fd3ff;--naz:#ff5c8a;--int:#f4f1ea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{line-height:1.08;margin:0;font-weight:500}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:300;letter-spacing:-.01em}
+h3{font-size:22px}
+a{color:var(--sky)}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+html.en .it,html:not(.en) .en{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.net{width:100%;height:auto;display:block;margin-top:10px}
+.net text{font-family:inherit;fill:var(--ink);font-size:11px;pointer-events:none;paint-order:stroke;stroke:#0b1f38;stroke-width:4px;stroke-linejoin:round}
+.g12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+@media(max-width:900px){.g12{grid-template-columns:1fr}.net{min-width:680px}}
+.net text.th{font-size:13px;font-weight:600;fill:#fff}
+.net circle{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+.net line{stroke:var(--line);stroke-opacity:.9}
+.net line.co{stroke:var(--pink);stroke-dasharray:3 3;stroke-opacity:.8}
+.lg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--soft);margin-top:8px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.stc{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;border:1px solid currentColor;white-space:nowrap}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px 12px;align-items:center;margin-top:14px;font-size:14px}
+.cw .l{display:flex;justify-content:flex-end}.cw .l b,.cw .r b{display:block;height:14px;border-radius:3px}
+.cw .l b{background:var(--sky)}.cw .r b{background:var(--pink)}
+.cw .c{text-align:center;color:var(--ink);min-width:150px}
+.cw .h{font-size:13px;color:var(--soft)}
+.cw .n{font-size:12px;color:var(--soft);margin:0 6px}
+.yr{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.yr .sb{display:flex;height:18px;border-radius:3px;overflow:hidden;background:rgba(255,255,255,.04)}
+.yr .sb span{height:100%}
+.yr .v{color:var(--soft);font-size:13px;text-align:right}
+.mt{border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px);margin-top:clamp(28px,4vw,48px)}
+.mt h2{margin-top:0}
+.mt dl{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:10px 22px;margin:12px 0 0}
+.mt dt{color:var(--sky);font-weight:600}.mt dd{margin:0;color:var(--ink)}
+.mt p{max-width:none}
+.mt .panel h3{margin-bottom:12px}
+.nota-m{border-left:3px solid var(--pink);padding-left:clamp(16px,2.4vw,28px)}
+.nota-m p{max-width:68ch}
+.nota-m h2{font-size:clamp(26px,3vw,38px);line-height:1.2;margin:8px 0 18px}
+.nota-m .kick{color:var(--pink)}
+@media(max-width:700px){.mt dl{grid-template-columns:1fr}.cw .c{min-width:110px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.notyetquantum.eu/it/metodo/#webpage", "url": "https://www.notyetquantum.eu/it/metodo/", "name": "Metodo e raccolta dei dati · Not Yet · Osservatorio sociotecnico sui futuri quantistici", "description": "Come l'osservatorio Not Yet raccoglie e codifica i dati: fonti, rilevazione settimanale, codebook theory driven, codifica automatica supervisionata, limiti, dati aperti su Zenodo e come citarli.", "inLanguage": "it", "isPartOf": {"@id": "https://www.notyetquantum.eu/#website"}, "publisher": {"@id": "https://www.notyetquantum.eu/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Not Yet", "item": "https://www.notyetquantum.eu/it/"}, {"@type": "ListItem", "position": 2, "name": "Metodo e raccolta dei dati", "item": "https://www.notyetquantum.eu/it/metodo/"}]}]}</script>
+<link rel="alternate" type="application/rss+xml" title="Not Yet (EN)" href="/archive/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Not Yet (IT)" href="/it/archivio/feed.xml">
+<style>
+.arch-list{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.arch-list li{padding:14px 0;border-top:1px solid var(--line)}
+.arch-list li:first-child{border-top:0;padding-top:0}
+.arch-list h4{font-size:19px;font-weight:500;line-height:1.3;margin:0 0 6px}
+.arch-list h4 a{color:var(--ink);text-decoration:none}
+.arch-list h4 a:hover{color:var(--sky)}
+.arch-list .meta{font-size:14px;color:var(--soft);margin:0 0 8px}
+.arch-list .why{font-size:15px;color:var(--soft);border-left:3px solid var(--pink);padding-left:12px}
+.arch-sec{margin-bottom:20px}
+.arch-sec h3{margin-bottom:16px}
+.arch-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.arch-nav a{text-decoration:none;display:inline-flex;align-items:center}
+a.lang{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none"></canvas>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(5,15,31,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hb{display:flex;align-items:center;gap:18px;min-height:76px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.brand .lg{display:block;width:52px;height:52px;flex:none}
+.brand b{display:block;font-size:24px;font-weight:600;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font-size:14px;color:var(--sky);margin-top:4px;line-height:1.2}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--soft);font-size:15px;padding:10px 11px;border-radius:8px}
+nav a:hover{color:var(--ink);background:rgba(143,211,255,.08)}
+nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--pink)}
+.lang{font:inherit;font-size:14px;font-weight:600;min-height:40px;min-width:48px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.lang:hover{border-color:var(--sky)}
+@media(max-width:1100px){.hb{padding-block:10px;gap:8px 14px}nav{order:3;width:100%;margin-left:0}.lang{margin-left:auto}}
+@media(max-width:480px){.brand small{font-size:12px}.brand .lg{width:42px;height:42px}}
+.orb{transform-origin:50px 50px;animation:spin 14s linear infinite}
+.orb.o2{animation-duration:20s;animation-direction:reverse}
+.orb.o3{animation-duration:26s}
+.nuc{transform-origin:50px 50px;animation:pulse 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.18)}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="46" fill="none" stroke="#8fd3ff" stroke-width="2.6"/>
+<g class="orb"><ellipse cx="50" cy="50" rx="46" ry="16" fill="none" stroke="#8fd3ff" stroke-width="2"/><circle cx="96" cy="50" r="3.6" fill="#fff"/></g>
+<g class="orb o2"><ellipse cx="50" cy="50" rx="46" ry="16" fill="none" stroke="#8fd3ff" stroke-width="1.4" opacity=".6" transform="rotate(60 50 50)"/><circle cx="27" cy="10" r="3" fill="#8fd3ff"/></g>
+<g class="orb o3"><ellipse cx="50" cy="50" rx="46" ry="16" fill="none" stroke="#8fd3ff" stroke-width="1.4" opacity=".6" transform="rotate(-60 50 50)"/></g>
+<circle class="nuc" cx="50" cy="50" r="9.5" fill="#ff5c8a"/>
+</symbol></defs></svg>
+<header><div class="wrap hb">
+<a class="brand" href="/it/" data-k="home"><span class="lg lgh" aria-hidden="true"></span><span><b>Not Yet</b><small><span class="it">Osservatorio sociotecnico sui futuri quantistici</span><span class="en">Sociotechnical Observatory on Quantum Futures</span></small></span></a>
+<nav aria-label="Sezioni" id="nav">
+<a href="/it/politiche/" data-k="policy"><span class="it">Politiche</span><span class="en">Policies</span></a>
+<a href="/it/dati/" data-k="data"><span class="it">Dati</span><span class="en">Data</span></a>
+<a href="/it/notizie/" data-k="news"><span class="it">Notizie</span><span class="en">News</span></a>
+<a href="/it/briefing/" data-k="briefing"><span class="it">Briefing scientifico</span><span class="en">Science briefing</span></a>
+<a href="/it/toolkit/" data-k="toolkit">Toolkit</a>
+<a href="/it/perche-la-sociologia/" data-k="approach"><span class="it">Perché la sociologia</span><span class="en">Why sociology</span></a>
+<a href="/it/iniziativa/" data-k="about"><span class="it">L'iniziativa</span><span class="en">The initiative</span></a>
+</nav>
+<button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</div></header>
+
+<style>
+main{position:relative;z-index:1}
+.page[hidden]{display:none}
+.ph{padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(24px,3vw,36px)}
+.ph .kick{color:var(--sky);font-size:15px;margin-bottom:12px}
+.ph p{color:var(--soft);max-width:44em;margin-top:16px;font-size:18px}
+.band{padding:clamp(36px,5vw,64px) 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,2.6vw,30px);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.wide{grid-column:1/-1}
+.sub{color:var(--soft);font-size:15px;margin:6px 0 18px}
+.src{font-size:13px;color:var(--soft);margin-top:14px}
+.src a{color:var(--soft)}
+.note{border-left:3px solid var(--pink);padding:10px 14px;background:rgba(255,92,138,.06);font-size:15px;margin-top:16px}
+.kpis{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:22px}
+.kpis div{font-size:14px;color:var(--soft)}
+.kpis b{display:block;font-size:clamp(34px,4vw,46px);font-weight:300;color:var(--ink);line-height:1.05}
+.kpis b.acc{color:var(--pink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:rgba(5,15,31,.6);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sky);color:var(--sea);border-color:var(--sky);font-weight:600}
+.srch{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:rgba(5,15,31,.7);color:var(--ink);width:100%;max-width:340px}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);color:var(--soft)}
+.tag.p{border-color:var(--pink);color:var(--pink)}
+.tag.s{border-color:var(--sky);color:var(--sky)}
+.br{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:15px;margin-bottom:12px}
+.tr{height:16px;background:rgba(143,211,255,.08);border-radius:8px;position:relative;overflow:hidden}
+.tr b{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;background:var(--sky);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.in .tr b{width:var(--w)}
+.br .v{text-align:right;font-weight:600}
+.empty{color:var(--soft);padding:20px 0}
+#tip{position:fixed;z-index:50;pointer-events:none;max-width:300px;background:#0f2f52;border:1px solid var(--sky);border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.4;opacity:0;transition:opacity .15s}
+#tip.on{opacity:1}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.br{grid-template-columns:minmax(0,1fr) 4.5em}.br .tr{grid-column:1/-1;grid-row:2}}
+</style>
+<main id="app">
+
+<style>
+.hero{min-height:calc(100vh - 77px);display:grid;align-items:center;padding:40px 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(64px,11vw,140px);font-weight:300;letter-spacing:-.03em;line-height:.92}
+.hero h1 + .st{font-size:clamp(22px,2.6vw,32px);color:var(--sky);margin-top:14px;font-weight:400;line-height:1.2}
+.hero .lead{color:var(--soft);font-size:19px;max-width:32em;margin-top:24px}
+.biglogo{display:block;width:100%;max-width:480px;aspect-ratio:1;justify-self:center;filter:drop-shadow(0 0 40px rgba(143,211,255,.25))}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;text-decoration:none;font-weight:600;background:var(--pink);color:#fff}
+.btn.o{background:transparent;border:1px solid var(--sky);color:var(--sky)}
+.week{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.week a{display:block;text-decoration:none;color:var(--ink)}
+.week .panel{height:100%;transition:border-color .2s,transform .2s}
+.week a:hover .panel{border-color:var(--sky);transform:translateY(-3px)}
+.week .k{font-size:13px;color:var(--sky);margin-bottom:10px}
+.week h3{font-size:19px;line-height:1.25}
+.week p{font-size:14px;color:var(--soft);margin-top:10px}
+.secs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.secs a{text-decoration:none;color:var(--ink)}
+.secs .panel{height:100%}
+.secs h3{display:flex;align-items:center;gap:10px}
+.secs h3::after{content:"→";color:var(--pink);margin-left:auto}
+.secs p{color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.biglogo{max-width:300px;grid-row:1}.week,.secs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.week,.secs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page" id="p-home" data-p="home" hidden>
+<div class="hero"><div class="wrap">
+<div>
+<h1>Not Yet</h1>
+<div class="st"><span class="it">Osservatorio sociotecnico sui futuri quantistici</span><span class="en">Sociotechnical Observatory on Quantum Futures</span></div>
+<p class="lead"><span class="it">Le tecnologie quantistiche circolano come futuro prima di esistere come oggetto. L'osservatorio segue politiche, capitali, notizie e risultati scientifici e li legge come luoghi in cui quel futuro viene costruito, finanziato e reso credibile.</span><span class="en">Quantum technologies circulate as a future before they exist as an object. The observatory follows policies, capital, news and scientific results and reads them as the places where that future is built, funded and made credible.</span></p>
+<div class="kpis" id="home-k"></div>
+<div class="ctas"><a class="btn" href="/it/politiche/" data-k="policy"><span class="it">Esplora le politiche</span><span class="en">Explore policies</span></a><a class="btn o" href="/it/toolkit/" data-k="toolkit"><span class="it">Apri il toolkit</span><span class="en">Open the toolkit</span></a></div>
+</div>
+<span class="biglogo lgh" role="img" aria-label="Logo Not Yet"></span>
+</div></div>
+<div class="band"><div class="wrap">
+<h2><span class="it">Questa settimana</span><span class="en">This week</span></h2>
+<p class="sub" id="home-upd"></p>
+<div class="week" id="home-w"></div>
+</div></div>
+<div class="band" id="nota-b" hidden><div class="wrap"><div class="nota-m" id="nota"></div></div></div>
+<div class="band"><div class="wrap">
+<h2><span class="it">Le sezioni</span><span class="en">Sections</span></h2>
+<div class="secs" style="margin-top:24px">
+<a href="/it/politiche/" data-k="policy"><div class="panel"><h3><span class="it">Politiche</span><span class="en">Policies</span></h3><p><span class="it">Strategie, leggi e dichiarazioni europee, nazionali e internazionali, su mappa e linea del tempo.</span><span class="en">European, national and international strategies, laws and statements on a map and timeline.</span></p></div></a>
+<a href="/it/dati/" data-k="data"><div class="panel"><h3><span class="it">Dati</span><span class="en">Data</span></h3><p><span class="it">Investimenti, fondi pubblici europei, opinione pubblica. E quanto cambiano i numeri a seconda di chi conta.</span><span class="en">Investment, European public funds, public opinion. And how much numbers change depending on who counts.</span></p></div></a>
+<a href="/it/notizie/" data-k="news"><div class="panel"><h3><span class="it">Notizie</span><span class="en">News</span></h3><p><span class="it">Stampa europea e internazionale organizzata per temi prioritari e registri narrativi.</span><span class="en">European and international press organised by priority issues and narrative registers.</span></p></div></a>
+<a href="/it/briefing/" data-k="briefing"><div class="panel"><h3><span class="it">Briefing scientifico</span><span class="en">Science briefing</span></h3><p><span class="it">Le pubblicazioni di sociologia e STS sul quantum, poi quelle di fisica e matematica.</span><span class="en">Sociology and STS publications on quantum, then physics and maths.</span></p></div></a>
+<a href="/it/toolkit/" data-k="toolkit"><div class="panel"><h3>Toolkit</h3><p><span class="it">Barometro, registro delle promesse, rete degli attori, andamento storico e un lettore critico da usare su ogni notizia.</span><span class="en">Barometer, promise ledger, actor network, historical trend and a critical reader for any news item.</span></p></div></a>
+<a href="/it/perche-la-sociologia/" data-k="approach"><div class="panel"><h3><span class="it">Perché la sociologia</span><span class="en">Why sociology</span></h3><p><span class="it">Perché la sociologia deve occuparsi del quantum, spiegato in modo semplice.</span><span class="en">Why sociology should care about quantum, explained simply.</span></p></div></a>
+</div>
+</div></div>
+</section>
+
+<style>
+.tmap{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;max-width:560px}
+.tile{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:600;border:1px solid var(--line);background:rgba(143,211,255,.04);color:var(--soft);cursor:default;transition:transform .2s,background .2s}
+.tile.has{background:var(--naz);color:#fff;border-color:var(--naz);cursor:pointer}
+.tile.has:hover,.tile.sel{transform:scale(1.12);box-shadow:0 0 0 2px #fff}
+.tile.eu{background:var(--ue);color:var(--sea);border-color:var(--ue);cursor:pointer}
+.intl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.intl button{font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--int);background:transparent;color:var(--int);cursor:pointer}
+.intl button.sel{background:var(--int);color:var(--sea)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-top:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tl{position:relative;height:200px;margin-top:10px}
+.tl .lane{position:absolute;left:0;right:0;height:1px;background:var(--line)}
+.tl .ll{position:absolute;left:0;font-size:12px;color:var(--soft);transform:translateY(-130%)}
+.tl .yr{position:absolute;bottom:0;font-size:12px;color:var(--soft);transform:translateX(-50%)}
+.tl .yt{position:absolute;top:0;bottom:18px;width:1px;background:rgba(143,211,255,.12)}
+.tl .dt{position:absolute;width:16px;height:16px;border-radius:50%;transform:translate(-50%,-50%) scale(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1);cursor:pointer;border:2px solid var(--bg)}
+.in .tl .dt{transform:translate(-50%,-50%) scale(1)}
+.tl .dt:hover{transform:translate(-50%,-50%) scale(1.5)!important}
+.fbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 8px}
+.docs{display:grid;gap:14px;margin-top:16px}
+.doc{display:grid;grid-template-columns:7em minmax(0,1fr);gap:18px}
+.doc time{color:var(--sky);font-size:15px}
+.doc h3{font-size:20px;line-height:1.25;margin-bottom:6px}
+.doc h3 a{color:var(--ink);text-decoration:none}
+.doc h3 a:hover{text-decoration:underline}
+.doc .meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.doc p{color:var(--soft);font-size:15px;margin:0}
+.doc .f{font-size:14px;margin-top:8px;color:var(--ink)}
+.new{background:var(--pink);color:#fff;border-color:var(--pink)}
+@media(max-width:640px){.doc{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="page" id="p-policy" data-p="policy" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">Osservatorio delle politiche</span><span class="en">Policy observatory</span></div>
+<h2><span class="it">Il futuro quantistico scritto dalle istituzioni</span><span class="en">The quantum future as written by institutions</span></h2>
+<p><span class="it">Strategie, proposte di legge, dichiarazioni e rapporti dell'Unione europea, degli Stati europei e degli attori internazionali. Ogni documento è codificato per livello, tipo e registro (sovranità, competitività, sicurezza, leadership, responsabilità).</span><span class="en">Strategies, bills, statements and reports from the European Union, European states and international actors. Each document is coded by level, type and register (sovereignty, competitiveness, security, leadership, responsibility).</span></p>
+<div class="kpis" id="pol-k"></div>
+</div>
+<div class="wrap">
+<div class="grid2">
+<div class="panel"><h3><span class="it">Europa</span><span class="en">Europe</span></h3><p class="sub"><span class="it">Seleziona un paese per filtrare i documenti. Il riquadro UE apre gli atti dell'Unione.</span><span class="en">Select a country to filter documents. The EU tile opens Union acts.</span></p>
+<div class="tmap" id="tmap"></div>
+<div class="legend"><span><i style="background:var(--ue)"></i><span class="it">Unione europea</span><span class="en">European Union</span></span><span><i style="background:var(--naz)"></i><span class="it">Paese con documenti registrati</span><span class="en">Country with recorded documents</span></span><span><i style="background:rgba(143,211,255,.1);border:1px solid var(--line)"></i><span class="it">Nessun documento registrato finora</span><span class="en">No document recorded yet</span></span></div>
+<h3 style="margin-top:26px"><span class="it">Internazionale</span><span class="en">International</span></h3>
+<div class="intl" id="intl"></div>
+</div>
+<div class="panel anim"><h3><span class="it">Linea del tempo</span><span class="en">Timeline</span></h3><p class="sub"><span class="it">Passa sui punti per leggere il documento, toccali per aprirlo nell'elenco.</span><span class="en">Hover a dot to read the document, tap it to jump to the list.</span></p>
+<div class="tl" id="tl"></div>
+<div class="legend"><span><i style="background:var(--ue)"></i>UE / EU</span><span><i style="background:var(--naz)"></i><span class="it">Nazionale</span><span class="en">National</span></span><span><i style="background:var(--int)"></i><span class="it">Internazionale</span><span class="en">International</span></span></div>
+<div style="margin-top:24px"><h3 style="font-size:18px"><span class="it">Registri dei documenti</span><span class="en">Document registers</span></h3><div id="pol-fr" style="margin-top:14px"></div></div>
+</div>
+</div>
+<div class="fbar">
+<div class="chips" id="pol-lv"></div>
+<input class="srch" type="search" id="pol-q" aria-label="Cerca" placeholder="">
+</div>
+<p class="sub" id="pol-c"></p>
+<div class="docs" id="docs"><ul class="arch-list"><li><h4><a href="https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies" target="_blank" rel="noopener">Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (interim final rule)</a></h4><p class="meta">Bureau of Industry and Security, Dipartimento del Commercio · 15 dicembre 2026</p><p>Introduce un obbligo di licenza mondiale per grandi sistemi di refrigerazione a elio, software per chip criogenici e componenti ottici ultrastabili, oltre a una tecnologia per semiconduttori. In vigore dal 15 dicembre, con commenti aperti fino al 16 febbraio 2027.</p></li><li><h4><a href="https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/" target="_blank" rel="noopener">National Quantum Technology Strategy 2027–2030</a></h4><p class="meta">Ministero delle comunicazioni (MCIT), Egitto · 11 dicembre 2026</p><p>Prima strategia egiziana: cinque pilastri, tredici iniziative, piattaforma ibrida quantistico-classica e nove progetti pilota entro il 2030, con preparazione alla crittografia post-quantistica.</p></li><li><h4><a href="https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf" target="_blank" rel="noopener">«A common European quantum ambition»: nota di dodici Stati membri al Consiglio Competitività</a></h4><p class="meta">Consiglio dell&#x27;UE (Danimarca, Austria, Belgio, Cipro, Estonia, Francia, Finlandia, Ungheria, Italia, Lettonia, Slovacchia, Spagna) · 1 dicembre 2026</p><p>Gli Stati firmatari accolgono la proposta di Quantum Act e chiedono che diventi il ponte fra eccellenza di laboratorio e scala industriale, con fonderie quantistiche e infrastrutture strategiche comuni.</p></li><li><h4><a href="https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act" target="_blank" rel="noopener">Proposta di regolamento Quantum Act, COM(2026) 965</a></h4><p class="meta">Commissione europea · 25 novembre 2026</p><p>Primo strumento legislativo europeo sulle tecnologie quantistiche. Coordina programmi nazionali ed europei tramite un Quantum Strategy Board, rafforza le catene di fornitura e accompagna la transizione alla crittografia post-quantistica. Gli allegati indicano circa 100 qubit logici per sistema entro il 2030 o poco dopo. È all&#x27;esame di Parlamento e Consiglio (procedura 2026/0365/COD); il gruppo Competitività e crescita del Consiglio ne ha messo in calendario la prima discussione l&#x27;11 dicembre.</p></li><li><h4><a href="https://www.mimit.gov.it/images/stories/documenti/allegati/2026_Report_Quantum.pdf" target="_blank" rel="noopener">Ecosistema industriale italiano delle tecnologie quantistiche: aggiornamento 2026</a></h4><p class="meta">MIMIT, con l&#x27;Osservatorio Quantum Computing &amp; Communication del Politecnico di Milano · 25 novembre 2026</p><p>Consultazione di 55 soggetti e censimento di 22 imprese native con sede in Italia. Segnala forniture lente, carenza di profili ingegneristici ibridi e un vuoto di finanziamento fra prototipo e prodotto.</p></li><li><h4><a href="https://www.tweedekamer.nl/downloads/document?id=2026D48409" target="_blank" rel="noopener">Rijksbrede Quantumstrategie: strategia quantistica dell&#x27;intero governo</a></h4><p class="meta">Governo dei Paesi Bassi (coordinamento del Ministero degli Affari economici e del Clima) · 5 ottobre 2026</p><p>Fissa al 2035 la leadership tecnologica e una minore dipendenza da fornitori esterni all&#x27;Unione. Chiede alle amministrazioni piani di migrazione alla crittografia post-quantistica entro il 2027 e, per gli usi ad alto rischio, il completamento entro il 2030.</p></li><li><h4><a href="https://www.regeringen.se/contentassets/3b82dc6d3f2d4e299cb288237dc4a988/sveriges-strategi-for-kvantteknikomradet.pdf" target="_blank" rel="noopener">Sveriges strategi för kvantteknikområdet</a></h4><p class="meta">Utbildningsdepartementet (Ministero dell&#x27;istruzione e della ricerca) · 18 agosto 2026</p><p>Prima strategia svedese, con cinque aree di obiettivi al 2036 tra cui competenze, coordinamento e protezione delle tecnologie strategiche. Un caso di strategia senza dotazione propria.</p></li><li><h4><a href="https://www.vie-publique.fr/files/rapport/pdf/304300.pdf" target="_blank" rel="noopener">Cour des comptes, «Le soutien à l&#x27;informatique quantique: premier bilan et perspectives»</a></h4><p class="meta">Cour des comptes · 1 luglio 2026</p><p>Primo bilancio pubblico della strategia francese: pilotaggio plurale, progetti lungo tutta la catena del valore, ruolo del privato nella formazione dottorale.</p></li><li><h4><a href="https://pace.coe.int/files/36246/html" target="_blank" rel="noopener">Quantum technologies and artificial intelligence: the need for a European anticipation and governance strategy (Doc. 16455)</a></h4><p class="meta">Assemblea parlamentare del Consiglio d&#x27;Europa, primo firmatario Damien Cottier · 26 giugno 2026</p><p>Mozione che chiede un rapporto sulle conseguenze della convergenza tra quantum e IA per diritti umani, democrazia e stato di diritto, compresa la tenuta della Convenzione quadro sull&#x27;IA. Il registro dei diritti entra nel discorso quantistico.</p></li><li><h4><a href="https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/" target="_blank" rel="noopener">Executive Order «Ushering in the Next Frontier of Quantum Innovation»</a></h4><p class="meta">Casa Bianca · 22 giugno 2026</p><p>Ordina l&#x27;aggiornamento della National Quantum Strategy entro 180 giorni e avvia uno sforzo nazionale per il primo computer quantistico capace di aprire «l&#x27;era della scoperta scientifica quantistica».</p></li><li><h4><a href="https://cigionlineorg.substack.com/p/why-quantum-governance-needs-more" target="_blank" rel="noopener">Raccomandazione OCSE sulle tecnologie quantistiche</a></h4><p class="meta">Consiglio OCSE · 28 maggio 2026</p><p>Primo standard intergovernativo per lo sviluppo e l&#x27;uso responsabile delle tecnologie quantistiche.</p></li><li><h4><a href="https://www.info.gouv.fr/actualite/souverainete-technologique-la-france-investit-1-milliard-d-euros-supplementaire-dans-la-strategie-nationale-quantique" target="_blank" rel="noopener">Aggiornamento della Stratégie nationale quantique e nuovo impegno France 2030</a></h4><p class="meta">Governo francese · 22 maggio 2026</p><p>Cinque anni dopo il lancio, la Francia rilancia verso «l&#x27;ordinateur quantique universel souverain» e una filiera europea. Impegno pubblico-privato oltre 3 miliardi al 2030.</p></li><li><h4><a href="https://www.banque-france.fr/en/press-release/g7-central-banks-publish-first-reference-report-quantum-technologies-and-their-implications" target="_blank" rel="noopener">G7 Central Banks, «Preparing for Quantum Technologies: Key Considerations for Financial Sector Participants»</a></h4><p class="meta">Gruppo di lavoro G7 delle banche centrali (Banque de France, Bank of Canada) · 11 maggio 2026</p><p>Primo rapporto pubblico delle banche centrali del G7: il quantum diventa questione sistemica per la stabilità finanziaria, fra opportunità e rischi crittografici.</p></li><li><h4><a href="https://hightech-agenda-deutschland.de/fileadmin/Redaktion/Media_Kit/Leporellos/Leporello_Quantentechnologien_HTAD-Roadmaps.pdf" target="_blank" rel="noopener">Hightech Agenda Deutschland: Technologie-Roadmap Quantentechnologien</a></h4><p class="meta">BMFTR · 1 maggio 2026</p><p>Concretizza gli obiettivi della Hightech Agenda: almeno due computer quantistici con correzione d&#x27;errore di livello europeo entro il 2030, consorzi scienza-industria, centri di trasferimento, formazione.</p></li><li><h4><a href="https://zoek.officielebekendmakingen.nl/blg-1249277.pdf" target="_blank" rel="noopener">Non-paper dei Paesi Bassi: priorità per un Quantum Act ambizioso</a></h4><p class="meta">Governo dei Paesi Bassi · 17 aprile 2026</p><p>Chiede di allineare finanziamenti nazionali, transfrontalieri ed europei, in particolare per start-up e scale-up.</p></li><li><h4><a href="https://www.ukri.org/news/uk-leads-the-world-into-the-quantum-age/" target="_blank" rel="noopener">Pacchetto fino a 2 miliardi di sterline e programma ProQure</a></h4><p class="meta">Governo del Regno Unito, UKRI · 17 marzo 2026</p><p>Programma di procurement pubblico per scalare il calcolo quantistico nazionale. A dicembre 140 milioni di sterline assegnati a undici aziende nella prima fase.</p></li><li><h4><a href="https://www.gov.pl/web/cyfryzacja/rozwoj-technologii-kwantowych-w-polsce--zaktualizowane-zalozenia-polityki" target="_blank" rel="noopener">Założenia Polityki Rozwoju Technologii Kwantowych 2025-2035 (versione aggiornata)</a></h4><p class="meta">Ministerstwo Cyfryzacji · 13 marzo 2026</p><p>Versione rivista dopo una consultazione pubblica con 238 osservazioni. La politica punta alla sovranità tecnologica attraverso un ecosistema nazionale integrato, con orizzonte al 2035.</p></li><li><h4><a href="https://www.china-briefing.com/news/chinas-quantum-technology-15th-fyp-commercialization/" target="_blank" rel="noopener">15° Piano quinquennale 2026–2030</a></h4><p class="meta">Assemblea nazionale del popolo · 12 marzo 2026</p><p>Il quantum è la prima delle «industrie del futuro». Le risorse si spostano dalla ricerca universitaria al sostegno alla commercializzazione: appalti pubblici, sussidi alla manifattura, applicazioni.</p></li><li><h4><a href="https://quantum.scnat.ch/en/science_and_innovation/swiss_quantum_strategy" target="_blank" rel="noopener">Swiss Quantum Strategy</a></h4><p class="meta">Swiss Quantum Commission (SCNAT) per la Segreteria di Stato SEFRI · 4 marzo 2026</p><p>Strategia redatta da esperti su mandato federale, senza annunci di governo. Propone di fare della Svizzera un polo internazionale e segnala l&#x27;assenza di una rete nazionale di distribuzione quantistica delle chiavi.</p></li><li><h4><a href="https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/quantum-strategy" target="_blank" rel="noopener">Parere del CESE sulla Quantum Europe Strategy (INT/1098)</a></h4><p class="meta">Comitato economico e sociale europeo, relatore Maurizio Mensi · 21 gennaio 2026</p><p>Il Comitato approva la strategia con 242 voti e un&#x27;astensione e lega il suo successo alla capacità di attrarre capitale privato e ridurre gli ostacoli amministrativi. È la voce delle parti sociali sul quantum europeo.</p></li><li><h4><a href="https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html" target="_blank" rel="noopener">An overview of national strategies and policies for quantum technologies</a></h4><p class="meta">OCSE · 15 gennaio 2026</p><p>Al novembre 2025, 18 Paesi OCSE più l&#x27;Unione europea hanno adottato una strategia formale. Il rapporto confronta governance, strumenti e il bilanciamento fra apertura, competizione e sicurezza.</p></li><li><h4><a href="https://quantumcomputingreport.com/senators-introduce-bipartisan-national-quantum-initiative-reauthorization-act-of-2026/" target="_blank" rel="noopener">National Quantum Initiative Reauthorization Act of 2026 (Senato)</a></h4><p class="meta">Senato degli Stati Uniti · 8 gennaio 2026</p><p>Proposta bipartisan per rinnovare il quadro federale del 2018, con nuovi centri NIST sul sensing e forte enfasi su manifattura interna e competizione globale.</p></li><li><h4><a href="https://www.consilium.europa.eu/en/meetings/compet/2025/12/09" target="_blank" rel="noopener">Modifica del regolamento EuroHPC per estenderlo alle tecnologie quantistiche</a></h4><p class="meta">Consiglio dell&#x27;UE · 9 dicembre 2025</p><p>Il Consiglio adotta l&#x27;orientamento generale che sposta la ricerca quantistica europea dentro l&#x27;impresa comune EuroHPC, che dal 2026 diventa la principale piattaforma attuativa.</p></li><li><h4><a href="https://www.mur.gov.it/it/strategia-italiana-le-tecnologie-quantistiche" target="_blank" rel="noopener">Strategia italiana per le tecnologie quantistiche</a></h4><p class="meta">MUR, MIMIT, Difesa, MAECI, ACN, DTD · 5 settembre 2025</p><p>Adottata dal Comitato interministeriale per la transizione digitale e pubblicata il 5 settembre 2025. Quattro assi: sviluppo scientifico e industriale, ecosistema integrato, internazionalizzazione e sicurezza, governance.</p></li><li><h4><a href="https://digital-strategy.ec.europa.eu/en/library/quantum-europe-strategy" target="_blank" rel="noopener">Quantum Europe Strategy: Quantum Europe in a Changing World, COM(2025) 363</a></h4><p class="meta">Commissione europea · 2 luglio 2025</p><p>Obiettivo: fare dell&#x27;Europa un leader globale entro il 2030. Cinque aree: ricerca e innovazione, infrastrutture, ecosistema, spazio e duale, competenze. Annuncia il Quantum Act e due Grand Challenge (calcolo fault-tolerant e PNT quantistico).</p></li><li><h4><a href="https://g7.canada.ca/en/news-and-media/news/kananaskis-common-vision-for-the-future-of-quantum-technologies" target="_blank" rel="noopener">Kananaskis Common Vision for the Future of Quantum Technologies</a></h4><p class="meta">Leader del G7 · 17 giugno 2025</p><p>Istituisce un gruppo di lavoro congiunto G7, bandi volontari comuni, dialoghi di policy e valutazioni degli impatti sociali verso applicazioni commerciali e di difesa.</p></li><li><h4><a href="https://aeneas-office.org/2025/04/28/chips-ju-accelerates-quantum-innovation-with-the-selection-of-six-consortia-chips-ju-press-release/" target="_blank" rel="noopener">Chips JU: selezione di sei consorzi per le linee pilota di chip quantistici</a></h4><p class="meta">Chips Joint Undertaking · 28 aprile 2025</p><p>Il Chips Joint Undertaking seleziona sei consorzi per le prime linee pilota europee ad accesso aperto per la produzione di chip quantistici, dai superconduttori agli atomi neutri. La promessa di sovranità passa dalla fabbricazione industriale.</p></li><li><h4><a href="https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2025/20250424-quantum-technologies-strategy.aspx" target="_blank" rel="noopener">Estrategia de Tecnologías Cuánticas de España 2025–2030</a></h4><p class="meta">Ministero per la Trasformazione digitale; Ministero della Scienza · 24 aprile 2025</p><p>Prima strategia nazionale spagnola, presentata al Forum tecnologico OCSE di Madrid. Lega competitività nazionale e sovranità digitale europea.</p></li><li><h4><a href="https://thequantuminsider.com/2025/04/25/finlands-quantum-strategy-published-outlines-eight-measures-to-strengthen-nations-leadership-position-in-quantum/" target="_blank" rel="noopener">Strategia finlandese per le tecnologie quantistiche</a></h4><p class="meta">Governo finlandese · 24 aprile 2025</p><p>Otto interventi su formazione, infrastrutture e accesso dell&#x27;industria ai sistemi quantistici; la Finlandia punta su focalizzazione e agilità più che sugli aiuti di Stato.</p></li><li><h4><a href="https://digital-strategy.ec.europa.eu/en/library/european-declaration-quantum-technologies" target="_blank" rel="noopener">European Declaration on Quantum Technologies («Quantum Pact»)</a></h4><p class="meta">Stati membri dell&#x27;UE, su iniziativa della Presidenza spagnola del Consiglio · 6 dicembre 2023</p><p>Dichiarazione con cui gli Stati membri si impegnano a coordinare ricerca, infrastrutture e investimenti per fare dell&#x27;Europa la «quantum valley» del mondo. Firmata inizialmente da undici Stati, oggi sottoscritta da tutti.</p></li><li><h4><a href="https://www.gov.ie/en/publication/126b4-quantum-2030-a-national-quantum-technologies-strategy-for-ireland" target="_blank" rel="noopener">Quantum 2030: strategia nazionale irlandese per le tecnologie quantistiche</a></h4><p class="meta">Department of Further and Higher Education, Research, Innovation and Science · novembre 2023</p><p>Prima strategia irlandese, organizzata in quattro pilastri e un quinto «entangled» che li attraversa. L&#x27;obiettivo al 2030 è fare dell&#x27;Irlanda un polo competitivo, facendo leva sulla presenza delle grandi imprese tecnologiche nel paese.</p></li><li><h4><a href="https://nordforsk.org/node/1688" target="_blank" rel="noopener">National Strategy for Quantum Technology 2023–2027</a></h4><p class="meta">Governo danese · 1 settembre 2023</p><p>Doppio binario fra ricerca fondamentale e commercializzazione; prevede Quantum House Denmark come centro di prova nazionale e uno sviluppo sicuro e responsabile.</p></li><li><h4><a href="https://dserver.bundestag.de/btd/20/066/2006610.pdf" target="_blank" rel="noopener">Handlungskonzept Quantentechnologien der Bundesregierung</a></h4><p class="meta">Governo federale · 28 aprile 2023</p><p>Il quadro federale che ha guidato i finanziamenti fino al 2026, con l&#x27;obiettivo di portare Germania ed Europa ai vertici e di formare personale qualificato.</p></li></ul></div>
+</div>
+<div class="band"></div>
+</section>
+
+<style>
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end;margin-top:10px}
+.sq{display:grid;justify-items:center;gap:10px;text-align:center;font-size:14px;color:var(--soft)}
+.sq i{display:block;background:var(--sky);border-radius:4px;width:0;height:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1),height 1.4s cubic-bezier(.2,.8,.2,1)}
+.sq.pr i{background:none;border:2px dashed var(--pink)}
+.in .sq i{width:var(--s);height:var(--s)}
+.sq b{font-size:22px;color:var(--ink);font-weight:500}
+.tog{display:flex;gap:8px;margin-bottom:16px}
+.stack{display:flex;height:44px;border-radius:8px;overflow:hidden;background:rgba(143,211,255,.08)}
+.stack span{display:flex;align-items:center;padding:0 12px;font-size:14px;font-weight:600;white-space:nowrap;transition:flex-basis 1s cubic-bezier(.2,.8,.2,1);overflow:hidden}
+.big1{font-size:clamp(48px,6vw,72px);font-weight:300;line-height:1;color:var(--ink)}
+.big1 small{font-size:18px;color:var(--soft)}
+</style>
+<section class="page" id="p-data" data-p="data" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">Dati e indicatori</span><span class="en">Data and indicators</span></div>
+<h2><span class="it">Il quantum in cifre, e chi le produce</span><span class="en">Quantum in figures, and who produces them</span></h2>
+<p><span class="it">Gli indicatori sul quantum sono a loro volta dispositivi di futuro: ogni fonte conta cose diverse e ogni cifra viene citata per sostenere un racconto. Qui le cifre osservate restano separate dalle proiezioni, e ogni valore porta la sua fonte.</span><span class="en">Quantum indicators are themselves devices of the future: each source counts different things and each figure is quoted to support a story. Here observed figures are kept apart from projections, and every value carries its source.</span></p>
+</div>
+<div class="wrap"><div class="grid2" id="data-g"></div></div>
+<div class="band"></div>
+</section>
+
+<style>
+.issues{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.issue{cursor:pointer;text-align:left;font:inherit;color:var(--ink);width:100%}
+.issue[aria-pressed=true]{border-color:var(--pink);box-shadow:0 0 0 1px var(--pink)}
+.issue .n{font-size:40px;font-weight:300;color:var(--pink);line-height:1}
+.issue h3{font-size:19px;margin:8px 0}
+.issue p{font-size:14px;color:var(--soft);margin:0}
+.nl{display:grid;gap:0;margin-top:12px}
+.ni{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.ni time{color:var(--sky);font-size:14px}
+.ni a.t{color:var(--ink);text-decoration:none;font-size:18px;line-height:1.3}
+.ni a.t:hover{text-decoration:underline}
+.ni .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:13px;color:var(--soft);align-items:center}
+@media(max-width:960px){.issues{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.issues{grid-template-columns:minmax(0,1fr)}.ni{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="page" id="p-news" data-p="news" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">Notizie e temi prioritari</span><span class="en">News and priority issues</span></div>
+<h2><span class="it">Come la stampa racconta il quantum</span><span class="en">How the press tells the quantum story</span></h2>
+<p><span class="it">Notizie giornalistiche europee, italiane e internazionali, raggruppate in temi prioritari. Ogni notizia è codificata per registro narrativo e per attori della quadrupla elica.</span><span class="en">European, Italian and international press, grouped into priority issues. Each item is coded by narrative register and by quadruple-helix actors.</span></p>
+</div>
+<div class="wrap">
+<div class="issues" id="issues"></div>
+<div class="panel anim" style="margin-top:20px"><h3><span class="it">Distanza fra promessa e prova</span><span class="en">Gap between promise and evidence</span></h3><p class="sub"><span class="it">Per ogni notizia: densità immaginativa del racconto meno stabilizzazione di ciò che racconta (un piano o una stima vale 1, un annuncio o una proposta 2, un risultato validato o una decisione finanziata 3, un sistema o una norma in uso 4). A destra dello zero il racconto anticipa la prova. Passa su una barra per la codifica.</span><span class="en">For each item: imaginative density of the story minus stabilisation of what it reports (a plan or estimate scores 1, an announcement or proposal 2, a validated result or funded decision 3, a system or rule in use 4). Right of zero, the story runs ahead of the evidence. Hover a bar for the coding.</span></p><div class="kpis" id="ng-k" style="margin:0 0 18px"></div><div id="ngap"></div></div>
+<div class="panel anim" style="margin-top:20px"><h3><span class="it">Statuto della prova</span><span class="en">Status of evidence</span></h3><p class="sub"><span class="it">Su che tipo di fonte poggia ogni notizia. Passa su una barra per vedere quali notizie rientrano nella categoria.</span><span class="en">What kind of source each news item rests on. Hover a bar to see which items fall in the category.</span></p><div class="kpis" id="np-k" style="margin:0 0 18px"></div><div id="np"></div><p class="note" id="np-t"></p></div>
+<div class="panel anim" style="margin-top:20px"><h3><span class="it">Rete semantica dei titoli</span><span class="en">Semantic network of headlines</span></h3><p class="sub"><span class="it">I termini che ricorrono in almeno due titoli, collegati quando compaiono nello stesso titolo. La dimensione del nodo segue la frequenza; il termine «quantum» è escluso perché presente ovunque. La rete cambia con la lingua del sito.</span><span class="en">Terms appearing in at least two headlines, linked when they occur in the same headline. Node size follows frequency; the term "quantum" is excluded because it appears everywhere. The network changes with the site language.</span></p><div id="sn" class="scroll"></div><p class="note" id="sn-t"></p></div>
+<div class="panel anim" style="margin-top:20px"><h3><span class="it">Che cosa dicono le istituzioni, che cosa racconta la stampa</span><span class="en">What institutions say, what the press tells</span></h3><p class="sub"><span class="it">Quota di documenti istituzionali e di notizie in cui compare ciascuna famiglia di frame. Un documento può avere più frame, una notizia uno solo. Passa sulle barre per vedere quali frame sono raggruppati.</span><span class="en">Share of institutional documents and news items in which each family of frames appears. A document can carry several frames, a news item only one. Hover on the bars to see which frames are grouped.</span></p><div class="cw" id="cw"></div><p class="note" id="cw-t"></p></div>
+<div class="fbar"><div class="chips" id="news-r"></div></div>
+<p class="sub" id="news-c"></p>
+<div class="panel"><div class="nl" id="nl"><ul class="arch-list"><li><h4><a href="https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html" target="_blank" rel="noopener">JPMorgan punta a completare il passaggio alla crittografia post-quantistica entro luglio 2027</a></h4><p class="meta">Reuters, via Yahoo Finance · 17 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/" target="_blank" rel="noopener">La britannica ORCA Computing raccoglie 32 milioni di sterline per i suoi acceleratori fotonici</a></h4><p class="meta">Quantum Computing Report · 17 dicembre 2026</p></li><li><h4><a href="https://www.meteoweb.eu/2026/12/computer-quantistici-nello-spazio-cosi-lalgoritmo-italiano-batte-la-nasa/1002016704/" target="_blank" rel="noopener">Università di Milano e ASI provano un algoritmo ibrido quantistico per pianificare i satelliti COSMO-SkyMed</a></h4><p class="meta">MeteoWeb · 17 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/" target="_blank" rel="noopener">QphoX raccoglie 25 milioni di euro per collegare processori quantistici con la fibra ottica</a></h4><p class="meta">Quantum Computing Report · 16 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/" target="_blank" rel="noopener">Il consorzio pubblico-privato QuantumCT compra da D-Wave un computer quantistico a 17 qubit per 15 milioni di dollari</a></h4><p class="meta">Quantum Computing Report · 16 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/" target="_blank" rel="noopener">Gli Stati Uniti impongono licenze di esportazione mondiali su refrigerazione, software e ottica per il quantum</a></h4><p class="meta">Quantum Computing Report · 16 dicembre 2026</p></li><li><h4><a href="https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/" target="_blank" rel="noopener">IBM prevede 30 miliardi di dollari l&#x27;anno di ricavi dal quantum entro un decennio</a></h4><p class="meta">DCD · 15 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/" target="_blank" rel="noopener">Telia, Nokia e QMill provano una cifratura ibrida su una stazione 5G commerciale in Finlandia</a></h4><p class="meta">Quantum Computing Report · 15 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/" target="_blank" rel="noopener">C12 lascia il programma francese PROQCIMA: i suoi tempi non coincidono con le scadenze dello Stato</a></h4><p class="meta">Quantum Computing Report · 14 dicembre 2026</p></li><li><h4><a href="https://www.osservatoriorecovery.it/tecnologie-quantistiche-dal-fondo-sviluppo-e-coesione-20-milioni-per-il-primo-bando-mimit-dopo-il-pnrr-servirebbe-un-piano-da-un-miliardo/" target="_blank" rel="noopener">Primo bando MIMIT da 20 milioni per il quantum: il decreto è all&#x27;esame della Corte dei conti</a></h4><p class="meta">Osservatorio Recovery Plan · 14 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/" target="_blank" rel="noopener">QuamCore raccoglie 34 milioni di dollari in un round Series A-1</a></h4><p class="meta">Quantum Computing Report · 14 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/" target="_blank" rel="noopener">Due ricercatori riproducono su CPU ordinarie il test dei «Quantum Echoes» di Google</a></h4><p class="meta">Quantum Computing Report · 12 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/" target="_blank" rel="noopener">L&#x27;Egitto pubblica la sua prima strategia nazionale quantistica 2027–2030</a></h4><p class="meta">Quantum Computing Report · 12 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/news/" target="_blank" rel="noopener">QuTech dimostra lo shuttling di spin fra registri separati in germanio</a></h4><p class="meta">Quantum Computing Report · 11 dicembre 2026</p></li><li><h4><a href="https://quantumzeitgeist.com/category/quantum-computing-news/" target="_blank" rel="noopener">Planqc UK guida un progetto da 14 milioni di sterline sul calcolo fault-tolerant</a></h4><p class="meta">Quantum Zeitgeist · 11 dicembre 2026</p></li><li><h4><a href="https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026/" target="_blank" rel="noopener">Crunchbase: alle start-up del calcolo quantistico 6,5 miliardi di dollari nel 2026, contro i 4,1 del 2025</a></h4><p class="meta">InfoMoney · 10 dicembre 2026</p></li><li><h4><a href="https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/" target="_blank" rel="noopener">Italia alla prova del Quantum Act: secondo un rapporto servono 200 milioni l&#x27;anno</a></h4><p class="meta">CorCom · 10 dicembre 2026</p></li><li><h4><a href="https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html" target="_blank" rel="noopener">Google installerà al MIT il suo primo computer quantistico on-premises</a></h4><p class="meta">The CODEW · 9 dicembre 2026</p></li><li><h4><a href="https://www.qputer.com/" target="_blank" rel="noopener">Atom Computing raccoglie 355 milioni di dollari con una valutazione di 5,9 miliardi</a></h4><p class="meta">qputer · 8 dicembre 2026</p></li><li><h4><a href="https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html" target="_blank" rel="noopener">EeroQ annuncia il chip Maple Lake, «piattaforma per oltre 10.000 qubit futuri»</a></h4><p class="meta">PR Newswire · 8 dicembre 2026</p></li><li><h4><a href="https://lespresso.it/c/opinioni/2026/12/8/innovazione-aziende-quantum-finanziamenti-ricerca-universita/66218" target="_blank" rel="noopener">L&#x27;Espresso: il quantum italiano è «un vetro di Murano», finiti i fondi PNRR</a></h4><p class="meta">L&#x27;Espresso · 8 dicembre 2026</p></li><li><h4><a href="https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026" target="_blank" rel="noopener">Le svolte del 2026: Quantinuum esegue un calcolo fault-tolerant su Helios con GPU NVIDIA</a></h4><p class="meta">Interesting Engineering · 5 dicembre 2026</p></li><li><h4><a href="https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf" target="_blank" rel="noopener">Dodici Stati membri firmano una nota comune a sostegno del Quantum Act</a></h4><p class="meta">Consiglio dell&#x27;UE · 3 dicembre 2026</p></li><li><h4><a href="https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/amp/" target="_blank" rel="noopener">EuroHPC seleziona 16 start-up europee per la Quantum Computing Grand Challenge</a></h4><p class="meta">Quantum Computing Report · 1 dicembre 2026</p></li><li><h4><a href="https://www.corrierecomunicazioni.it/digital-economy/quantum-accelera-la-corsa-alle-applicazioni-pratiche/" target="_blank" rel="noopener">Osservatorio del Politecnico di Milano: il quantum passa dalla ricerca agli ambienti produttivi</a></h4><p class="meta">CorCom · 26 novembre 2026</p></li><li><h4><a href="https://thequantuminsider.com/2026/11/25/european-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund/" target="_blank" rel="noopener">La Commissione propone il Quantum Act e un Sovereign Tech Equity Fund</a></h4><p class="meta">The Quantum Insider · 25 novembre 2026</p></li><li><h4><a href="https://www.hpcwire.com/off-the-wire/pasqal-leads-eu-backed-project-on-quantum-error-correction/" target="_blank" rel="noopener">Pasqal coordina CoPaNA, progetto del Fondo europeo per la difesa sulla correzione d&#x27;errore</a></h4><p class="meta">HPCwire · 24 novembre 2026</p></li></ul></div></div>
+</div>
+<div class="band"></div>
+</section>
+
+<style>
+.mx{display:grid;grid-template-columns:26px minmax(0,1fr);grid-template-rows:minmax(0,1fr) 26px;gap:6px}
+.mx .yl{writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;color:var(--soft);text-align:center}
+.mx .xl{grid-column:2;font-size:13px;color:var(--soft);text-align:center}
+.box{position:relative;aspect-ratio:1.6;border:1px solid var(--line);border-radius:6px;background:linear-gradient(var(--line),var(--line)) 50% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat,radial-gradient(circle at 0 0,rgba(255,92,138,.18),transparent 55%)}
+.q{position:absolute;font-size:12px;color:var(--soft);padding:10px;max-width:48%}
+.q b{display:block;color:var(--ink);font-size:14px;font-weight:600}
+.dot{position:absolute;left:50%;bottom:50%;transform:translate(-50%,50%);display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1),bottom 1.2s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.dot i{width:18px;height:18px;border-radius:50%;flex:none;border:2px solid var(--bg);box-shadow:0 0 0 2px currentColor,0 0 18px currentColor;animation:pulse 2.4s ease-in-out infinite}
+.ev{border-top:1px solid var(--line);padding:22px 0}
+.ev h3{font-size:clamp(20px,2.4vw,26px);margin:10px 0 6px}
+.ev .cite{color:var(--soft);font-size:15px;margin:0 0 12px}
+.ev dl{display:grid;grid-template-columns:11em minmax(0,1fr);margin:0}
+.ev dt,.ev dd{padding:9px 0;border-top:1px solid rgba(31,65,104,.6);margin:0;font-size:15px}
+.ev dt{font-weight:600;padding-right:14px}
+.ev dd.sts{background:rgba(255,92,138,.07);padding:10px 12px;border-left:3px solid var(--pink)}
+@media(max-width:640px){.ev dl{grid-template-columns:minmax(0,1fr)}.ev dt{padding-bottom:0}.dot span{display:none}}
+.soc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pb{display:flex;flex-direction:column}
+.pb .top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--soft)}
+.pb h3{font-size:20px;line-height:1.3;margin:12px 0 6px}
+.pb h3 a{color:var(--ink);text-decoration:none}.pb h3 a:hover{text-decoration:underline}
+.pb .au{font-size:14px;color:var(--sky);margin:0 0 10px}
+.pb p{font-size:15px;color:var(--soft)}
+.pb .why{margin-top:auto;font-size:14px;border-left:3px solid var(--pink);padding:8px 12px;background:rgba(255,92,138,.06);color:var(--ink)}
+@media(max-width:860px){.soc{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:500}
+</style>
+<section class="page" id="p-briefing" data-p="briefing" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">Briefing scientifico settimanale</span><span class="en">Weekly science briefing</span></div>
+<h2><span class="it">Che cosa dicono le scienze sociali sul quantum</span><span class="en">What the social sciences say about quantum</span></h2>
+<p><span class="it">In primo piano le pubblicazioni che legano le tecnologie quantistiche, e le tecnologie emergenti in generale, alla sociologia, agli studi sociali della scienza, all'etica e alla comunicazione.</span><span class="en">First, publications linking quantum technologies, and emerging technologies more broadly, to sociology, science and technology studies, ethics and communication.</span></p>
+<div class="kpis" id="br-k"></div>
+<p class="note" style="max-width:62em;font-size:15px;color:var(--ink)"><span class="it">Le tecnologie emergenti vengono definite come tecnologie radicalmente nuove e in crescita relativamente rapida, dotate di una certa coerenza nel tempo, con un impatto potenzialmente rilevante sui sistemi socioeconomici che resta però incerto e ambiguo nella fase di emergenza. Oltre alle Quantum Tech ci sono ad esempio: intelligenza artificiale, sistemi decisionali automatizzati, digital twin, ecc.</span><span class="en">Emerging technologies are defined as radically novel and relatively fast-growing technologies with a certain coherence over time, whose potentially prominent impact on socio-economic systems remains uncertain and ambiguous during emergence. Besides quantum technologies, examples include artificial intelligence, automated decision systems, digital twins, etc.</span><br><span style="font-size:13px;color:var(--soft)">Rotolo, D., Hicks, D., &amp; Martin, B. R. (2015). What is an emerging technology? <i>Research Policy</i>, 44(10), 1827–1843.</span></p>
+</div>
+<div class="wrap">
+<div class="fbar"><div class="chips" id="so-f"></div><input class="srch" type="search" id="so-q" aria-label="Cerca"></div>
+<p class="sub" id="so-c"></p>
+<div class="soc" id="soc"><ul class="arch-list"><li><h4><a href="https://journals.sagepub.com/doi/10.1177/20539517261509270" target="_blank" rel="noopener">The devil is in the details: The AI Act and the politics of value specification in European AI governance</a></h4><p class="meta">Scharlach, R., Reynolds, CJ, Kuznetsova, V., Hallinan, B., Katzenbach, C. · Big Data &amp; Society, 13(4) · 24 novembre 2026</p><p>Confronta l&#x27;AI Act con le dichiarazioni di policy europee di cinque imprese dell&#x27;intelligenza artificiale. Attori pubblici e privati richiamano gli stessi valori, ma divergono su che cosa significhino «miglioramento» e «autenticità» e su chi risponda di accuratezza e controllo.</p><p class="why">Il metodo si può trasferire al Quantum Act, dove la parola sovranità attende ancora una specificazione condivisa.</p></li><li><h4><a href="https://academic.oup.com/sd/advance-article/doi/10.1093/secdia/xhag013/9089986" target="_blank" rel="noopener">Contesting sociotechnical imaginaries: the technopolitics of artificial intelligence/cybersecurity convergence</a></h4><p class="meta">Muller, L. P., Stevens, T. · Security Dialogue (advance article) · 18 novembre 2026</p><p>Ricostruisce, con documenti governativi e 37 interviste, come fra 2022 e 2024 il Regno Unito abbia legato intelligenza artificiale e cybersicurezza. Gli immaginari delle grandi imprese orientano la politica pubblica e restringono le visioni alternative del futuro.</p><p class="why">Segue un immaginario mentre si stabilizza nelle istituzioni, il passaggio che l&#x27;osservatorio studia per la crittografia post-quantistica.</p></li><li><h4><a href="https://journals.sagepub.com/doi/10.1177/20539517261500657" target="_blank" rel="noopener">Dreams of rebirth: revisiting China&#x27;s AI imaginaries in the post-DeepSeek era</a></h4><p class="meta">Leo-Liu, J., Yang, Y., Gu, Q. · Big Data &amp; Society, 13(4) · 7 novembre 2026</p><p>Trentatré interviste a esperti, 65 podcast e lavoro sul campo in quattro città mostrano un immaginario che gli autori chiamano «rebirthism»: la Silicon Valley perde la sua aura mentre l&#x27;innovazione nazionale ne acquista una nuova.</p><p class="why">Aiuta a leggere il posto del quantum fra le industrie del futuro nel 15° Piano quinquennale cinese.</p></li><li><h4><a href="https://ideas.repec.org/a/eee/respol/v55y2026i9s0048733326001733.html" target="_blank" rel="noopener">Risk and the discursive construction of quantum technologies in Australia: How geopolitical and economic threats are used in hyping emerging technologies</a></h4><p class="meta">Skoff, G., Daymond, J., Maguire, S. · Research Policy, 55(9) · novembre 2026</p><p>Analizza l&#x27;hype che accompagna il passaggio del quantum dall&#x27;università all&#x27;industria in Australia. Rischio e responsabilità entrano nel discorso, ma la costruzione del rischio geopolitico ed economico prevale e ridefinisce che cosa conta come sviluppo responsabile.</p><p class="why">Propone un modello discorsivo, fondato sulla sociologia delle aspettative, che si presta a leggere anche il registro della sovranità nel Quantum Act europeo.</p></li><li><h4><a href="https://arxiv.org/abs/2610.37054" target="_blank" rel="noopener">Mapping Artistic Engagement with Quantum Technologies</a></h4><p class="meta">Schmidt, A., Ok, O., Zeynioğlu, D. İ., Seskir, Z. C. · arXiv:2610.37054 · 28 ottobre 2026</p><p>Classifica 281 opere realizzate fra il 2010 e l&#x27;agosto 2025, dall&#x27;ispirazione quantistica all&#x27;uso diretto dell&#x27;hardware. Il corpus cresce dopo il 2019 e pochi artisti ne producono una parte ampia.</p><p class="why">L&#x27;arte è un luogo in cui il futuro quantistico prende forma pubblica fuori dai laboratori e dai ministeri.</p></li><li><h4><a href="https://arxiv.org/abs/2610.16939" target="_blank" rel="noopener">Foundations for a Lens of Quantum Governance</a></h4><p class="meta">Huizing Lemstra, S. K., Propp, T. B. · arXiv:2610.16939 · 12 ottobre 2026</p><p>Sostiene che il quantum incide sulla governance attraverso i suoi requisiti tecnici e infrastrutturali, che spostano rapporti di autorità e responsabilità già esistenti. Applica questa lente a cinque casi, dal calcolo al sensing duale.</p><p class="why">Ridimensiona l&#x27;idea che il quantum richieda istituzioni del tutto nuove, presupposto frequente nelle strategie.</p></li><li><h4><a href="https://e-jlia.com/index.php/jlia/article/view/2373" target="_blank" rel="noopener">Technological Sovereignty and the New Digital Geopolitics: Comparative Quantum Governance in China, the United States, and the European Union</a></h4><p class="meta">Journal of Liberty and International Affairs, 12(2), 165–185 · 23 settembre 2026</p><p>Confronta documenti di policy e standard 2018–2026 di Cina, Stati Uniti e Unione europea e propone un quadro configurazionale fra direzione statale, mercato e standard internazionali.</p><p class="why">Utile per leggere comparativamente i documenti raccolti nella pagina Politiche.</p></li><li><h4><a href="https://link.springer.com/article/10.1007/s11569-026-00522-2" target="_blank" rel="noopener">Current and Future Directions for Responsible Quantum Technologies: A ResQT Community Perspective</a></h4><p class="meta">Schmidt, A., Artaud, A., Aydinoglu, A. U. et al. · Ethics and Society (Springer), 20(3), 28 · 3 settembre 2026</p><p>La comunità ResQT chiede che la responsabilità diventi parte integrante dello sviluppo quantistico e non un&#x27;aggiunta finale. Trae lezioni dall&#x27;intelligenza artificiale e dalle nanotecnologie e discute i divari quantistici.</p><p class="why">È il quadro di riferimento attuale della comunità che lavora su quantum e responsabilità.</p></li><li><h4><a href="https://arxiv.org/abs/2608.20808" target="_blank" rel="noopener">Making Sense of Quantum Technology: Nuance and Comparison in Non-Expert Stakeholder Communication</a></h4><p class="meta">Löffler, F., van Veenen, L., Karami, M. U., Cramer, J. · arXiv:2608.20808 · 21 agosto 2026</p><p>Dodici interviste semistrutturate a figure non esperte, fra cui decisori pubblici e giornalisti. Il quantum viene raccontato in termini socioeconomici e per confronto con altre tecnologie emergenti come l&#x27;intelligenza artificiale.</p><p class="why">Documenta la traduzione del quantum presso chi scrive le politiche e le notizie raccolte dall&#x27;osservatorio.</p></li><li><h4><a href="https://nomadit.co.uk/conference/easst2026/paper/101021" target="_blank" rel="noopener">The quantum computer trap. Critical stance for a sociology of the &quot;second quantum revolution&quot;</a></h4><p class="meta">Alauzen, M., Saulpic, D. · EASST 2026 · luglio 2026</p><p>A partire dal caso francese, legge la corsa al computer quantistico come una trappola che tiene insieme particelle, scienziati, denaro pubblico e questioni democratiche, frutto di una depoliticizzazione precoce.</p><p class="why">Dialoga con la strategia francese e con il rapporto della Cour des comptes registrati nell&#x27;osservatorio.</p></li><li><h4><a href="https://link.springer.com/article/10.1140/epjqt/s40507-026-00531-w" target="_blank" rel="noopener">Dual-use, quantum technologies, and responsible innovation: the challenges of responsible quantum in defence</a></h4><p class="meta">EPJ Quantum Technology, 13, 71 · 16 giugno 2026</p><p>Esamina le tecnologie quantistiche alla luce del duplice uso civile e militare e propone di integrare l&#x27;innovazione responsabile nel loro sviluppo, con valutazioni etiche sensibili al contesto.</p><p class="why">Il registro della sicurezza è fra i più frequenti nei documenti istituzionali dell&#x27;osservatorio.</p></li><li><h4><a href="https://link.springer.com/article/10.1007/s44206-026-00269-z" target="_blank" rel="noopener">The quantum hype in the scientific sphere: expectations of the future of quantum technology in peer-reviewed literature</a></h4><p class="meta">Karami, M. U., Cramer, J. · Digital Society (Springer) · giugno 2026</p><p>Studia le aspettative sul futuro del quantum dentro la letteratura scientifica stessa, usando il concetto STS di aspettativa. I casi d&#x27;uso promessi circolano anche fra scienziati lontani dal nucleo della comunità quantistica.</p><p class="why">Mostra che la densità immaginativa nasce già negli articoli peer-reviewed, prima della stampa: un punto di contatto diretto con le schede del briefing.</p></li><li><h4><a href="https://www.csiro.au/-/media/Science-Connect/Public-dialogue/CSIRO-Exploring-Public-Dialogue-on-Quantum-Technologies.pdf" target="_blank" rel="noopener">Exploring Public Dialogue on Quantum Technologies: Insights and lessons from a pilot engagement</a></h4><p class="meta">CSIRO · CSIRO, Australia · giugno 2026</p><p>Un dialogo pubblico pilota mostra che anche chi conosce poco il quantum partecipa in modo significativo ragionando su valori ed esperienza quotidiana, senza bisogno di competenze tecniche.</p><p class="why">Un esempio concreto di come la società civile può entrare nel futuro quantistico prima che sia deciso.</p></li><li><h4><a href="https://link.springer.com/chapter/10.1007/978-3-032-11497-6_7" target="_blank" rel="noopener">Tinkering With the Planet: The Contested Imaginaries of a Digital Twin Earth</a></h4><p class="meta">Rothe, D. · In Becker, S., Fladvad, B. (a cura di), Contested Imaginaries of Future Technologies, Palgrave Macmillan, 163–188 · 13 maggio 2026</p><p>Studia il progetto europeo di un gemello digitale della Terra, che unisce satelliti, modelli e intelligenza artificiale per prevedere i rischi ambientali. Si basa su osservazione di eventi, analisi del discorso di policy e 22 interviste.</p><p class="why">Un altro caso europeo in cui un&#x27;infrastruttura esiste come visione contesa prima che come sistema in uso.</p></li><li><h4><a href="https://link.springer.com/article/10.1007/s44206-026-00251-9" target="_blank" rel="noopener">Shaping Quantum Futures: When, Who and Why Australians Engage with Quantum Innovation</a></h4><p class="meta">McCrea, R., Coates, R., Golley, S. et al. · Digital Society (Springer), 5, 13 · 2 aprile 2026</p><p>Survey sulla popolazione australiana: consapevolezza del quantum, percezione di rischi e benefici e disponibilità a partecipare alle diverse fasi dello sviluppo. La curiosità pubblica è un&#x27;occasione per un coinvolgimento precoce.</p><p class="why">Dà voce alla quarta elica, quasi assente nelle notizie che l&#x27;osservatorio registra.</p></li><li><h4><a href="https://link.springer.com/article/10.1007/s11569-026-00496-1" target="_blank" rel="noopener">Quantum for Whom? Situating Ethical Risks in Quantum Technologies&#x27; Innovation Context</a></h4><p class="meta">Barea, M. A. · NanoEthics (Springer), 20, 7 · 29 gennaio 2026</p><p>Rassegna critica interpretativa: i fondamenti etici del quantum si stanno già formando dentro il suo contesto di innovazione, prima che le tecnologie siano mature.</p><p class="why">La domanda «per chi?» è la stessa che l&#x27;osservatorio pone a strategie e investimenti.</p></li><li><h4><a href="https://www.universiteitleiden.nl/en/research/research-output/science/in-a-state-of-superposition-exploring-ineffective-public-communication-about-quantum-technology" target="_blank" rel="noopener">In a State of Superposition: Exploring (In)Effective Public Communication About Quantum Technology</a></h4><p class="meta">Meinsma, A. L. · Università di Leiden · 28 gennaio 2026</p><p>Verifica empiricamente quattro problemi della comunicazione pubblica del quantum, fra cui la rappresentazione come qualcosa di enigmatico e il ricorso a una cornice ristretta di bene pubblico.</p><p class="why">Offre categorie già validate per codificare i registri narrativi delle notizie.</p></li><li><h4><a href="https://sciencemediahub.eu/files/live/sites/eprsStoaEsmh/files/2026/08/JRC147828_final%20v._ESMH-JRC_JRC147828_Quantum_final_pubsy.pdf" target="_blank" rel="noopener">Quantum Technologies: Comparative Analysis of Media Narratives and the Scientific Landscape</a></h4><p class="meta">Reitis-Münstermann, T., Damjanovski, A., Kotseva, B., Bergamini, M., Caielli, A., Kovacikova, K. · JRC ed European Science-Media Hub, JRC147828 · 2026</p><p>Analizza 22.838 articoli di testate generaliste pubblicati fra dicembre 2024 e aprile 2026. L&#x27;attenzione si concentra sugli annunci delle imprese statunitensi e sull&#x27;hardware di calcolo, mentre crittografia post-quantistica, sensing e comunicazione, più vicini all&#x27;uso, restano poco coperti.</p><p class="why">Conferma su larga scala che densità immaginativa e stabilizzazione sociotecnica seguono strade diverse.</p></li><li><h4><a href="https://www.cambridge.org/core/journals/data-and-policy/article/narratives-on-quantum-technologies-a-crossdomain-analysis-of-media-business-and-policy-discourses/EEA8FD7B3B30F6FDDF1564AEE2D82A2C" target="_blank" rel="noopener">Narratives on quantum technologies: a cross-domain analysis of media, business, and policy discourses</a></h4><p class="meta">Suter, V., Ma, C., Pöhlmann, G.-M., Meckel, M. · Data &amp; Policy, 8, e1 · 2026</p><p>Applica topic modelling e analisi tematica ad articoli di stampa, 163 rapporti aziendali e 36 documenti governativi. Imprese e governi insistono su traguardi tecnici e competizione, spesso a spese di etica ed equità. Gli estremi utopici e distopici tipici dell&#x27;IA sono quasi assenti.</p><p class="why">Offre un termine di confronto per i registri narrativi codificati nel toolkit.</p></li><li><h4><a href="https://repository.tudelft.nl/file/File_9953f82c-3f5e-434c-b280-b5d8a819616b" target="_blank" rel="noopener">Ethical innovation of quantum computing in Europe: A policy intervention</a></h4><p class="meta">Lane, B., Boshuijzen-van Burken, C., de Jong, E., Mittal, A., Sand, M., Seskir, Z., Shelley-Egan, C., Vermaas, P. · Journal of Responsible Technology, 28, 100188 · 2026</p><p>Intervento di policy sul calcolo quantistico europeo. Raccomanda un coinvolgimento pubblico mirato, lontano dall&#x27;hype, in un ambiente comunicativo dominato da intrattenimento, marketing e disinformazione.</p><p class="why">Si colloca nello stesso spazio del Quantum Act: utile per confrontare le raccomandazioni etiche con il testo legislativo.</p></li><li><h4><a href="https://research-portal.uu.nl/en/publications/disappointment-or-hype-framing-artificial-intelligence-in-the-us-/" target="_blank" rel="noopener">Disappointment or hype? Framing artificial intelligence in the US elite news media</a></h4><p class="meta">Vicsek, L. et al. · Global Media and Communication · 2026</p><p>Analizza come la stampa d&#x27;élite statunitense racconta l&#x27;intelligenza artificiale fra hype e delusione, nella prospettiva della sociologia delle aspettative.</p><p class="why">Un modello di analisi dei frame giornalistici trasferibile al quantum.</p></li><li><h4><a href="https://ijoc.org/index.php/ijoc/article/download/23922/5204/106156?inline=1" target="_blank" rel="noopener">Ask Me Anything: How ChatGPT Got Hyped Into Being</a></h4><p class="meta">Bareis, J. · International Journal of Communication, 20 · 2026</p><p>Ricostruisce come l&#x27;hype attorno a ChatGPT sia stato prodotto fra siti aziendali, figure della Silicon Valley e stampa.</p><p class="why">Mostra il percorso dal laboratorio alla sfera pubblica che il quantum potrebbe ripetere.</p></li><li><h4><a href="https://www.business-school.ed.ac.uk/about/news/hype-not-noise-why-hype-studies" target="_blank" rel="noopener">After Hype: The Business of Taming the Digital Economy</a></h4><p class="meta">Pollock, N., Williams, R. · In uscita · 2026</p><p>Sostiene che l&#x27;hype è passato dai margini al centro dell&#x27;economia digitale e che esiste un mercato organizzato per gestirlo.</p><p class="why">Le classifiche degli analisti di mercato entrano anche negli indicatori del quantum.</p></li></ul></div>
+
+<div style="margin-top:72px">
+<div class="kick" style="color:var(--sky);font-size:15px;margin-bottom:10px"><span class="it">Dalle scienze fisiche e matematiche</span><span class="en">From the physical and mathematical sciences</span></div>
+<h2 style="font-size:clamp(26px,3.4vw,38px)"><span class="it">Pubblicazioni su QKD, FTQC, sensing e metrologia</span><span class="en">Publications on QKD, FTQC, sensing and metrology</span></h2>
+</div>
+<div class="fbar"><div class="chips" id="br-a"></div><input class="srch" type="search" id="br-q" aria-label="Cerca"></div>
+<div class="panel"><div id="cards"><ul class="arch-list"><li><h4>Dimensione della chiave scelta dopo la rilevazione</h4><p class="meta">Chaturvedi, A. et al., «Decoupling physical and key dimensions in quantum key distribution», arXiv:2612.16702v1, depositato l&#x27;11 dicembre 2026.</p><p>Un secondo passaggio di sifting separa la dimensione fisica dei fotoni da quella della chiave, che viene scelta dopo la rilevazione. Con parametri realistici di sistemi a quattro dimensioni gli autori stimano il 70% di chiave netta in più a parità di dati acquisiti.</p></li><li><h4>Simulazione classica dei Quantum Echoes di Google</h4><p class="meta">Bermejo, P., Cerezo, M., «Coherent-core simulation of out-of-time-order correlators», arXiv:2612.17283v1, depositato l&#x27;11 dicembre 2026.</p><p>Un metodo di simulazione classica calcola i correlatori usati da Google sul processore Willow, per circuiti a 40, 65 e 95 qubit. Gli autori riportano un rapporto segnale-rumore superiore a quello di Willow e chiedono di riconsiderare l&#x27;uso di questi correlatori come prova di vantaggio quantistico.</p></li><li><h4>Spin di singole molecole a temperatura ambiente</h4><p class="meta">Zolg, J. et al., «Single-Molecule Optical Spin Detection at Room Temperature», arXiv:2612.22258v1, depositato il 14 dicembre 2026.</p><p>Una molecola organica progettata ad hoc consente controllo coerente e lettura ottica dello spin a temperatura ambiente, fino alla singola molecola. Gli autori riportano un contrasto fino al 25% e una stabilità con emivita di circa 191 giorni.</p></li><li><h4>Rete coerente multiutente</h4><p class="meta">Zhou, L. et al., «Long-distance coherent quantum communication network surpassing the repeaterless network capacity bound», Nature Photonics, 10 dicembre 2026.</p><p>Riferimenti di frequenza locali e pairing dopo la misura consentono connessioni QKD parallele in una rete coerente. Gli autori riportano il superamento del limite di capacità di rete senza ripetitori e collegamenti fino a 442 km.</p></li><li><h4>Twin-field con modulazione gaussiana</h4><p class="meta">Wu, M. et al., «Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States», arXiv:2612.09679, dicembre 2026.</p><p>Proposta teorica che estende il vantaggio twin-field a stati coerenti con modulazione gaussiana. Le simulazioni superano il limite repeaterless oltre 300 km; viene formulata sicurezza composable contro collective attacks.</p></li><li><h4>Logica universale con decoding in tempo reale</h4><p class="meta">Brown, N. C. et al., «Real-time decoding of quantum kirigami for fast computation with a high-rate code», arXiv:2612.02257v1, depositato il 1° dicembre 2026.</p><p>Dimostrazione integrata su Helios, processore a ioni intrappolati, con decoding GPU in tempo reale e codice qLDPC di Bring [[30,8,3]]. Il lavoro combina operazioni logiche, risorse non-Clifford e code surgery.</p></li><li><h4>Squeezing meccanico vicino al regime quantistico</h4><p class="meta">Lane, B. B. et al., «Conditional squeezing of a mechanical oscillator approaching the quantum regime», Nature Physics, 7 dicembre 2026.</p><p>Un cantilever GaAs da 50 ng raggiunge un&#x27;incertezza minima pari a 1,07 ± 0,04 volte il valore di zero-point. Il protocollo di misura e filtraggio avvicina oscillatori macroscopici al quantum squeezing.</p></li></ul></div></div>
+<div class="grid2" style="margin-top:20px">
+<div class="panel"><h3><span class="it">Storico</span><span class="en">History</span></h3><div class="scroll" style="margin-top:12px"><table><thead><tr><th><span class="it">Data</span><span class="en">Date</span></th><th><span class="it">Scheda</span><span class="en">Entry</span></th><th><span class="it">Nota</span><span class="en">Note</span></th></tr></thead><tbody id="hist"></tbody></table></div></div>
+<div class="panel"><h3><span class="it">Registro delle verifiche</span><span class="en">Verification log</span></h3><div id="log" style="margin-top:12px"></div></div>
+</div>
+</div>
+<div class="band"></div>
+</section>
+
+<style>
+.gauge{width:100%;max-width:360px;display:block;margin:0 auto}
+.gauge .nd{transform-origin:150px 150px;transition:transform 1.6s cubic-bezier(.3,1.3,.5,1)}
+.hz{position:relative;height:300px;margin-top:20px}
+.hz .ax{position:absolute;left:0;right:0;bottom:30px;height:2px;background:var(--line)}
+.hz .y{position:absolute;bottom:0;font-size:13px;color:var(--soft);transform:translateX(-50%)}
+.hz .now{position:absolute;top:0;bottom:30px;width:2px;background:var(--pink)}
+.hz .now span{position:absolute;top:0;left:6px;font-size:12px;color:var(--pink);white-space:nowrap}
+.pm{position:absolute;transform:translate(-50%,0) scale(0);transition:transform .7s cubic-bezier(.3,1.5,.5,1);width:22px;height:22px;border-radius:50%;cursor:pointer;border:2px solid var(--bg)}
+.in .pm{transform:translate(-50%,0) scale(1)}
+.pm:hover{box-shadow:0 0 0 3px #fff}
+.rd fieldset{border:0;padding:0;margin:0 0 18px}
+.rd legend{font-weight:600;margin-bottom:8px}
+.rd label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:15px}
+.rd label:hover{background:rgba(143,211,255,.06)}
+.rd input{accent-color:var(--pink);width:18px;height:18px;margin-top:2px;flex:none}
+.out{font-size:17px}
+.out b{color:var(--pink)}
+.mxe p,.mxe li{font-size:16px;color:var(--soft)}.mxe li{margin-bottom:8px}.mxe b{color:var(--ink);font-weight:600}.mxe ul{padding-left:1.1em;margin:0 0 12px}
+.hx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hx div{border:1px solid var(--line);border-radius:10px;padding:16px;position:relative;overflow:hidden}
+.hx div::before{content:"";position:absolute;inset:auto 0 0 0;height:var(--h);background:rgba(143,211,255,.14);transition:height 1.2s}
+.hx div.z::before{background:rgba(255,92,138,.18)}
+.hx b{position:relative;display:block;font-size:36px;font-weight:300}
+.hx span{position:relative;font-size:14px;color:var(--soft)}
+</style>
+<section class="page" id="p-toolkit" data-p="toolkit" hidden>
+<div class="wrap ph">
+<div class="kick">Toolkit</div>
+<h2><span class="it">Strumenti per leggere i futuri quantistici</span><span class="en">Tools for reading quantum futures</span></h2>
+<p><span class="it">Sei strumenti che collegano politiche, notizie, dati e pubblicazioni alla lettura sociologica. Sono calcolati dai dati dell'osservatorio e cambiano a ogni aggiornamento settimanale.</span><span class="en">Six tools linking policies, news, data and publications to sociological reading. They are computed from the observatory's data and change with every weekly update.</span></p>
+</div>
+<div class="wrap"><div class="grid2">
+<div class="panel anim"><h3><span class="it">1. Barometro dei futuri</span><span class="en">1. Futures barometer</span></h3><p class="sub"><span class="it">Quota di notizie in registro espansivo (soglia, corsa, promessa, mercato, leadership) sul totale.</span><span class="en">Share of news items in an expansive register (threshold, race, promise, market, leadership).</span></p>
+<svg class="gauge" viewBox="0 0 300 175" id="gauge" role="img" aria-label="Barometro"></svg>
+<div class="kpis" id="baro-k" style="justify-content:center"></div>
+<p class="note" id="baro-t"></p></div>
+<div class="panel anim"><h3><span class="it">2. Registri narrativi</span><span class="en">2. Narrative registers</span></h3><p class="sub"><span class="it">Come vengono raccontati gli sviluppi nelle notizie, per area geografica.</span><span class="en">How developments are told in the news, by region.</span></p>
+<div class="chips tog" id="fr-r"></div><div id="frames"></div></div>
+<div class="panel wide anim"><h3><span class="it">3. Orizzonte delle promesse</span><span class="en">3. Promise horizon</span></h3><p class="sub"><span class="it">Le scadenze che governi, imprese e consulenze assegnano al futuro quantistico. Ogni punto è una promessa datata; passa sopra per leggerla.</span><span class="en">The deadlines that governments, companies and consultancies set for the quantum future. Each dot is a dated promise; hover to read it.</span></p>
+<div class="chips" id="hz-f"></div>
+<div class="hz" id="hz"></div>
+<p class="note" id="hz-t"></p>
+<h3 style="margin-top:28px;font-size:17px"><span class="it">Registro delle promesse</span><span class="en">Promise ledger</span></h3><p class="sub"><span class="it">Ogni promessa resta nel registro anche dopo la scadenza. Alla data indicata viene verificata: mantenuta, rinviata, ridimensionata, oppure scaduta senza riscontro.</span><span class="en">Every promise stays in the ledger after its deadline. At the stated date it is checked: kept, postponed, scaled back, or lapsed without confirmation.</span></p><div class="lg" id="lg-st"></div><div class="scroll" style="margin-top:12px"><table><thead><tr><th><span class="it">Scadenza</span><span class="en">Deadline</span></th><th><span class="it">Chi</span><span class="en">Who</span></th><th><span class="it">Promessa</span><span class="en">Promise</span></th><th><span class="it">Stato</span><span class="en">Status</span></th></tr></thead><tbody id="ledger"></tbody></table></div></div>
+<div class="panel wide anim"><h3><span class="it">4. Quadrupla elica e rete degli attori</span><span class="en">4. Quadruple helix and actor network</span></h3><p class="sub"><span class="it">Quali attori compaiono nelle notizie e di quali temi parlano. Nella rete ogni soggetto nominato è collegato ai temi prioritari delle notizie in cui compare; le linee tratteggiate uniscono soggetti presenti nella stessa notizia.</span><span class="en">Which actors appear in the news and which issues they speak to. In the network each named actor is linked to the priority issues of the news items in which it appears; dashed lines join actors present in the same item.</span></p>
+<div class="grid2 g12" style="margin-top:12px"><div><div class="hx" id="hx"></div><p class="note" id="hx-t"></p></div><div><div id="an" class="scroll"></div><div class="lg" id="an-l"></div><p class="note" id="an-t"></p></div></div></div>
+<div class="panel wide anim"><h3><span class="it">5. Andamento storico</span><span class="en">5. Historical trend</span></h3><p class="sub"><span class="it">A sinistra i frame dei documenti istituzionali per anno di emanazione. A destra, settimana per settimana, la quota di notizie in registro espansivo e la distanza media fra promessa e prova.</span><span class="en">On the left, the frames of institutional documents by year of issue. On the right, week by week, the share of news in an expansive register and the mean gap between promise and evidence.</span></p>
+<div class="grid2" style="margin-top:14px;gap:32px"><div id="tr-p"></div><div id="tr-n"></div></div><div class="lg" id="tr-l"></div><p class="note" id="tr-t"></p></div>
+<div class="panel wide"><h3><span class="it">6. La matrice e il lettore critico</span><span class="en">6. The matrix and the critical reader</span></h3>
+<div class="grid2" style="margin-top:14px;gap:32px">
+<div class="mxe">
+<div class="it">
+<p>La matrice aiuta a leggere una notizia sulle tecnologie quantistiche con due domande. La prima chiede quanto esiste davvero ciò di cui si parla, da un'ipotesi di laboratorio a un sistema già in uso: è la stabilizzazione sociotecnica. La seconda chiede quanto futuro promette il racconto, da un piccolo passo avanti a una rivoluzione imminente: è la densità immaginativa.</p>
+<p>Incrociando le due risposte si ottiene un quadrante. Quando il racconto promette più di quanto la prova sostenga, il futuro arriva prima dell'oggetto. Il concetto di alta densità immaginativa e bassa stabilizzazione sociotecnica descrive proprio questa condizione, tipica delle tecnologie quantistiche (Acampa, in fase di pubblicazione).</p>
+<p>Prova qui accanto con una notizia o un comunicato: rispondi alle due domande e scopri in quale quadrante cade.</p>
+</div>
+<div class="en">
+<p>The matrix helps you read a news item on quantum technologies through two questions. The first asks how far the thing being discussed really exists, from a lab hypothesis to a system already in use: this is sociotechnical stabilisation. The second asks how much future the story promises, from a small step forward to an imminent revolution: this is imaginative density.</p>
+<p>Crossing the two answers gives you a quadrant. When the story promises more than the evidence supports, the future arrives before its object. The concept of high imaginative density and low sociotechnical stabilisation describes exactly this condition, typical of quantum technologies (Acampa, forthcoming).</p>
+<p>Try it alongside on a news item or press release: answer the two questions and see which quadrant it falls into.</p>
+</div>
+<div class="refs" style="margin-top:22px"><h3 style="margin-top:0;font-size:15px"><span class="it">Riferimento</span><span class="en">Reference</span></h3><p style="margin:0">Acampa, S. (<span class="it">in fase di pubblicazione</span><span class="en">forthcoming</span>). <i>Sociological Perspectives on Quantum Futures: The Making of Emerging Technologies</i>. Routledge.</p></div>
+</div>
+<div>
+<p class="sub" style="margin-top:0"><span class="it">Applica la matrice a una notizia o a un comunicato.</span><span class="en">Apply the matrix to a news item or press release.</span></p>
+<form class="rd" id="rd"></form>
+<div class="mx" style="margin-top:6px"><div class="yl"><span class="it">densità →</span><span class="en">density →</span></div><div class="box" id="rd-mx"></div><div class="xl"><span class="it">stabilizzazione →</span><span class="en">stabilisation →</span></div></div>
+<p class="out" id="rd-o" style="margin-top:16px"></p>
+</div>
+</div></div>
+</div></div>
+<div class="band"></div>
+</section>
+
+<style>
+.prose{max-width:46em}
+.prose p{font-size:18px;line-height:1.65}
+.prose h3{font-size:clamp(24px,2.8vw,30px);font-weight:400;margin:48px 0 16px;color:var(--ink)}
+.prose h3 span.n{color:var(--pink);margin-right:10px}
+.pull{font-size:clamp(22px,2.6vw,28px);font-weight:300;line-height:1.35;border-left:3px solid var(--pink);padding:6px 0 6px 20px;margin:36px 0;color:var(--sky)}
+.refs{margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.refs ol{padding-left:0;list-style:none;margin:16px 0 0}
+.refs li{font-size:15px;color:var(--soft);padding-left:2em;text-indent:-2em;margin-bottom:10px;line-height:1.5}
+.refs i{color:var(--ink)}
+</style>
+<section class="page" id="p-approach" data-p="approach" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">Perché un osservatorio sociotecnico?</span><span class="en">Why a sociotechnical observatory?</span></div>
+<h2><span class="it">Perché la sociologia deve occuparsi delle tecnologie quantistiche</span><span class="en">Why sociology should care about quantum technologies</span></h2>
+</div>
+<div class="wrap"><div class="panel"><div class="prose">
+
+<div class="it">
+<p>Quando si parla di tecnologie quantistiche vengono in mente laboratori, qubit e una fisica difficile da seguire. Sembra un tema per specialisti. Intanto però i governi scrivono strategie e stanziano miliardi per tecnologie che in gran parte non sono ancora uscite dal laboratorio. Le scelte su chi le controllerà e a chi saranno utili si fanno oggi, quando la maggior parte delle persone non ne ha ancora sentito parlare. Per questo le tecnologie quantistiche riguardano la società, e quindi la sociologia.</p>
+
+<h3><span class="n">1</span>Le scelte si fanno nel presente</h3>
+<p>Ogni tecnologia nuova pone lo stesso dilemma. All'inizio è facile cambiarne la direzione, ma non si sa ancora che effetti avrà. Quando gli effetti diventano evidenti, la tecnologia si è già radicata nelle infrastrutture e nei bilanci, e correggerla costa molto. Le tecnologie quantistiche oggi sono nella prima fase. È il momento in cui una discussione pubblica può ancora orientarle.</p>
+<p>Si tratta di tecnologie tutt'altro che neutre. Un computer quantistico abbastanza potente potrebbe rendere inefficaci i sistemi che oggi proteggono i conti bancari e i dati sanitari. La questione riguarda anche chi non ne sentirà mai parlare.</p>
+
+<h3><span class="n">2</span>Anticipare invece di rincorrere</h3>
+<p>Per molto tempo le scienze sociali sono arrivate dopo. Studiavano una tecnologia quando era già diffusa, ne contavano gli effetti e proponevano correttivi quando ormai era tardi. Con le tecnologie quantistiche c'è l'occasione di cambiare passo.</p>
+<p>Anticipare non vuol dire prevedere il futuro, cosa che nessuno sa fare. Vuol dire esplorare per tempo gli scenari possibili e chiedersi chi ne trarrà vantaggio e chi rischia di restare indietro. Vuol dire anche portare queste domande nei luoghi dove si decide, prima che le decisioni siano prese. Una sociologia che anticipa accompagna la tecnologia mentre prende forma, quando le alternative sono ancora aperte.</p>
+<p class="pull">La sociologia può arrivare prima della tecnologia, mentre il suo futuro è ancora in discussione.</p>
+
+<h3><span class="n">3</span>Le promesse muovono il presente</h3>
+<p>Prima di esistere, una tecnologia esiste come promessa. Una frase come «entro il 2030 avremo un computer quantistico utile» convince gli investitori e orienta i bandi pubblici. Spinge giovani ricercatrici e ricercatori a scegliere un campo invece di un altro. Le promesse contribuiscono così a costruire il futuro che annunciano. A volte però si sgonfiano e lasciano dietro di sé delusione e risorse spese male. Seguire le promesse è il modo più diretto per capire dove si sta andando.</p>
+
+<h3><span class="n">4</span>Ogni Paese immagina un futuro diverso</h3>
+<p>Dietro il linguaggio tecnico delle strategie nazionali ci sono idee diverse di società. L'Europa insiste sulla sovranità, cioè sulla capacità di non dipendere da altri. Gli Stati Uniti mettono al centro la leadership e la sicurezza nazionale. Leggere questi documenti con attenzione aiuta a capire quale futuro viene considerato desiderabile, e da chi. Spesso il bene comune viene dato per scontato invece di essere discusso apertamente.</p>
+
+<h3><span class="n">5</span>Chi manca al tavolo</h3>
+<p>Nel racconto delle tecnologie quantistiche parlano soprattutto la ricerca e le imprese, insieme ai governi che le finanziano. La società civile si sente poco. Eppure sono proprio cittadine e cittadini a poter dire se una tecnologia risponde a bisogni reali. L'osservatorio registra chi prende la parola e chi resta fuori.</p>
+
+<h3><span class="n">6</span>Un futuro che arriva prima dell'oggetto</h3>
+<p>Le tecnologie quantistiche hanno un'alta densità immaginativa: se ne parla molto e attirano investimenti, fino a entrare nelle strategie nazionali e nei titoli di giornale. Hanno però una bassa stabilizzazione sociotecnica: i dispositivi funzionano soprattutto in laboratorio e le regole sono ancora da scrivere. In mezzo si apre uno spazio in cui si decide molto e si sa ancora poco.</p>
+<p>Not Yet osserva questo spazio ogni settimana. Mette a confronto ciò che la ricerca dimostra con ciò che viene promesso e deciso, per rendere visibile a chiunque la distanza fra il futuro annunciato e quello già costruito.</p>
+</div>
+
+<div class="en">
+<p>Quantum technologies bring to mind labs, qubits and physics that is hard to follow. They look like a topic for specialists. Meanwhile, governments are writing strategies and committing billions to technologies that for the most part have not yet left the lab. Choices about who will control them and whom they will serve are being made today, while most people have never heard of them. That is why quantum technologies concern society, and therefore sociology.</p>
+
+<h3><span class="n">1</span>Choices are made in the present</h3>
+<p>Every new technology poses the same dilemma. Early on, its direction is easy to change, but nobody yet knows what effects it will have. By the time the effects are clear, the technology is already built into infrastructure and budgets, and correcting it is costly. Quantum technologies are in that first phase today. This is when public debate can still steer them.</p>
+<p>These technologies are far from neutral. A powerful enough quantum computer could defeat the systems that protect bank accounts and health records today. The question concerns even people who will never hear about it.</p>
+
+<h3><span class="n">2</span>Anticipating instead of chasing</h3>
+<p>For a long time the social sciences arrived late. They studied a technology once it had spread, took stock of its effects and proposed fixes when it was already too late. Quantum technologies offer a chance to change pace.</p>
+<p>Anticipating does not mean predicting the future, which nobody can do. It means exploring possible scenarios in good time and asking who stands to gain and who risks being left behind. It also means bringing these questions to the places where decisions are made, before they are made. An anticipatory sociology accompanies a technology while it takes shape, when the alternatives are still open.</p>
+<p class="pull">Sociology can get there before the technology does, while its future is still up for debate.</p>
+
+<h3><span class="n">3</span>Promises move the present</h3>
+<p>Before a technology exists, it exists as a promise. A sentence like "by 2030 we will have a useful quantum computer" persuades investors and shapes public funding calls. It leads young researchers to choose one field over another. Promises thus help build the future they announce. Sometimes, though, they deflate, leaving disappointment and wasted resources behind. Following the promises is the most direct way to understand where things are heading.</p>
+
+<h3><span class="n">4</span>Each country imagines a different future</h3>
+<p>Behind the technical language of national strategies lie different ideas of society. Europe stresses sovereignty, meaning the ability not to depend on others. The United States puts leadership and national security first. Reading these documents closely shows which future is treated as desirable, and by whom. The common good is often taken for granted rather than openly discussed.</p>
+
+<h3><span class="n">5</span>Who is missing from the table</h3>
+<p>In the quantum story, research and industry do most of the talking, together with the governments that fund them. Civil society is rarely heard. Yet citizens are the ones who can say whether a technology meets real needs. The observatory records who speaks and who is left out.</p>
+
+<h3><span class="n">6</span>A future that arrives before its object</h3>
+<p>Quantum technologies have high imaginative density: they are much talked about and attract investment, to the point of entering national strategies and headlines. Yet they have low sociotechnical stabilisation: devices work mostly in the lab and the rules are still to be written. In between opens a space where much is decided and little is yet known.</p>
+<p>Not Yet watches this space every week. It compares what research demonstrates with what is promised and decided, so that anyone can see the distance between the announced future and the one already built.</p>
+</div>
+
+<div class="refs"><h3 style="margin-top:0"><span class="it">Per approfondimenti</span><span class="en">Further reading</span></h3><ol>
+<li>Borup, M., Brown, N., Konrad, K., &amp; van Lente, H. (2006). The sociology of expectations in science and technology. <i>Technology Analysis &amp; Strategic Management</i>, 18(3–4), 285–298.</li>
+<li>Collingridge, D. (1980). <i>The Social Control of Technology</i>. Frances Pinter.</li>
+<li>Guston, D. H. (2014). Understanding 'anticipatory governance'. <i>Social Studies of Science</i>, 44(2), 218–242.</li>
+<li>Jasanoff, S., &amp; Kim, S.-H. (Eds.). (2015). <i>Dreamscapes of Modernity: Sociotechnical Imaginaries and the Fabrication of Power</i>. University of Chicago Press.</li>
+<li>Roberson, T., Leach, J., &amp; Raman, S. (2021). Talking about public good for the second quantum revolution: Analysing quantum technology narratives in the context of national strategies. <i>Quantum Science and Technology</i>, 6(2), 025001.</li>
+<li>Stilgoe, J., Owen, R., &amp; Macnaghten, P. (2013). Developing a framework for responsible innovation. <i>Research Policy</i>, 42(9), 1568–1580.</li>
+</ol></div>
+</div></div></div>
+<div class="band"></div>
+</section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px}
+.ab h3{font-size:26px;margin-bottom:6px}
+.ab .r{color:var(--sky);margin-bottom:18px}
+.aff li{margin-bottom:8px}
+.pubs{display:grid;gap:0;margin-top:10px}
+.pub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.pub b{font-weight:500;font-size:17px}
+.pub small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.ab-links{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 0}.ab-links a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}.ab-links a:hover{border-color:var(--sky)}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.pub{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="page" id="p-method" data-p="method">
+<div class="wrap ph">
+<div class="kick"><span class="it">Metodo</span><span class="en">Method</span></div>
+<h2><span class="it">Metodo e raccolta dei dati</span><span class="en">Method and data collection</span></h2>
+<p><span class="it">Da dove vengono i dati dell'osservatorio, come vengono raccolti e codificati, dove sono depositati e come citarli.</span><span class="en">Where the observatory's data come from, how they are collected and coded, where they are deposited and how to cite them.</span></p>
+<p class="sub" id="m-n"></p>
+</div>
+<div class="wrap mt" style="border-top:0;margin-top:0;padding-top:0"><div class="grid2">
+<div class="panel wide"><h3><span class="it">Origine del progetto</span><span class="en">Origin of the project</span></h3>
+<div class="it"><p>L'osservatorio è frutto del progetto post-doc «Tales of the Future», svolto presso il Southern Centre for Digital Transformation del Dipartimento di Scienze Sociali dell'Università di Napoli Federico II (CUP E63C22003740006). Il progetto ha indagato gli immaginari sociotecnici dell'intelligenza artificiale e delle tecnologie quantistiche; Not Yet ne raccoglie l'impianto teorico e metodologico e lo trasforma in un monitoraggio continuo e pubblico. L'osservatorio è ideato e diretto da Suania Acampa, professoressa associata di Sociologia generale all'Università Telematica Pegaso.</p></div>
+<div class="en"><p>The observatory is an outcome of the post-doctoral project "Tales of the Future", carried out at the Southern Centre for Digital Transformation of the Department of Social Sciences, University of Naples Federico II (CUP E63C22003740006). The project investigated the sociotechnical imaginaries of artificial intelligence and quantum technologies; Not Yet takes up its theoretical and methodological framework and turns it into continuous, public monitoring. The observatory is conceived and led by Suania Acampa, Associate Professor of General Sociology at Pegaso Online University.</p></div></div>
+<div class="panel wide"><h3><span class="it">Fonti dei dati</span><span class="en">Data sources</span></h3>
+<div class="scroll" style="margin-top:8px"><table><thead><tr><th><span class="it">Corpus</span><span class="en">Corpus</span></th><th><span class="it">Fonti</span><span class="en">Sources</span></th><th><span class="it">File</span><span class="en">File</span></th></tr></thead><tbody>
+<tr><td><span class="it">Documenti istituzionali</span><span class="en">Institutional documents</span></td><td><span class="it">Strategie, leggi, proposte, pareri, mozioni e dichiarazioni dell'Unione europea, degli Stati europei e delle organizzazioni internazionali, dai siti ufficiali degli enti che li emanano (Commissione, Consiglio e Parlamento europeo, CESE, EuroHPC, Chips JU, Quantum Flagship, Consiglio d'Europa, ministeri nazionali, OCSE, G7).</span><span class="en">Strategies, laws, proposals, opinions, motions and statements by the European Union, European states and international organisations, from the official websites of the issuing bodies (European Commission, Council and Parliament, EESC, EuroHPC, Chips JU, Quantum Flagship, Council of Europe, national ministries, OECD, G7).</span></td><td><code>policy.json</code></td></tr>
+<tr><td><span class="it">Notizie</span><span class="en">News</span></td><td><span class="it">Stampa europea, italiana e internazionale, generalista e di settore, e i comunicati che la stampa riprende.</span><span class="en">European, Italian and international press, general and specialist, and the press releases the press picks up.</span></td><td><code>news.json</code></td></tr>
+<tr><td><span class="it">Briefing scientifico</span><span class="en">Science briefing</span></td><td><span class="it">Pubblicazioni di scienze sociali e STS sulle tecnologie quantistiche ed emergenti (riviste, volumi, repository, convegni) e risultati di fisica e matematica su distribuzione quantistica delle chiavi, calcolo fault tolerant e sensing (arXiv e riviste con revisione).</span><span class="en">Social science and STS publications on quantum and emerging technologies (journals, books, repositories, conferences) and physics and mathematics results on quantum key distribution, fault tolerant computing and sensing (arXiv and peer-reviewed journals).</span></td><td><code>data.json</code></td></tr>
+<tr><td><span class="it">Indicatori e promesse</span><span class="en">Indicators and promises</span></td><td><span class="it">Rapporti pubblici su investimenti, fondi, brevetti e ricavi (OCSE, McKinsey, PitchBook, Crunchbase e altri), sondaggi d'opinione, roadmap e dichiarazioni con scadenze datate di governi, imprese e consulenze.</span><span class="en">Public reports on investment, funding, patents and revenue (OECD, McKinsey, PitchBook, Crunchbase and others), opinion surveys, roadmaps and statements with dated deadlines from governments, companies and consultancies.</span></td><td><code>indicators.json</code></td></tr>
+</tbody></table></div></div>
+<div class="panel"><h3><span class="it">Raccolta</span><span class="en">Collection</span></h3>
+<div class="it"><p>La rilevazione è settimanale e si chiude ogni venerdì. Segue un elenco fisso di fonti istituzionali e un insieme di parole chiave in inglese e italiano, aggiornato quando emergono nuovi attori o nuovi temi. Entra nel campione ciò che riguarda direttamente le tecnologie quantistiche ed è verificabile su una fonte accessibile; ogni unità porta l'indirizzo della fonte consultata. Le notizie restano nel corpus anche quando escono dalla finestra della settimana, così da alimentare le serie storiche.</p><p>Ogni rilevazione viene conservata come pagina fissa nell'archivio. Le promesse datate restano nel registro dopo la scadenza e vengono verificate alla data indicata.</p></div>
+<div class="en"><p>Data collection is weekly and closes every Friday. It follows a fixed list of institutional sources and a set of keywords in English and Italian, updated when new actors or issues emerge. The sample includes what directly concerns quantum technologies and can be checked on an accessible source; each unit carries the address of the source consulted. News items stay in the corpus after they leave the weekly window, so that they feed the time series.</p><p>Each update is kept as a fixed page in the archive. Dated promises stay in the ledger after their deadline and are checked at the stated date.</p></div></div>
+<div class="panel"><h3><span class="it">Unità di analisi e codebook</span><span class="en">Units of analysis and codebook</span></h3>
+<div class="it"><p>Le unità sono il documento, la notizia, la scheda scientifica e la promessa datata. Ogni unità riceve le variabili che seguono.</p><dl>
+<dt>Frame</dt><dd>Per i documenti: sovranità, leadership, competitività, sicurezza, infrastruttura, ricerca, valutazione, responsabilità, governance. Per le notizie: mercato, soglia, corsa, promessa, leadership, sovranità, sicurezza, ritardo, cautela.</dd>
+<dt>Stabilizzazione</dt><dd>Da 1 a 4: proposta teorica, esperimento non revisionato, dimostrazione revisionata, sistema in uso o in dispiegamento.</dd>
+<dt>Densità immaginativa</dt><dd>Da 1 a 4: avanzamento circoscritto, applicazione futura con cautele, soglia superata come prova di futuro, trasformazione di settori o equilibri.</dd>
+<dt>Statuto della prova</dt><dd>Annuncio aziendale, atto istituzionale, pubblicazione scientifica, stima o rapporto, commento.</dd>
+<dt>Attori</dt><dd>Categoria della quadrupla elica (università, impresa, governo, società civile) e soggetti nominati.</dd>
+<dt>Promesse</dt><dd>Chi promette, che cosa, entro quando, con quale stato: aperta, mantenuta, rinviata, ridimensionata, scaduta senza riscontro.</dd></dl></div>
+<div class="en"><p>The units are the document, the news item, the science entry and the dated promise. Each unit receives the following variables.</p><dl>
+<dt>Frame</dt><dd>For documents: sovereignty, leadership, competitiveness, security, infrastructure, research, evaluation, responsibility, governance. For news: market, threshold, race, promise, leadership, sovereignty, security, delay, caution.</dd>
+<dt>Stabilisation</dt><dd>From 1 to 4: theoretical proposal, non-reviewed experiment, peer-reviewed demonstration, system in use or being deployed.</dd>
+<dt>Imaginative density</dt><dd>From 1 to 4: bounded advance, future application with caveats, threshold surpassed as proof of the future, transformation of sectors or balances.</dd>
+<dt>Status of evidence</dt><dd>Company announcement, institutional act, scientific publication, estimate or report, commentary.</dd>
+<dt>Actors</dt><dd>Quadruple helix category (university, industry, government, civil society) and named actors.</dd>
+<dt>Promises</dt><dd>Who promises what, by when, with which status: open, kept, postponed, scaled back, lapsed without confirmation.</dd></dl></div></div>
+<div class="panel"><h3><span class="it">Codifica automatica supervisionata</span><span class="en">Supervised automatic coding</span></h3>
+<div class="it"><p>Le variabili del codebook derivano dal quadro teorico dell'osservatorio, cioè dalla sociologia delle aspettative, dagli immaginari sociotecnici e dalla quadrupla elica, e sono state definite prima della raccolta con criteri e livelli espliciti. La responsabile scientifica ha annotato manualmente un insieme di unità, scelto in modo da coprire tutti i valori di ciascuna variabile compresi i casi di confine. Le definizioni, le regole di decisione e questi esempi annotati costituiscono le istruzioni del codificatore automatico, un modello linguistico.</p><p>Prima dell'uso la codifica automatica è stata confrontata con quella manuale su unità non impiegate per istruire il modello. La codifica automatica è stata estesa al corpus e alle rilevazioni settimanali solo dopo aver verificato la concordanza con le annotazioni manuali.</p><p>Il codificatore lavora sotto un vincolo. Quando un'unità non rientra con chiarezza in un solo valore, perché due livelli contigui sono entrambi plausibili oppure perché la fonte e le regole non bastano a decidere, segnala il dubbio invece di risolverlo da solo. Le unità segnalate passano alla responsabile scientifica, che stabilisce la codifica e, quando il caso lo richiede, precisa le regole del codebook per le rilevazioni successive. Le note interpretative sono scritte e firmate dalla responsabile scientifica.</p></div>
+<div class="en"><p>The codebook variables derive from the observatory's theoretical framework, namely the sociology of expectations, sociotechnical imaginaries and the quadruple helix, and were defined before data collection with explicit criteria and levels. The scientific lead manually annotated a set of units, selected to cover every value of each variable including borderline cases. The definitions, the decision rules and these annotated examples make up the instructions of the automatic coder, a language model.</p><p>Before use, the automatic coding was compared with the manual coding on units not used to instruct the model. Automatic coding was extended to the corpus and to the weekly updates only after its agreement with the manual annotations had been checked.</p><p>The coder works under one constraint. When a unit does not clearly fall into a single value, because two adjacent levels are equally plausible or because the source and the rules are not enough to decide, it flags the doubt instead of resolving it on its own. Flagged units go to the scientific lead, who settles the coding and, where the case calls for it, refines the codebook rules for later updates. Interpretive notes are written and signed by the scientific lead.</p></div></div>
+<div class="panel"><h3><span class="it">Limiti</span><span class="en">Limits</span></h3>
+<div class="it"><p>Il campione è piccolo e recente: la serie giornalistica parte dalla fine di novembre 2026, perciò gli andamenti vanno letti come prime tendenze. Le fonti sono soprattutto in inglese e italiano, con il rischio di sottorappresentare il dibattito in altre lingue europee. Ciò che non è accessibile online resta fuori. Gli importi sono espressi in valute e per periodi diversi e non si sommano. I sondaggi sono prodotti da altri enti con domande proprie. La codifica è un'interpretazione guidata da regole esplicite, e come tale resta discutibile: ogni scheda porta la sua fonte perché chiunque possa verificarla.</p></div>
+<div class="en"><p>The sample is small and recent: the news series starts at the end of November 2026, so trends should be read as early tendencies. Sources are mostly in English and Italian, which may under-represent debate in other European languages. What is not accessible online stays out. Amounts are in different currencies and periods and are not added up. Surveys are produced by other bodies with their own questions. Coding is an interpretation guided by explicit rules, and as such remains open to dispute: every entry carries its source so that anyone can check it.</p></div></div>
+<div class="panel wide"><h3><span class="it">Dati aperti e citazione</span><span class="en">Open data and citation</span></h3>
+<div class="it"><p>I dati sono pubblicati in formato JSON con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a> nel repository pubblico <a href="https://github.com/Suania8/notyetquantum-data" target="_blank" rel="noopener">github.com/Suania8/notyetquantum-data</a>, aggiornato ogni settimana. Ogni mese in cui i dati cambiano, una nuova versione viene depositata su Zenodo con un proprio DOI. Il DOI di concetto <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener">10.5281/zenodo.25385094</a> rimanda sempre all'ultima versione; per riprodurre un'analisi conviene citare il DOI della versione usata, indicato nella pagina Zenodo. I metadati di citazione sono anche nel file CITATION.cff del repository.</p>
+<p>Per citare i dati:<br>Acampa, S. (2026). <i>Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research</i> [dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25385094</a></p></div>
+<div class="en"><p>Data are released as JSON files under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> licence in the public repository <a href="https://github.com/Suania8/notyetquantum-data" target="_blank" rel="noopener">github.com/Suania8/notyetquantum-data</a>, updated weekly. Every month in which the data change, a new version is deposited on Zenodo with its own DOI. The concept DOI <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener">10.5281/zenodo.25385094</a> always resolves to the latest version; to reproduce an analysis, cite the DOI of the version used, shown on the Zenodo page. Citation metadata are also in the repository's CITATION.cff file.</p>
+<p>To cite the data:<br>Acampa, S. (2026). <i>Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research</i> [dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25385094</a></p></div>
+<pre style="white-space:pre-wrap;font-size:13px;color:var(--soft);background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:8px;padding:14px;margin-top:14px">@dataset{acampa_notyet_2026,
+  author    = {Acampa, Suania},
+  title     = {Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25385094},
+  url       = {https://doi.org/10.5281/zenodo.25385094}
+}</pre></div>
+</div></div>
+<div class="band"></div>
+</section>
+
+<section class="page" id="p-about" data-p="about" hidden>
+<div class="wrap ph">
+<div class="kick"><span class="it">L'iniziativa</span><span class="en">The initiative</span></div>
+<h2><span class="it">Chi c'è dietro Not Yet</span><span class="en">Who is behind Not Yet</span></h2>
+<p><span class="it">Not Yet è un'iniziativa di ricerca indipendente ideata e diretta da Suania Acampa. Nasce a partire dai risultati del progetto post-doc «Tales of the Future» condotto al Southern Centre for Digital Transformation, Università di Napoli Federico II.</span><span class="en">Not Yet is an independent research initiative conceived and led by Suania Acampa. It builds on the findings of the post-doctoral project “Tales of the Future”, carried out at the Southern Centre for Digital Transformation, University of Naples Federico II.</span></p>
+</div>
+<div class="wrap">
+<div class="ab">
+<div class="panel" style="grid-column:1/-1"><h3 id="ab-n"></h3><div class="r" id="ab-r"></div><div id="ab-b"></div><p class="ab-links" id="ab-c"></p></div>
+<div class="panel" style="grid-column:1/-1"><h3><span class="it">Lavori sul quantum, usciti e in uscita</span><span class="en">Quantum work, published and forthcoming</span></h3><div class="pubs" id="ab-p"></div></div>
+<div class="panel" style="grid-column:1/-1" id="contatti"><h3><span class="it">Scrivici</span><span class="en">Get in touch</span></h3>
+<p style="color:var(--soft);margin:10px 0 0"><span class="it">Per segnalazioni, collaborazioni o domande sull'osservatorio scrivi a <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span><span class="en">For tips, collaborations or questions about the observatory, write to <a href="mailto:info@notyetquantum.eu">info@notyetquantum.eu</a>.</span></p></div>
+</div>
+</div>
+<div class="band"></div>
+</section>
+</main>
+
+<style>
+.follow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;font-size:14px}.follow a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;font-weight:600}.follow a svg{color:#8fd3ff}.follow a:hover{border-color:var(--sky)}
+footer{position:relative;z-index:1;background:rgba(5,15,31,.92);border-top:1px solid var(--line);padding:40px 0 48px;color:var(--soft);font-size:15px}
+.fb{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:start}
+.fb .brand b{font-size:22px}
+.fb .by{margin-top:16px;color:var(--ink)}
+.fb .by b{font-weight:600}
+.fl{display:flex;flex-wrap:wrap;gap:8px 18px}
+.fl a{color:var(--soft);text-decoration:none}
+.fl a:hover{color:var(--ink)}
+@media(max-width:760px){.fb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap fb">
+<div>
+<a class="brand" href="/it/" data-k="home"><span class="lg lgh" aria-hidden="true" style="width:44px;height:44px"></span><span><b>Not Yet</b><small><span class="it">Osservatorio sociotecnico sui futuri quantistici</span><span class="en">Sociotechnical Observatory on Quantum Futures</span></small></span></a>
+<p class="by"><span class="it">Ideato e diretto da</span><span class="en">Conceived and led by</span> <b>Suania Acampa</b></p>
+<p style="font-size:13px;color:var(--soft);margin:6px 0 0">Dati aperti con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> · DOI <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener" style="color:inherit">10.5281/zenodo.25385094</a></p><p id="f-u"></p>
+<div class="follow"><span class="it">Seguici su</span><span class="en">Follow us on</span>
+<a href="https://www.linkedin.com/company/notyetquantum/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path fill="#050f1f" d="M6.9 9.6h2.6V18H6.9zM8.2 5.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.1 9.6h2.5v1.15h.04c.35-.66 1.2-1.36 2.47-1.36 2.64 0 3.13 1.74 3.13 4V18h-2.6v-4.06c0-.97-.02-2.22-1.35-2.22-1.36 0-1.57 1.06-1.57 2.15V18h-2.6z"/></svg>LinkedIn</a><a href="https://www.instagram.com/notyetquantum/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></div>
+</div>
+<div class="fl">
+<a href="/it/politiche/" data-k="policy"><span class="it">Politiche</span><span class="en">Policies</span></a><a href="/it/dati/" data-k="data"><span class="it">Dati</span><span class="en">Data</span></a><a href="/it/notizie/" data-k="news"><span class="it">Notizie</span><span class="en">News</span></a><a href="/it/briefing/" data-k="briefing"><span class="it">Briefing scientifico</span><span class="en">Science briefing</span></a><a href="/it/toolkit/" data-k="toolkit">Toolkit</a><a href="/it/perche-la-sociologia/" data-k="approach"><span class="it">Perché la sociologia</span><span class="en">Why sociology</span></a><a href="/it/iniziativa/" data-k="about"><span class="it">L'iniziativa</span><span class="en">The initiative</span></a><a href="/it/metodo/" data-k="method"><span class="it">Metodo e raccolta dei dati</span><span class="en">Method and data collection</span></a><a href="/it/archivio/">Archivio</a>
+</div>
+</div></footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let LANG='en';try{LANG=localStorage.getItem('ny-lang2')||'en'}catch(e){}
+const L=(it,en)=>LANG==='en'&&en?en:it;
+const F=(o,k)=>LANG==='en'&&o[k+'_en']?o[k+'_en']:o[k];
+const pd=d=>{const[y,m,g]=String(d).split('-').map(Number);return new Date(y,(m||1)-1,g||1)};
+const fd=(d,o)=>String(d).length===7&&!o?pd(d).toLocaleDateString(LANG==='en'?'en-GB':'it-IT',{month:'short',year:'numeric'}):pd(d).toLocaleDateString(LANG==='en'?'en-GB':'it-IT',o||{day:'numeric',month:'short',year:'numeric'});
+const nf=(n,d)=>Number(n).toLocaleString(LANG==='en'?'en-GB':'it-IT',{maximumFractionDigits:d??1});
+const today=new Date();today.setHours(0,0,0,0);
+const days=d=>(today-pd(d))/864e5;
+
+const LG=document.getElementById('logo').innerHTML;document.querySelectorAll('.lgh').forEach(h=>h.innerHTML=`<svg viewBox="0 0 100 100" width="100%" height="100%" style="display:block;overflow:visible">${LG}</svg>`);
+/* background */
+const cv=$('bg'),cx=cv.getContext('2d');let W=0,H=0,dpr=1,T=0,P=[];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rs(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);P=Array.from({length:Math.round(Math.min(90,W/14))},()=>({x:Math.random()*W,y:Math.random()*H,p:Math.random()*6.28,s:.2+Math.random()*.5,c:Math.random()<.18}))}
+function frame(){
+cx.fillStyle='#050f1f';cx.fillRect(0,0,W,H);
+const S=[[W*.18+Math.sin(T*.0003)*60,H*.3],[W*.82,H*.62+Math.cos(T*.0004)*50],[W*.55,H*1.05]];
+cx.lineWidth=1;
+for(const[sx,sy]of S){for(let k=0;k<14;k++){const r=((k*70+T*.035)%(70*14));const a=.11*(1-r/980);if(a<=0)continue;cx.strokeStyle=`rgba(143,211,255,${a})`;cx.beginPath();cx.arc(sx,sy,r,0,6.283);cx.stroke()}}
+for(const q of P){q.x+=Math.cos(q.p+T*.0004)*q.s;q.y+=Math.sin(q.p*1.3+T*.0003)*q.s;if(q.x<-10)q.x=W+10;if(q.x>W+10)q.x=-10;if(q.y<-10)q.y=H+10;if(q.y>H+10)q.y=-10}
+for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<110){cx.strokeStyle=`rgba(143,211,255,${.12*(1-d/110)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+for(const q of P){const fl=.55+.45*Math.sin(T*.002+q.p*3);cx.fillStyle=q.c?`rgba(255,92,138,${.8*fl})`:`rgba(234,244,252,${.6*fl})`;cx.beginPath();cx.arc(q.x,q.y,q.c?2.4:1.5,0,6.283);cx.fill()}
+}
+let last=0;function loop(t){if(!document.hidden&&t-last>33){T=t;frame();last=t}requestAnimationFrame(loop)}
+addEventListener('resize',()=>{rs();frame()});rs();frame();if(!RM)requestAnimationFrame(loop);
+
+/* tooltip + reveal */
+const tip=$('tip');
+document.addEventListener('pointerover',e=>{const t=e.target.closest('[data-tip]');if(!t)return;tip.innerHTML=t.dataset.tip;tip.classList.add('on')});
+document.addEventListener('pointermove',e=>{if(!tip.classList.contains('on'))return;const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+18+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-12:e.clientY+18;tip.style.left=x+'px';tip.style.top=y+'px'});
+document.addEventListener('pointerout',e=>{if(e.target.closest('[data-tip]'))tip.classList.remove('on')});
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.15});
+const reveal=()=>document.querySelectorAll('.page:not([hidden]) .anim:not(.in)').forEach(el=>io.observe(el));
+const bar=(lab,v,max,txt,col,tp)=>`<div class="br"${tp?` data-tip="${esc(tp)}"`:''}><span>${esc(lab)}</span><span class="tr"><b style="--w:${Math.max(1,v/max*100)}%;${col?'background:'+col:''}"></b></span><span class="v">${esc(txt)}</span></div>`;
+
+let D={},POL={},NEWS={},IND={},AB={};
+const AREE={qkd:'QKD',ftqc:'NISQ → FTQC',sens:L('Sensing e metrologia','Sensing and metrology')};
+const COLA={qkd:'#8fd3ff',ftqc:'#ff5c8a',sens:'#f4f1ea'};
+const FR_IT={sovranità:['Sovranità','Sovereignty'],competitività:['Competitività','Competitiveness'],sicurezza:['Sicurezza','Security'],leadership:['Leadership','Leadership'],infrastruttura:['Infrastruttura','Infrastructure'],valutazione:['Valutazione','Assessment'],ricerca:['Ricerca','Research'],responsabilità:['Responsabilità','Responsibility'],governance:['Governance','Governance'],mercato:['Mercato','Market'],soglia:['Soglia','Threshold'],corsa:['Corsa','Race'],promessa:['Promessa','Promise'],ritardo:['Ritardo','Lagging behind'],cautela:['Cautela','Caution']};
+const fr=k=>FR_IT[k]?L(FR_IT[k][0],FR_IT[k][1]):k;
+const ESP=['soglia','corsa','promessa','mercato','leadership'];
+const TIPI={parere:['Parere','Opinion'],mozione:['Mozione','Motion'],proposta:['Proposta legislativa','Legislative proposal'],dichiarazione:['Dichiarazione','Statement'],strategia:['Strategia','Strategy'],regolamento:['Regolamento','Regulation'],valutazione:['Valutazione','Audit'],roadmap:['Roadmap','Roadmap'],programma:['Programma','Programme'],posizione:['Posizione','Position paper'],'ordine esecutivo':['Ordine esecutivo','Executive order'],piano:['Piano','Plan'],raccomandazione:['Raccomandazione','Recommendation'],rapporto:['Rapporto','Report']};
+const tipo=k=>TIPI[k]?L(TIPI[k][0],TIPI[k][1]):k;
+const PAESI={IE:['Irlanda','Ireland'],SE:['Svezia','Sweden'],PL:['Polonia','Poland'],CH:['Svizzera','Switzerland'],COE:["Consiglio d'Europa",'Council of Europe'],EU:['Unione europea','European Union'],IT:['Italia','Italy'],FR:['Francia','France'],DE:['Germania','Germany'],GB:['Regno Unito','United Kingdom'],ES:['Spagna','Spain'],DK:['Danimarca','Denmark'],FI:['Finlandia','Finland'],NL:['Paesi Bassi','Netherlands'],US:['Stati Uniti','United States'],CN:['Cina','China'],EG:['Egitto','Egypt'],OECD:['OCSE','OECD'],G7:['G7','G7']};
+const pn=k=>PAESI[k]?L(PAESI[k][0],PAESI[k][1]):k;
+const TILES=[['IS',0,1],['NO',0,5],['SE',0,6],['FI',0,7],['IE',1,1],['GB',1,2],['DK',1,5],['EE',1,7],['NL',2,3],['DE',2,4],['PL',2,5],['LT',2,6],['LV',2,7],['BE',3,3],['LU',3,4],['CZ',3,5],['SK',3,6],['UA',3,7],['FR',4,3],['CH',4,4],['AT',4,5],['HU',4,6],['RO',4,7],['PT',5,1],['ES',5,2],['IT',5,4],['SI',5,5],['HR',5,6],['BG',5,7],['MT',6,4],['GR',6,6],['CY',6,8],['EU',6,1]];
+
+/* HOME */
+function home(){
+const docs=POL.documenti,nw=NEWS.notizie;
+const k=[[docs.length,L('documenti istituzionali','institutional documents')],[nw.length,L('notizie','news items')],[D.schede.length,L('schede scientifiche','science entries')],[IND.promesse.length,L('promesse datate','dated promises'),1]];
+$('home-k').innerHTML=k.map(x=>`<div><b${x[2]?' class="acc"':''}>${x[0]}</b>${esc(x[1])}</div>`).join('');
+const u1=fd(D.aggiornato,{day:'numeric',month:'long',year:'numeric'}),u2=fd(D.prossimo,{day:'numeric',month:'long'});$('home-upd').textContent=L(`Ultimo aggiornamento: ${u1}. Prossimo: venerdì ${u2}.`,`Last update: ${u1}. Next: Friday ${u2}.`);
+const d0=[...docs].sort((a,b)=>pd(b.data)-pd(a.data))[0],n0=[...nw].sort((a,b)=>pd(b.data)-pd(a.data))[0],s0=[...(D.sociali||[])].sort(srt)[0];
+
+const NT=(D.note||[]).filter(n=>!n.bozza).sort(srt);
+if(NT.length){const n=NT[0];$('nota-b').hidden=false;$('nota').innerHTML=`<div class="kick">${L('Nota interpretativa del mese','Monthly interpretive note')} · ${esc(fdm(n.data.slice(0,7)))}</div><h2>${esc(F(n,'titolo'))}</h2>${String(F(n,'testo')).split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}<p class="sub">${esc(n.firma||'')}</p>${NT.length>1?`<details><summary>${L('Note precedenti','Earlier notes')}</summary>${NT.slice(1).map(o=>`<p><b>${esc(fdm(o.data.slice(0,7)))}</b> · ${esc(F(o,'titolo'))}</p>`).join('')}</details>`:''}`}else $('nota-b').hidden=true;
+const b=baro();
+$('home-w').innerHTML=[
+['#policy',L('Ultimo documento','Latest document'),F(d0,'titolo'),fd(d0.data)+' · '+pn(d0.paese)],
+['#news',L('Ultima notizia','Latest news'),F(n0,'t'),fd(n0.data)+' · '+n0.fonte],
+['#briefing',L('Ultima pubblicazione di scienze sociali','Latest social science publication'),s0.titolo,(s0.autori?s0.autori+' · ':'')+fdm(s0.data)],
+['#toolkit',L('Barometro dei futuri','Futures barometer'),b.p+'% '+L('di notizie in registro espansivo','of news in an expansive register'),L('calcolato sulle notizie registrate','computed on recorded news')]
+].map(x=>`<a href="${x[0]}"><div class="panel"><div class="k">${esc(x[1])}</div><h3>${esc(x[2])}</h3><p>${esc(x[3])}</p></div></a>`).join('');
+}
+
+/* POLICY */
+let pSel=null,pLv='tutti',pQ='';
+function policy(){
+const docs=POL.documenti,has=new Set(docs.filter(d=>d.liv==='naz').map(d=>d.paese));
+const nNew=docs.filter(d=>days(d.data)<=45).length;
+$('pol-k').innerHTML=[[docs.length,L('documenti','documents')],[new Set(docs.map(d=>d.paese)).size,L('paesi e organismi','countries and bodies')],[docs.filter(d=>d.liv==='ue').length,L('atti UE','EU acts')],[nNew,L('nuovi negli ultimi 45 giorni','new in the last 45 days'),1]].map(x=>`<div><b${x[2]?' class="acc"':''}>${x[0]}</b>${esc(x[1])}</div>`).join('');
+const g=$('tmap');g.innerHTML='';
+const grid=[];for(let r=0;r<7;r++)for(let c=0;c<9;c++)grid.push(null);
+TILES.forEach(t=>grid[t[1]*9+t[2]]=t[0]);
+g.innerHTML=grid.map(c=>{if(!c)return '<span></span>';const isEU=c==='EU',h=has.has(c)||isEU;const n=docs.filter(d=>d.paese===c).length;return `<${h?'button type="button"':'span'} class="tile${isEU?' eu':h?' has':''}${pSel===c?' sel':''}" data-c="${c}" ${h?`data-tip="${esc(pn(c))}: ${n} ${L(n===1?'documento':'documenti',n===1?'document':'documents')}" aria-label="${esc(pn(c))}"`:''}>${c}</${h?'button':'span'}>`}).join('');
+$('intl').innerHTML=['US','CN','EG','OECD','G7','COE'].map(c=>`<button type="button" data-c="${c}" class="${pSel===c?'sel':''}">${esc(pn(c))} · ${docs.filter(d=>d.paese===c).length}</button>`).join('');
+const y0=2023,y1=2027,pos=d=>{const t=pd(d);return ((t.getFullYear()+t.getMonth()/12+t.getDate()/365)-y0)/(y1-y0)*100};
+const lanes={ue:25,naz:55,int:85},lc={ue:'var(--ue)',naz:'var(--naz)',int:'var(--int)'};
+let h='';for(let y=y0;y<=y1;y++){const x=(y-y0)/(y1-y0)*100;h+=`<div class="yt" style="left:${x}%"></div><div class="yr" style="left:${x}%">${y}</div>`}
+h+=Object.entries(lanes).map(([k,v])=>`<div class="lane" style="top:${v*.82}%"></div>`).join('');
+h+=docs.map((d,i)=>`<button type="button" class="dt" data-id="${esc(d.id)}" style="left:${pos(d.data)}%;top:${lanes[d.liv]*.82}%;background:${lc[d.liv]};transition-delay:${i*40}ms" data-tip="<b>${esc(fd(d.data))}</b><br>${esc(F(d,'titolo'))}" aria-label="${esc(F(d,'titolo'))}"></button>`).join('');
+$('tl').innerHTML=h;
+const fc={};docs.forEach(d=>d.frame.forEach(f=>fc[f]=(fc[f]||0)+1));
+const fm=Math.max(...Object.values(fc));
+$('pol-fr').innerHTML=Object.entries(fc).sort((a,b)=>b[1]-a[1]).map(([k,v])=>bar(fr(k),v,fm,v,'var(--pink)')).join('');
+const lv=[['tutti',L('Tutti','All')],['ue','UE'],['naz',L('Nazionali','National')],['int',L('Internazionali','International')]];
+$('pol-lv').innerHTML=lv.map(x=>`<button type="button" class="chip" data-l="${x[0]}" aria-pressed="${pLv===x[0]}">${esc(x[1])}</button>`).join('')+(pSel?`<button type="button" class="chip" data-clear="1" aria-pressed="true">${esc(pn(pSel))} ✕</button>`:'');
+$('pol-q').placeholder=L('Cerca titolo, ente, tema','Search title, body, topic');
+docsList();reveal();
+}
+function docsList(){
+const t=pQ.trim().toLowerCase();
+const L2=POL.documenti.filter(d=>(pLv==='tutti'||d.liv===pLv)&&(!pSel||d.paese===pSel)&&(!t||[d.titolo,d.titolo_en,d.ente,d.sintesi,d.sintesi_en,pn(d.paese)].join(' ').toLowerCase().includes(t))).sort((a,b)=>pd(b.data)-pd(a.data));
+$('pol-c').textContent=L2.length+' '+L(L2.length===1?'documento':'documenti',L2.length===1?'document':'documents');
+$('docs').innerHTML=L2.length?L2.map(d=>`<article class="panel doc" id="d-${esc(d.id)}"><time datetime="${esc(d.data)}">${esc(fd(d.data))}</time><div><h3><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(F(d,'titolo'))}</a></h3><div class="meta">${days(d.data)<=45?`<span class="tag new">${L('Nuovo','New')}</span>`:''}<span class="tag s">${esc(pn(d.paese))}</span><span class="tag">${esc(tipo(d.tipo))}</span>${d.frame.map(f=>`<span class="tag p">${esc(fr(f))}</span>`).join('')}</div><p>${esc(F(d,'sintesi'))}</p>${d.fondi?`<p class="f">${esc(F(d,'fondi'))}</p>`:''}<p style="font-size:13px;margin-top:8px">${esc(d.ente)}</p></div></article>`).join(''):`<p class="empty">${L('Nessun documento corrisponde ai filtri.','No document matches the filters.')}</p>`;
+}
+$('p-policy').addEventListener('click',e=>{
+const c=e.target.closest('[data-c]');if(c&&c.tagName==='BUTTON'){pSel=pSel===c.dataset.c?null:c.dataset.c;pLv='tutti';policy();return}
+const l=e.target.closest('[data-l]');if(l){pLv=l.dataset.l;policy();return}
+if(e.target.closest('[data-clear]')){pSel=null;policy();return}
+const dt=e.target.closest('.dt');if(dt){pSel=null;pLv='tutti';pQ='';$('pol-q').value='';docsList();const el=$('d-'+dt.dataset.id);if(el){el.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});el.style.borderColor='var(--pink)';setTimeout(()=>el.style.borderColor='',2000)}}
+});
+$('pol-q').addEventListener('input',e=>{pQ=e.target.value;docsList()});
+
+/* DATA */
+function data(){
+const I=IND,src=(u,t)=>`<p class="src">${L('Fonte','Source')}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></p>`;
+const cm=Math.max(...I.conteggi_2025.map(c=>c.v));
+const pub=I.quota_pubblica;
+const naz=POL.documenti.filter(d=>d.fondi_eur&&d.liv==='naz').sort((a,b)=>b.fondi_eur-a.fondi_eur);
+const nm=Math.max(...naz.map(d=>d.fondi_eur));
+const ov=I.osservato_vs_promesso,om=Math.sqrt(Math.max(...ov.map(o=>o.v)));
+$('data-g').innerHTML=`
+<div class="panel wide anim"><h3>${L('Quanto vale il quantum? Dipende da chi conta','What is quantum worth? It depends on who counts')}</h3><p class="sub">${L('Investimenti privati nelle imprese quantistiche nel 2025, in miliardi di dollari, secondo cinque fonti. Passa su una barra per vedere che cosa conta ciascuna.','Private investment in quantum companies in 2025, USD billions, according to five sources. Hover a bar to see what each one counts.')}</p>
+${I.conteggi_2025.map(c=>bar(c.fonte,c.v,cm,nf(c.v)+L(' mld',' bn'),c.fonte==='McKinsey'?'var(--pink)':'',`<b>${esc(c.fonte)}</b>: ${esc(F(c,'cosa'))}`)).join('')}
+<p class="note">${L('La stessa annata va da 3,9 a 12,6 miliardi. La differenza nasce dal perimetro: venture capital in senso stretto, round di crescita, operazioni sui mercati pubblici. La cifra più alta è anche quella che sostiene il racconto del «punto di svolta commerciale».','The same year ranges from 3.9 to 12.6 billion. The gap comes from scope: venture capital proper, growth rounds, public-market deals. The highest figure is also the one backing the \"commercial tipping point\" story.')}</p>
+<p class="src">${L('Fonti','Sources')}: ${I.conteggi_2025.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.fonte)}</a>`).join(' · ')}</p></div>
+
+<div class="panel anim"><h3>${L('Dal pubblico al privato','From public to private')}</h3><p class="sub">${L('Quota pubblica degli investimenti nelle start-up quantistiche.','Public share of investment in quantum start-ups.')}</p>
+<div class="chips tog" id="pp-t">${pub.map((p,i)=>`<button type="button" class="chip" data-i="${i}" aria-pressed="${i===pub.length-1}">${p.anno}</button>`).join('')}</div>
+<div class="stack" id="pp-s"></div><p class="sub" id="pp-n" style="margin-top:12px"></p>
+<p class="note">${L('In un anno il finanziamento delle start-up passa quasi interamente al capitale privato: il futuro quantistico cambia garanti.','In one year start-up funding shifts almost entirely to private capital: the quantum future changes guarantors.')}</p>${src(I.quota_pubblica_url,'McKinsey Quantum Technology Monitor 2026')}</div>
+
+<div class="panel anim"><h3>${L('Dove va il capitale','Where capital goes')}</h3><p class="sub">${L('Investimenti 2025 nelle start-up per sottosettore.','2025 start-up investment by subsector.')}</p>
+${I.destinazione_2025.map(d=>bar(F(d,'k'),d.v,100,d.v+'%',d.v>50?'var(--pink)':'')).join('')}
+<p class="sub" style="margin-top:20px">${L('Geografia, secondo due fonti','Geography, according to two sources')}</p>
+${I.geografia.map(g=>g.voci.map(v=>bar(F(v,'k')+' ('+g.fonte+')',v.v,100,nf(v.v)+'%','',`<b>${esc(g.fonte)}</b>: ${esc(F(g,'cosa'))}`)).join('')).join('')}
+<p class="note">${L('Il calcolo assorbe nove decimi del capitale; sensing e comunicazione, più vicini all\'uso, restano ai margini dell\'immaginario finanziario.','Computing takes nine tenths of capital; sensing and communication, closer to use, stay at the edge of the financial imaginary.')}</p>${src(I.destinazione_url,'McKinsey')}</div>
+
+<div class="panel anim"><h3>${L('Impegni pubblici nazionali in Europa','National public commitments in Europe')}</h3><p class="sub">${L('Dotazioni annunciate nei documenti registrati, in miliardi di euro. Periodi diversi; conversioni indicative.','Budgets announced in recorded documents, EUR billions. Different periods; indicative conversions.')}</p>
+${naz.map(d=>bar(pn(d.paese),d.fondi_eur,nm,nf(d.fondi_eur,2),'',esc(F(d,'fondi')))).join('')}
+<div class="br" data-tip="${esc(L('La Strategia italiana non indica una dotazione dedicata','The Italian Strategy states no dedicated budget'))}"><span>${pn('IT')}</span><span class="tr" style="border:1px dashed var(--pink);background:none"></span><span class="v" style="color:var(--pink)">n.d.</span></div>
+<p class="note">${L('L\'Italia ha una strategia ma nessuna dotazione dedicata: secondo EviDimensional servirebbero circa '+I.italia.fabbisogno+' milioni l\'anno. Un immaginario senza bilancio.','Italy has a strategy but no dedicated budget: EviDimensional estimates about €'+I.italia.fabbisogno+' million a year would be needed. An imaginary without a budget.')}</p>${src(I.italia.url,I.italia.fonte)}</div>
+
+<div class="panel anim"><h3>${L('Sostegno pubblico mondiale','Global public support')}</h3><p class="sub">${L('Cumulato annunciato, miliardi di dollari.','Cumulative announced, USD billions.')}</p>
+${I.pubblico_globale.map(p=>bar(p.fonte,p.v,65,(p.fonte==='PitchBook'?'> ':'')+nf(p.v),'',esc(F(p,'cosa')))).join('')}
+<div class="kpis"><div><b>${I.strategie_ocse.n}+UE</b>${L('Paesi OCSE con una strategia formale, '+I.strategie_ocse.data,'OECD countries with a formal strategy, '+I.strategie_ocse.data_en)}</div><div><b class="acc">&gt;${I.brevetti.cina_quota}%</b>${L('quota cinese delle domande di brevetto quantistico nel mondo','China\'s share of global quantum patent filings')}</div></div>
+<p class="src">${L('Fonti','Sources')}: <a href="${esc(I.pubblico_globale[0].url)}" target="_blank" rel="noopener">OECD</a> · <a href="${esc(I.pubblico_globale[1].url)}" target="_blank" rel="noopener">PitchBook</a> · <a href="${esc(I.brevetti.url)}" target="_blank" rel="noopener">China Briefing</a></p></div>
+
+<div class="panel wide anim"><h3>${L('Osservato e promesso','Observed and promised')}</h3><p class="sub">${L('Ricavi delle imprese di quantum computing nel 2025 a confronto con il valore economico «in gioco» al 2035, in miliardi di dollari. Le aree dei quadrati sono proporzionali ai valori.','Quantum computing company revenues in 2025 against the economic value \"at stake\" by 2035, USD billions. Square areas are proportional to values.')}</p>
+<div class="vs">${ov.map(o=>`<div class="sq${o.tipo==='proiezione'?' pr':''}" style="--s:${Math.max(6,Math.sqrt(o.v)/om*220)}px"><i></i><b>${o.v>=1000?nf(o.v/1000,1)+' '+L('mila mld','tn'):'> '+nf(o.v)+L(' mld',' bn')}</b><span>${esc(F(o,'k'))}</span><span class="tag ${o.tipo==='proiezione'?'p':'s'}">${o.tipo==='proiezione'?L('proiezione','projection'):L('osservato','observed')}</span></div>`).join('')}</div>
+<p class="note">${L('Il rapporto fra il valore promesso e i ricavi osservati supera le mille volte. È la forma numerica dell\'alta densità immaginativa.','The ratio between promised value and observed revenue exceeds a thousand to one. It is the numerical form of high imaginative density.')}</p>${src(I.osservato_url,'McKinsey Quantum Technology Monitor 2026')}</div>
+
+<div class="panel wide anim"><h3>${L('Fondi pubblici europei: chi mette che cosa','European public funds: who puts in what')}</h3><p class="sub">${L('Programmi e dotazioni dichiarati da enti europei e governi nazionali, nella valuta e per il periodo indicati dalla fonte. Le cifre non vanno sommate: coprono periodi, perimetri e tipi di impegno diversi.','Programmes and budgets declared by European bodies and national governments, in the currency and for the period stated by the source. The figures should not be added up: they cover different periods, scopes and kinds of commitment.')}</p>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>${L('Ente o programma','Body or programme')}</th><th>${L('Importo','Amount')}</th><th>${L('Periodo','Period')}</th></tr></thead><tbody>${(I.europa_pubblico||[]).map(e=>`<tr><td><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(F(e,'chi'))}</a></td><td>${esc(F(e,'importo'))}</td><td>${esc(F(e,'periodo'))}</td></tr>`).join('')}</tbody></table></div>
+<p class="note">${L('Accanto ai grandi programmi dell\'Unione, gli Stati costruiscono ciascuno il proprio perimetro: chi annuncia un miliardo su dieci anni, chi un bando annuale. La sovranità tecnologica europea prende forma come somma di calendari nazionali che non coincidono.','Alongside the large Union programmes, each state builds its own perimeter: one announces a billion over ten years, another an annual call. European technological sovereignty takes shape as a sum of national calendars that do not coincide.')}</p></div>
+
+${(()=>{const O=I.opinione;if(!O)return '';const sc=NEWS.notizie.filter(n=>n.attori.includes('società civile')).length;const blk=o=>`<p class="sub" style="margin-top:18px"><b>${esc(F(o,'fonte'))}</b> · ${esc(F(o,'dove'))} · ${esc(F(o,'data'))}</p>${o.voci.map(v=>bar(F(v,'k'),v.v,100,v.v+'%',v.neg?'var(--pink)':'')).join('')}${o.nota?`<p class="sub">${esc(F(o,'nota'))}</p>`:''}<p class="src">${L('Fonte','Source')}: <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(F(o,'fonte'))}</a></p>`;
+return `<div class="panel wide anim"><h3>${L('Che cosa ne sa il pubblico','What the public knows')}</h3><p class="sub">${L('Sondaggi sulla conoscenza e sulle attese verso le tecnologie quantistiche. Le domande cambiano da un istituto all\'altro, perciò i due blocchi si leggono separatamente.','Surveys on awareness of and expectations about quantum technologies. Questions differ from one pollster to the next, so the two blocks are read separately.')}</p>
+<div class="grid2">${['eu','us'].filter(k=>O[k]).map(k=>`<div>${blk(O[k])}</div>`).join('')}</div>
+<p class="note">${L(`Una larga parte del pubblico ha sentito parlare di quantum senza saper dire che cosa sia, eppure si aspetta effetti positivi a breve. Nelle ${NEWS.notizie.length} notizie registrate la società civile compare come attore ${sc===1?'una sola volta':sc+' volte'}. Il futuro quantistico arriva al pubblico già raccontato da altri.`,`A large share of the public has heard of quantum without being able to say what it is, yet expects positive effects soon. In the ${NEWS.notizie.length} recorded news items civil society appears as an actor ${sc===1?'only once':sc+' times'}. The quantum future reaches the public already told by others.`)}</p></div>`})()}`;
+const setPP=i=>{const p=pub[i];$('pp-s').innerHTML=`<span style="flex-basis:${Math.max(p.pubblico,6)}%;background:var(--pink)">${p.pubblico}%</span><span style="flex-basis:${100-Math.max(p.pubblico,6)}%;background:var(--sky);color:var(--sea)">${L('privato','private')} ${100-p.pubblico}%</span>`;$('pp-n').textContent=p.anno+': '+L('pubblico ','public ')+p.pubblico+'%, '+F(p,'nota');document.querySelectorAll('#pp-t .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
+setPP(pub.length-1);
+
+$('pp-t').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)setPP(+b.dataset.i)});
+reveal();
+}
+
+/* NEWS */
+let nTema=null,nReg='tutte';
+function news(){
+const N=NEWS.notizie;
+$('issues').innerHTML=NEWS.temi.map(t=>`<button type="button" class="panel issue" data-t="${t.id}" aria-pressed="${nTema===t.id}"><div class="n">${N.filter(n=>n.temi.includes(t.id)).length}</div><h3>${esc(F(t,'t'))}</h3><p>${esc(F(t,'d'))}</p></button>`).join('');
+$('news-r').innerHTML=[['tutte',L('Tutte','All')],['ue',L('Europa','Europe')],['it',L('Italia','Italy')],['int',L('Internazionale','International')]].map(x=>`<button type="button" class="chip" data-r="${x[0]}" aria-pressed="${nReg===x[0]}">${esc(x[1])}</button>`).join('')+(nTema?`<button type="button" class="chip" data-x="1" aria-pressed="true">${esc(F(NEWS.temi.find(t=>t.id===nTema),'t'))} ✕</button>`:'');
+const L2=N.filter(n=>(nReg==='tutte'||n.reg===nReg)&&(!nTema||n.temi.includes(nTema))).sort((a,b)=>pd(b.data)-pd(a.data));
+const NG=N.filter(n=>n.imm&&n.stab).sort((a,b)=>(b.imm-b.stab)-(a.imm-a.stab));const ng=NG.reduce((s,n)=>s+n.imm-n.stab,0)/Math.max(1,NG.length);
+$('ng-k').innerHTML=`<div><b class="acc">${ng>0?'+':''}${nf(ng,2)}</b>${L('distanza media','mean gap')}</div><div><b>${NG.filter(n=>n.imm>n.stab).length}</b>${L('notizie in cui il racconto anticipa la prova','items where the story runs ahead')}</div><div><b>${NG.filter(n=>n.imm<n.stab).length}</b>${L('notizie in cui la prova supera il racconto','items where evidence exceeds the story')}</div>`;
+$('ngap').innerHTML=NG.map(n=>{const d=n.imm-n.stab,w=Math.abs(d)/3*50,l=d>=0?50:50-w;return `<div class="br" data-tip="<b>${esc(F(n,'t'))}</b><br>${L('Stabilizzazione','Stabilisation')} ${n.stab}/4 · ${L('Densità immaginativa','Imaginative density')} ${n.imm}/4"><span>${esc(F(n,'t'))}</span><span class="tr" style="overflow:visible"><b style="left:${l}%;--w:${Math.max(w,1)}%;background:${d>0?'var(--pink)':'var(--sky)'}"></b><i style="position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--ink)"></i></span><span class="v">${d>0?'+':''}${d}</span></div>`}).join('');
+const PR={annuncio:['Annuncio o comunicato aziendale','Company announcement or press release'],istituzionale:['Atto o documento istituzionale','Institutional act or document'],scientifica:['Pubblicazione scientifica o preprint','Scientific publication or preprint'],stima:['Stima, rapporto o osservatorio','Estimate, report or observatory'],commento:['Commento o inchiesta giornalistica','Commentary or investigative journalism']};
+const pc={};N.forEach(n=>{if(n.prova)(pc[n.prova]=pc[n.prova]||[]).push(n)});const pm=Math.max(1,...Object.values(pc).map(a=>a.length));
+$('np-k').innerHTML=`<div><b class="acc">${Math.round((pc.annuncio||[]).length/N.length*100)}%</b>${L('notizie basate su annunci aziendali','items based on company announcements')}</div><div><b>${(pc.scientifica||[]).length}</b>${L('basate su pubblicazioni scientifiche','based on scientific publications')}</div>`;
+$('np').innerHTML=Object.keys(PR).filter(k=>pc[k]).map(k=>bar(L(PR[k][0],PR[k][1]),pc[k].length,pm,pc[k].length,k==='annuncio'?'var(--pink)':'',pc[k].map(n=>'· '+esc(F(n,'t'))).join('<br>'))).join('');
+semnet();crosswalk();
+$('np-t').textContent=L('Gran parte del racconto giornalistico del quantum nasce da comunicati di imprese e istituzioni; le pubblicazioni scientifiche sono una minoranza. La prova citata dalla stampa è spesso la promessa di chi la produce.','Much of the press story on quantum starts from company and institutional releases; scientific publications are a minority. The evidence cited by the press is often the promise of those who produce it.');
+reveal();
+$('news-c').textContent=L2.length+' '+L('notizie','news items');
+$('nl').innerHTML=L2.length?L2.map(n=>`<div class="ni"><time datetime="${esc(n.data)}">${esc(fd(n.data))}</time><div><a class="t" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(F(n,'t'))}</a><div class="m">${esc(n.fonte)} · <span class="tag p">${esc(fr(n.frame))}</span>${n.attori.map(a=>`<span class="tag">${esc(ACT(a))}</span>`).join('')}</div></div><span class="tag s">${esc({ue:L('Europa','Europe'),it:L('Italia','Italy'),int:L('Internazionale','International')}[n.reg])}</span></div>`).join(''):`<p class="empty">${L('Nessuna notizia per questi filtri.','No news for these filters.')}</p>`;
+}
+
+function force(N,E,W,H){
+const n=N.length,k=Math.sqrt(W*H/Math.max(1,n))*.72;let T=W/6;
+N.forEach((p,i)=>{const a=i*2.39996,r=Math.sqrt(i+.5)/Math.sqrt(n)*Math.min(W,H)*.45;p.x=W/2+r*Math.cos(a);p.y=H/2+r*Math.sin(a)});
+for(let it=0;it<320;it++){
+N.forEach(p=>{p.dx=0;p.dy=0});
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const a=N[i],b=N[j],x=a.x-b.x,y=a.y-b.y,d=Math.max(.5,Math.hypot(x,y)),f=k*k/d;a.dx+=x/d*f;a.dy+=y/d*f;b.dx-=x/d*f;b.dy-=y/d*f}
+E.forEach(e=>{const a=N[e.s],b=N[e.t],x=a.x-b.x,y=a.y-b.y,d=Math.max(.5,Math.hypot(x,y)),f=d*d/k*Math.min(3,e.w||1)*.6;a.dx-=x/d*f;a.dy-=y/d*f;b.dx+=x/d*f;b.dy+=y/d*f});
+N.forEach(p=>{p.dx+=(W/2-p.x)*.9;p.dy+=(H/2-p.y)*1.3;const d=Math.max(.5,Math.hypot(p.dx,p.dy));p.x+=p.dx/d*Math.min(d,T);p.y+=p.dy/d*Math.min(d,T);p.x=Math.max(p.th?130:40,Math.min(W-(p.th?130:120),p.x));p.y=Math.max(18,Math.min(H-18,p.y))});
+T=Math.max(1,T*.975)}
+return N}
+function svgNet(N,E,W,H){
+return `<svg class="net" viewBox="0 0 ${W} ${H}" role="img">${E.map(e=>`<line x1="${N[e.s].x.toFixed(1)}" y1="${N[e.s].y.toFixed(1)}" x2="${N[e.t].x.toFixed(1)}" y2="${N[e.t].y.toFixed(1)}" stroke-width="${Math.min(5,.8+(e.w||1)*.9)}"${e.co?' class="co"':''}/>`).join('')}${[...N].sort((a,b)=>(a.th||0)-(b.th||0)).map(p=>`<g${p.tip?` data-tip="${esc(p.tip)}"`:''}><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.r}" fill="${p.c}"/>${p.th?`<text x="${p.x.toFixed(1)}" y="${(p.y-p.r-6).toFixed(1)}" class="th" text-anchor="middle">`:`<text x="${(p.x+p.r+3).toFixed(1)}" y="${(p.y+4).toFixed(1)}">`}${esc(p.l)}</text></g>`).join('')}</svg>`}
+const HC={università:'#5fd3a6',impresa:'var(--pink)',governo:'var(--sky)','società civile':'#f4c95d'};
+const SW=new Set(('il lo la i gli le un uno una di a da in con su per tra fra e o ma che chi del dello della dei degli delle al allo alla ai agli alle dal dalla dai dagli dalle nel nello nella nei negli nelle sul sulla sui sugli sulle è sono come più non suo sua suoi sue loro anche già entro dopo prima verso oltre sotto nuovo nuova nuovi nuove sue the a an of to in on for and or by with from at as is are its their his her this that these those into over after before about new than more who which up out be has have will per via first two three'+' quantum quantistico quantistica quantistici quantistiche quanto').split(' '));
+function semnet(){
+const N=NEWS.notizie,tok=t=>[...new Set(String(t).toLowerCase().replace(/[’']/g,' ').replace(/[^\p{L}\p{N}\- ]/gu,' ').split(/\s+/).filter(w=>w.length>3&&!SW.has(w)&&!/^\d+$/.test(w)))];
+const docs=N.map(n=>tok(F(n,'t'))),fq={};docs.forEach(d=>d.forEach(w=>fq[w]=(fq[w]||0)+1));
+const top=Object.entries(fq).filter(x=>x[1]>=2).sort((a,b)=>b[1]-a[1]).slice(0,34).map(x=>x[0]),ix={};top.forEach((w,i)=>ix[w]=i);
+const em={};docs.forEach(d=>{const w=d.filter(x=>x in ix);for(let i=0;i<w.length;i++)for(let j=i+1;j<w.length;j++){const a=Math.min(ix[w[i]],ix[w[j]]),b=Math.max(ix[w[i]],ix[w[j]]);em[a+'-'+b]=(em[a+'-'+b]||0)+1}});
+const E=Object.entries(em).map(([k,w])=>{const[a,b]=k.split('-').map(Number);return {s:a,t:b,w}});
+const deg={};E.forEach(e=>{deg[e.s]=(deg[e.s]||0)+1;deg[e.t]=(deg[e.t]||0)+1});
+const W=900,H=520,NN=top.map((w,i)=>({l:w,r:4+Math.sqrt(fq[w])*3,c:deg[i]?'var(--sky)':'var(--line)',tip:`<b>${esc(w)}</b><br>${fq[w]} ${L('titoli','headlines')} · ${deg[i]||0} ${L('legami','links')}`}));
+force(NN,E,W,H);$('sn').innerHTML=svgNet(NN,E,W,H);
+const par=top.map((_,i)=>i),fnd=i=>par[i]===i?i:(par[i]=fnd(par[i]));E.forEach(e=>{par[fnd(e.s)]=fnd(e.t)});
+const grp={};top.forEach((w,i)=>{(grp[fnd(i)]=grp[fnd(i)]||[]).push(i)});
+const cl=Object.values(grp).filter(g=>g.length>=3).sort((a,b)=>b.length-a.length).map(g=>g.sort((a,b)=>(deg[b]||0)-(deg[a]||0)).slice(0,3).map(i=>'«'+top[i]+'»').join(', '));
+$('sn-t').textContent=cl.length?L(`I titoli si raccolgono in ${cl.length===1?'un gruppo di termini':cl.length+' gruppi di termini'}: ${cl.join('; ')}. Su ${N.length} titoli la rete resta rada; ogni settimana di archivio la rende più densa e permette di vedere quali parole tengono insieme il racconto.`,`Headlines gather into ${cl.length===1?'one cluster of terms':cl.length+' clusters of terms'}: ${cl.join('; ')}. With ${N.length} headlines the network is still sparse; every week of archive makes it denser and shows which words hold the story together.`):L('Con poche notizie la rete è ancora rada.','With few news items the network is still sparse.');
+}
+const CW=()=>[[L('Sovranità e leadership','Sovereignty and leadership'),['sovranità','leadership'],['sovranità','leadership','corsa']],[L('Competitività e mercato','Competitiveness and market'),['competitività'],['mercato']],[L('Sicurezza','Security'),['sicurezza'],['sicurezza']],[L('Valutazione e cautela','Evaluation and caution'),['valutazione','responsabilità','governance'],['cautela','ritardo']],[L('Infrastruttura e ricerca','Infrastructure and research'),['infrastruttura','ricerca'],[]],[L('Soglia e promessa','Threshold and promise'),[],['soglia','promessa']]];
+function crosswalk(){
+const D0=POL.documenti,N=NEWS.notizie;
+const rows=CW().map(([lab,pf,nf_])=>{const p=pf.length?D0.filter(d=>d.frame.some(f=>pf.includes(f))).length/D0.length*100:null;const n=nf_.length?N.filter(x=>nf_.includes(x.frame)).length/N.length*100:null;return {lab,p,n,pf,nf_}});
+$('cw').innerHTML=`<div class="h" style="text-align:right">${L('Documenti istituzionali','Institutional documents')} (${D0.length})</div><div></div><div class="h">${L('Notizie','News')} (${N.length})</div>`+rows.map(r=>`<div class="l" data-tip="${esc(r.pf.length?r.pf.map(fr).join(', '):L('nessun frame corrispondente','no matching frame'))}">${r.p===null?`<span class="n">—</span>`:`<span class="n">${Math.round(r.p)}%</span><b style="width:${Math.max(2,r.p)*1.6}px"></b>`}</div><div class="c">${esc(r.lab)}</div><div class="r" style="display:flex;align-items:center" data-tip="${esc(r.nf_.length?r.nf_.map(fr).join(', '):L('nessun frame corrispondente','no matching frame'))}">${r.n===null?`<span class="n">—</span>`:`<b style="width:${Math.max(2,r.n)*1.6}px"></b><span class="n">${Math.round(r.n)}%</span>`}</div>`).join('');
+const s=rows[0],c=rows[1];
+$('cw-t').textContent=L(`I documenti parlano di sovranità e leadership nel ${Math.round(s.p)}% dei casi; la stampa racconta le stesse tecnologie come mercato nel ${Math.round(c.n)}% delle notizie. Le istituzioni giustificano la spesa in nome dell'autonomia, mentre il racconto pubblico la traduce in valutazioni e round di finanziamento. Infrastruttura e ricerca, centrali nei programmi, quasi non arrivano in pagina.`,`Documents speak of sovereignty and leadership in ${Math.round(s.p)}% of cases; the press tells the same technologies as a market in ${Math.round(c.n)}% of news items. Institutions justify spending in the name of autonomy, while the public story translates it into valuations and funding rounds. Infrastructure and research, central to programmes, barely reach the page.`);
+}
+const ACT=a=>({università:L('Università','University'),impresa:L('Impresa','Industry'),governo:L('Governo','Government'),'società civile':L('Società civile','Civil society'),consulenza:L('Consulenza','Consultancy')}[a]||a);
+$('p-news').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t){nTema=nTema===t.dataset.t?null:t.dataset.t;news();return}const r=e.target.closest('[data-r]');if(r){nReg=r.dataset.r;news();return}if(e.target.closest('[data-x]')){nTema=null;news()}});
+
+/* BRIEFING */
+let bA='tutte',bQ='';
+function quadrants(){return `<div class="q" style="left:0;top:0"><b>${L('Il futuro prima dell\'oggetto','The future before the object')}</b>${L('alta densità, bassa stabilizzazione','high density, low stabilisation')}</div><div class="q" style="right:0;top:0;text-align:right"><b>${L('Promessa ancorata','Anchored promise')}</b>${L('alta densità, alta stabilizzazione','high density, high stabilisation')}</div><div class="q" style="left:0;bottom:0"><b>${L('Esplorazione','Exploration')}</b>${L('bassa densità, bassa stabilizzazione','low density, low stabilisation')}</div><div class="q" style="right:0;bottom:0;text-align:right"><b>${L('Consolidamento silenzioso','Quiet consolidation')}</b>${L('bassa densità, alta stabilizzazione','low density, high stabilisation')}</div>`}
+let soF='tutte',soQ='';
+const fdm=d=>{const p=String(d).split('-');if(p.length===1)return p[0];if(p.length===2)return pd(d+'-01').toLocaleDateString(LANG==='en'?'en-GB':'it-IT',{month:'long',year:'numeric'});return fd(d)};
+const srt=(a,b)=>String(b.data).padEnd(10,'-00').localeCompare(String(a.data).padEnd(10,'-00'));
+function briefing(){
+const E=D.schede,S=D.sociali||[];
+const pr=E.filter(e=>e.pr).length,sp=E.filter(e=>e.tipo==='Sperimentale').length;
+$('br-k').innerHTML=`<div><b>${S.length}</b>${L('pubblicazioni di scienze sociali','social science publications')}</div><div><b class="acc">${S.filter(x=>x.tema==='quantum').length}</b>${L('sul quantum','on quantum')}</div><div><b>${S.filter(x=>x.tema==='emergenti').length}</b>${L('su altre tecnologie emergenti','on other emerging technologies')}</div><div><b>${E.length}</b>${L('lavori di fisica e matematica','physics and maths works')}</div>`;
+$('so-f').innerHTML=[['tutte',L('Tutte','All')],['quantum','Quantum'],['emergenti',L('Tecnologie emergenti (IA, ADS, digital twin…)','Emerging technologies (AI, ADS, digital twins…)')]].map(x=>`<button type="button" class="chip" data-f="${x[0]}" aria-pressed="${soF===x[0]}">${esc(x[1])}</button>`).join('');
+$('so-q').placeholder=L('Cerca autore, rivista, concetto','Search author, journal, concept');
+soc();
+$('br-a').innerHTML=[['tutte',L('Tutte','All')],...Object.keys(AREE).map(k=>[k,AREE[k]])].map(x=>`<button type="button" class="chip" data-a="${x[0]}" aria-pressed="${bA===x[0]}">${esc(x[1])}</button>`).join('');
+$('br-q').placeholder=L('Cerca autore, rivista, concetto','Search author, journal, concept');
+cards();
+const byId=Object.fromEntries(E.map(e=>[e.id,e]));
+$('hist').innerHTML=[...D.storico].reverse().map(h=>`<tr><td style="white-space:nowrap">${esc(fd(h.data))}</td><td>${esc(byId[h.id]?F(byId[h.id],'t'):h.id)}</td><td>${esc(F(h,'nota'))}</td></tr>`).join('');
+$('log').innerHTML=[...D.verifiche].reverse().map(v=>`<div style="padding:12px 0;border-bottom:1px solid var(--line)"><time style="color:var(--sky)">${esc(fd(v.data))}</time><p style="margin:6px 0 0;font-size:15px;color:var(--soft)">${esc(F(v,'testo'))}</p></div>`).join('');
+reveal();
+}
+function soc(){
+const t=soQ.trim().toLowerCase();
+const S=(D.sociali||[]).filter(x=>(soF==='tutte'||x.tema===soF)&&(!t||[x.autori,x.titolo,x.sede,x.sintesi,x.sintesi_en,x.disc].join(' ').toLowerCase().includes(t))).sort(srt);
+$('so-c').textContent=S.length+' '+L(S.length===1?'pubblicazione':'pubblicazioni',S.length===1?'publication':'publications');
+$('soc').innerHTML=S.length?S.map(x=>`<article class="panel pb"><div class="top"><span class="tag ${x.tema==='quantum'?'p':'s'}">${x.tema==='quantum'?'Quantum':L('Tecnologie emergenti','Emerging tech')}</span><span class="tag">${esc(F(x,'tipo'))}</span><span>${esc(F(x,'disc'))}</span><span style="margin-left:auto;color:var(--sky)">${esc(fdm(x.data))}</span></div><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titolo)}</a></h3><p class="au">${x.autori?esc(x.autori)+' · ':''}${esc(F(x,'sede'))}</p><p>${esc(F(x,'sintesi'))}</p><p class="why">${esc(F(x,'perche'))}</p></article>`).join(''):`<p class="empty">${L('Nessuna pubblicazione corrisponde.','No publication matches.')}</p>`;
+}
+$('so-f').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){soF=b.dataset.f;$('so-f').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));soc()}});
+$('so-q').addEventListener('input',e=>{soQ=e.target.value;soc()});
+const SO={superamento:['Superamento','Surpassing'],avvicinamento:['Avvicinamento','Approaching'],integrazione:['Integrazione','Integration']};
+function cards(){
+const t=bQ.trim().toLowerCase();
+const E=D.schede.filter(e=>(bA==='tutte'||e.a===bA)&&(!t||[e.t,e.t_en,e.cite,e.res,e.lettura,e.lettura_en].join(' ').toLowerCase().includes(t)));
+$('cards').innerHTML=E.length?E.map(e=>`<article class="ev"><div class="chips"><span class="tag s">${esc(AREE[e.a])}</span><span class="tag ${e.pr?'s':'p'}">${e.pr?'Peer-reviewed':'Preprint'}</span><span class="tag">${esc(e.tipo==='Sperimentale'?L('Sperimentale','Experimental'):L('Teorico','Theoretical'))}</span><span class="tag p">${L('Soglia','Threshold')}: ${esc(SO[e.soglia]?L(SO[e.soglia][0],SO[e.soglia][1]):e.soglia)}</span></div><h3>${esc(F(e,'t'))}</h3><p class="cite">${esc(e.cite)}</p><dl><dt>Peer review</dt><dd>${esc(F(e,'rev'))}</dd><dt>${L('Risultato','Result')}</dt><dd>${esc(F(e,'res'))}</dd><dt>${L('Limiti e verifica','Limits and checks')}</dt><dd>${esc(F(e,'lim'))}</dd><dt>${L('Maturità','Maturity')}</dt><dd>${esc(F(e,'mat'))}</dd><dt>${L('Codifica','Coding')}</dt><dd>${L('Stabilizzazione','Stabilisation')} ${e.stab}/4 · ${L('Densità immaginativa','Imaginative density')} ${e.imm}/4</dd><dt>${L('Lettura sociotecnica','Sociotechnical reading')}</dt><dd class="sts">${esc(F(e,'lettura'))}</dd></dl></article>`).join(''):`<p class="empty">${L('Nessuna scheda corrisponde.','No entry matches.')}</p>`;
+}
+$('br-a').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b){bA=b.dataset.a;$('br-a').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));cards()}});
+$('br-q').addEventListener('input',e=>{bQ=e.target.value;cards()});
+
+/* TOOLKIT */
+function baro(){const N=NEWS.notizie,e=N.filter(n=>ESP.includes(n.frame)).length;return {p:Math.round(e/N.length*100),e,n:N.length}}
+let frR='tutte',hzF='tutti';
+function toolkit(){
+const b=baro(),ang=-90+b.p*1.8;
+let arcs='';const seg=[['#1f4168',0,33],['#8fd3ff',33,66],['#ff5c8a',66,100]];
+const pt=(v,r)=>{const a=Math.PI*(1-v/100);return [150+r*Math.cos(a),150-r*Math.sin(a)]};
+seg.forEach(([c,a0,a1])=>{const[p,q]=pt(a0,120),[s,t]=pt(a1,120);arcs+=`<path d="M${p} ${q} A120 120 0 0 1 ${s} ${t}" fill="none" stroke="${c}" stroke-width="22"/>`});
+$('gauge').innerHTML=arcs+`<g class="nd" id="nd" style="transform:rotate(-90deg)"><line x1="150" y1="150" x2="150" y2="44" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g><circle cx="150" cy="150" r="10" fill="#ff5c8a"/><text x="30" y="172" fill="#a9c3dc" font-size="12" font-family="Hanken Grotesk">${L('riflessivo','reflexive')}</text><text x="270" y="172" fill="#a9c3dc" font-size="12" font-family="Hanken Grotesk" text-anchor="end">${L('espansivo','expansive')}</text>`;
+const g=$('gauge').closest('.anim');const go=()=>setTimeout(()=>{const n=$('nd');if(n)n.style.transform=`rotate(${ang}deg)`},150);
+if(g.classList.contains('in'))go();else{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){go();o.disconnect()}},{threshold:.3});o.observe(g)}
+const NN=NEWS.notizie.filter(n=>n.imm&&n.stab),gap=NN.reduce((s,n)=>s+n.imm-n.stab,0)/Math.max(1,NN.length);
+const nd=POL.documenti.filter(d=>days(d.data)<=45).length;
+$('baro-k').innerHTML=`<div><b class="acc">${b.p}%</b>${L('notizie in registro espansivo','news in expansive register')}</div><div><b>${gap>0?'+':''}${nf(gap,2)}</b>${L('distanza media promessa/prova nelle notizie','mean promise/evidence gap in news')}</div><div><b>${nd}</b>${L('documenti istituzionali recenti','recent institutional docs')}</div>`;
+$('baro-t').textContent=b.p>=60?L('Il racconto pubblico della settimana è dominato da soglie, corse e mercati, mentre ciò che raccontano resta in gran parte allo stadio di annuncio o di laboratorio.','This week\'s public story is dominated by thresholds, races and markets, while what they report remains largely at the stage of announcement or lab.'):b.p>=35?L('Registro misto: le notizie alternano promesse e richiami istituzionali o critici.','Mixed register: news alternates promises with institutional or critical notes.'):L('Prevale un registro riflessivo: ritardi, cautele e valutazioni.','A reflexive register prevails: lags, caution and assessments.');
+$('fr-r').innerHTML=[['tutte',L('Tutte','All')],['ue',L('Europa','Europe')],['it',L('Italia','Italy')],['int',L('Internazionale','International')]].map(x=>`<button type="button" class="chip" data-r="${x[0]}" aria-pressed="${frR===x[0]}">${esc(x[1])}</button>`).join('');
+frames();
+const years=[2023,2036],xp=y=>(y-years[0])/(years[1]-years[0])*100;
+const now=today.getFullYear()+today.getMonth()/12;
+const AC={governo:'var(--sky)',impresa:'var(--pink)',consulenza:'var(--int)'};
+$('hz-f').innerHTML=[['tutti',L('Tutti','All')],['governo',ACT('governo')],['impresa',ACT('impresa')],['consulenza',ACT('consulenza')]].map(x=>`<button type="button" class="chip" data-f="${x[0]}" aria-pressed="${hzF===x[0]}">${esc(x[1])}</button>`).join('');
+const P=IND.promesse.filter(p=>hzF==='tutti'||p.attore===hzF);
+const st={};let h='';for(let y=years[0]+1;y<=years[1];y+=2)h+=`<div class="y" style="left:${xp(y)}%">${y}</div>`;
+h+=`<div class="ax"></div><div class="now" style="left:${xp(now)}%"><span>${L('oggi','today')}</span></div>`;
+h+=P.map((p,i)=>{const n=st[p.anno]=(st[p.anno]||0)+1;return `<a class="pm" href="${esc(p.url)}" target="_blank" rel="noopener" style="left:${xp(p.anno)}%;bottom:${30+12+(n-1)*30}px;background:${AC[p.attore]};${stOf(p)!=='aperta'?`box-shadow:0 0 0 3px ${ST[stOf(p)][2]};`:''}transition-delay:${i*70}ms" data-tip="<b>${p.anno} · ${esc(F(p,'chi'))}</b><br>${esc(F(p,'c'))}" aria-label="${esc(F(p,'c'))}"></a>`}).join('');
+$('hz').innerHTML=h;
+const by=IND.promesse.filter(p=>p.anno===2030).length;
+$('hz-t').textContent=L(`${by} promesse su ${IND.promesse.length} convergono sul 2030. La scadenza comune funziona come dispositivo di coordinamento: allinea governi e imprese su un orizzonte che nessuna scheda scientifica ha ancora reso raggiungibile.`,`${by} of ${IND.promesse.length} promises converge on 2030. The shared deadline works as a coordination device, aligning governments and companies on a horizon that no science entry has yet made reachable.`);
+const ac={università:0,impresa:0,governo:0,'società civile':0};NEWS.notizie.forEach(n=>n.attori.forEach(a=>{if(a in ac)ac[a]++}));
+const am=Math.max(...Object.values(ac));
+$('hx').innerHTML=Object.entries(ac).map(([k,v])=>`<div class="${v<=1?'z':''}" style="--h:${v/am*100}%"><b>${v}</b><span>${esc(ACT(k))}</span></div>`).join('');
+$('hx-t').textContent=ac['società civile']<=1?L('La quarta elica è quasi assente: il futuro quantistico viene raccontato da imprese e governi, la società civile compare solo come commentatrice.','The fourth helix is almost absent: the quantum future is told by companies and governments, civil society appears only as commentator.'):L('La società civile è presente nel racconto della settimana.','Civil society is present in this week\'s story.');
+ledger();actornet();trends();reader();reveal();
+}
+
+const ST={aperta:['Aperta','Open','var(--soft)'],mantenuta:['Mantenuta','Kept','#5fd3a6'],rinviata:['Rinviata','Postponed','var(--pink)'],ridimensionata:['Ridimensionata','Scaled back','#f4c95d'],scaduta:['Scaduta senza riscontro','Lapsed without confirmation','#f4c95d']};
+const stOf=p=>{const s=p.stato||'aperta';return s==='aperta'&&p.anno<today.getFullYear()?'scaduta':s};
+function ledger(){
+$('lg-st').innerHTML=Object.keys(ST).map(k=>`<span><i style="background:${ST[k][2]}"></i>${esc(L(ST[k][0],ST[k][1]))} · ${IND.promesse.filter(p=>stOf(p)===k).length}</span>`).join('');
+$('ledger').innerHTML=[...IND.promesse].sort((a,b)=>a.anno-b.anno).map(p=>{const s=stOf(p);return `<tr><td>${p.anno}${p.anno_orig?` <span class="sub">(${L('era','was')} ${p.anno_orig})</span>`:''}</td><td>${esc(F(p,'chi'))}</td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(F(p,'c'))}</a>${p.nota?`<br><span class="sub">${esc(F(p,'nota'))}${p.url_esito?` <a href="${esc(p.url_esito)}" target="_blank" rel="noopener">${L('verifica','check')}</a>`:''}</span>`:''}</td><td><span class="stc" style="color:${ST[s][2]}">${esc(L(ST[s][0],ST[s][1]))}</span></td></tr>`}).join('');
+}
+function actornet(){
+const NW=NEWS.notizie,T=NEWS.temi,nodes=[],idx={},E=[],ew={};
+T.forEach(t=>{idx['t:'+t.id]=nodes.length;nodes.push({l:F(t,'t'),r:9,c:'#fff',th:1,tip:`<b>${esc(F(t,'t'))}</b>`})});
+const cnt={};NW.forEach(n=>(n.soggetti||[]).forEach(a=>{cnt[a.n]=(cnt[a.n]||0)+1}));
+NW.forEach(n=>{const S=n.soggetti||[];S.forEach(a=>{const k='a:'+a.n;if(!(k in idx)){idx[k]=nodes.length;nodes.push({l:a.n,r:4+Math.sqrt(cnt[a.n])*2.5,c:HC[a.e]||'var(--soft)',tip:`<b>${esc(a.n)}</b><br>${esc(ACT(a.e))} · ${cnt[a.n]} ${L(cnt[a.n]===1?'notizia':'notizie',cnt[a.n]===1?'item':'items')}`})}
+n.temi.forEach(t=>{const e=idx[k]+'|'+idx['t:'+t];ew[e]=(ew[e]||0)+1})});
+for(let i=0;i<S.length;i++)for(let j=i+1;j<S.length;j++){const e=idx['a:'+S[i].n]+'|'+idx['a:'+S[j].n]+'|c';ew[e]=(ew[e]||0)+1}});
+Object.entries(ew).forEach(([k,w])=>{const[a,b,c]=k.split('|');E.push({s:+a,t:+b,w,co:!!c})});
+const W=820,H=560;force(nodes,E,W,H);$('an').innerHTML=svgNet(nodes,E,W,H);
+$('an-l').innerHTML=Object.keys(HC).map(k=>`<span><i style="background:${HC[k]}"></i>${esc(ACT(k))}</span>`).join('')+`<span><i style="background:#fff"></i>${L('Tema prioritario','Priority issue')}</span>`;
+const ti={};NW.forEach(n=>(n.soggetti||[]).forEach(a=>n.temi.forEach(t=>{(ti[t]=ti[t]||{});ti[t][a.e]=(ti[t][a.e]||0)+1})));
+const cap=ti.capitale||{},act=ti.act||{};
+$('an-t').textContent=L(`Il tema del capitale è popolato da imprese (${cap.impresa||0} presenze contro ${cap.governo||0} di soggetti pubblici), quello del Quantum Act da governi e istituzioni (${act.governo||0} contro ${act.impresa||0}). Le università si legano a pochi temi e la società civile resta ai margini della rete: ogni elica parla del proprio pezzo di futuro.`,`The capital issue is populated by companies (${cap.impresa||0} appearances against ${cap.governo||0} for public actors), the Quantum Act issue by governments and institutions (${act.governo||0} against ${act.impresa||0}). Universities link to few issues and civil society stays at the edge of the network: each helix speaks of its own piece of the future.`);
+}
+const FG=()=>[['sovranità leadership',L('Sovranità e leadership','Sovereignty and leadership'),'var(--pink)'],['competitività',L('Competitività','Competitiveness'),'var(--sky)'],['sicurezza',L('Sicurezza','Security'),'#f4c95d'],['valutazione responsabilità governance',L('Valutazione e governance','Evaluation and governance'),'#f4f1ea'],['infrastruttura ricerca',L('Infrastruttura e ricerca','Infrastructure and research'),'#5fd3a6']];
+const wkOf=d=>{const x=pd(d);x.setDate(x.getDate()-((x.getDay()+6)%7));return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
+function trends(){
+const FG_=FG();
+const D0=POL.documenti,ys=[...new Set(D0.map(d=>+String(d.data).slice(0,4)))].sort();const y0=Math.min(...ys),y1=Math.max(...ys);
+let hp=`<p class="sub" style="margin-top:0">${L('Documenti istituzionali per anno','Institutional documents by year')}</p>`;const shr={};
+for(let y=y0;y<=y1;y++){const dd=D0.filter(d=>+String(d.data).slice(0,4)===y);const c=FG_.map(g=>dd.reduce((s,d)=>s+d.frame.filter(f=>g[0].split(' ').includes(f)).length,0));const t=c.reduce((a,b)=>a+b,0);shr[y]=t?c.map(v=>v/t):null;
+hp+=`<div class="yr"><span>${y}</span>${t?`<div class="sb">${c.map((v,i)=>v?`<span style="width:${v/t*100}%;background:${FG_[i][2]}" data-tip="${esc(FG_[i][1])}: ${Math.round(v/t*100)}%"></span>`:'').join('')}</div>`:`<div class="sub" style="margin:0">${L('nessun documento registrato','no recorded documents')}</div>`}<span class="v">n=${dd.length}</span></div>`}
+$('tr-p').innerHTML=hp;
+const W={};NEWS.notizie.forEach(n=>{const k=wkOf(n.data);(W[k]=W[k]||[]).push(n)});
+const wk=Object.keys(W).sort();
+$('tr-n').innerHTML=`<p class="sub" style="margin-top:0">${L('Notizie per settimana','News by week')}</p>`+wk.map(k=>{const a=W[k],e=a.filter(n=>ESP.includes(n.frame)).length,g=a.filter(n=>n.imm&&n.stab),gp=g.reduce((s,n)=>s+n.imm-n.stab,0)/Math.max(1,g.length);return `<div class="yr" style="grid-template-columns:70px minmax(0,1fr) 150px"><span>${esc(fd(k,{day:'numeric',month:'short'}))}</span><div class="sb" data-tip="${L('Registro espansivo','Expansive register')}: ${e}/${a.length}"><span style="width:${e/a.length*100}%;background:var(--pink)"></span></div><span class="v">${Math.round(e/a.length*100)}% · ${gp>0?'+':''}${nf(gp,1)} · n=${a.length}</span></div>`}).join('')+`<p class="sub">${L('Per ogni settimana: quota in registro espansivo, distanza media promessa/prova, numero di notizie.','For each week: share in expansive register, mean promise/evidence gap, number of items.')}</p>`;
+$('tr-l').innerHTML=FG_.map(g=>`<span><i style="background:${g[2]}"></i>${esc(g[1])}</span>`).join('');
+const sec=y=>shr[y]?Math.round(shr[y][2]*100):0,pre=ys.filter(y=>y<y1&&shr[y]);
+$('tr-t').textContent=L(`Nei documenti del ${y1} la sicurezza pesa per il ${sec(y1)}% dei frame, contro il ${pre.length?sec(pre[pre.length-1]):0}% del ${pre.length?pre[pre.length-1]:y0}: il quantum entra nel lessico istituzionale come questione di difesa e di controllo delle esportazioni. La serie giornalistica parte dalla fine di novembre 2026 e ogni venerdì aggiunge un punto; le prime settimane poggiano su poche notizie.`,`In ${y1} documents security accounts for ${sec(y1)}% of frames, against ${pre.length?sec(pre[pre.length-1]):0}% in ${pre.length?pre[pre.length-1]:y0}: quantum enters institutional vocabulary as a matter of defence and export control. The news series starts at the end of November 2026 and adds a point every Friday; the first weeks rest on few items.`);
+}
+function frames(){
+const N=NEWS.notizie.filter(n=>frR==='tutte'||n.reg===frR);const c={};N.forEach(n=>c[n.frame]=(c[n.frame]||0)+1);const m=Math.max(1,...Object.values(c));
+$('frames').innerHTML=N.length?Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([k,v])=>bar(fr(k),v,m,v,ESP.includes(k)?'var(--pink)':'')).join(''):`<p class="empty">${L('Nessuna notizia.','No news.')}</p>`;
+const p=$('frames').closest('.anim');if(p.classList.contains('in')){p.classList.remove('in');requestAnimationFrame(()=>p.classList.add('in'))}
+}
+$('fr-r').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){frR=b.dataset.r;$('fr-r').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));frames()}});
+$('hz-f').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){hzF=b.dataset.f;toolkit()}});
+const GS=[['Proposta teorica o simulazione, senza dispositivo','Theoretical proposal or simulation, no device'],['Esperimento non ancora revisionato, o a scala minima','Experiment not yet peer-reviewed, or minimal scale'],['Dimostrazione peer-reviewed in laboratorio','Peer-reviewed lab demonstration'],['Sistema in uso fuori dal laboratorio','System in use outside the lab']];
+const GI=[['Avanzamento tecnico circoscritto','A bounded technical advance'],['Collegata a un\'applicazione futura, con cautele','Linked to a future application, with caveats'],['Soglia superata, scala o velocità come prova di futuro','Threshold surpassed, scale or speed as proof of the future'],['Trasformazione imminente di un settore o della società','Imminent transformation of a sector or society']];
+let rdS=0,rdI=0;
+function reader(){
+$('rd').innerHTML=`<fieldset><legend>${L('Su che cosa poggia?','What does it rest on?')}</legend>${GS.map((g,i)=>`<label><input type="radio" name="s" value="${i+1}" ${rdS===i+1?'checked':''}>${esc(L(g[0],g[1]))}</label>`).join('')}</fieldset><fieldset><legend>${L('Come viene presentata?','How is it framed?')}</legend>${GI.map((g,i)=>`<label><input type="radio" name="i" value="${i+1}" ${rdI===i+1?'checked':''}>${esc(L(g[0],g[1]))}</label>`).join('')}</fieldset>`;
+rdOut();
+}
+function rdOut(){
+$('rd-mx').innerHTML=quadrants()+(rdS&&rdI?`<div class="dot" id="rd-d" style="color:var(--pink)"><i style="background:var(--pink)"></i></div>`:'');
+if(!(rdS&&rdI)){$('rd-o').innerHTML=`<span style="color:var(--soft)">${L('Rispondi alle due domande per vedere il risultato.','Answer both questions to see the result.')}</span>`;return}
+requestAnimationFrame(()=>requestAnimationFrame(()=>{const d=$('rd-d');if(d){d.style.left=(rdS-.5)/4*100+'%';d.style.bottom=(rdI-.5)/4*100+'%'}}));
+const g=rdI-rdS;
+const Q=rdI>2?(rdS>2?[L('Promessa ancorata','Anchored promise'),L('Grandi aspettative poggiano su risultati validati o su sistemi già in uso.','High expectations rest on validated results or systems already in use.')]:[L('Il futuro prima dell\'oggetto','The future before the object'),L('Il racconto è carico di futuro, ma ciò che racconta è ancora un progetto, un annuncio o un esperimento. È la condizione tipica delle tecnologie quantistiche.','The story is loaded with future, while what it reports is still a plan, an announcement or an experiment. This is the typical condition of quantum technologies.')]):(rdS>2?[L('Consolidamento silenzioso','Quiet consolidation'),L('Un risultato solido viene presentato con prudenza e spesso passa inosservato.','A solid result is framed cautiously and often goes unnoticed.')]:[L('Esplorazione','Exploration'),L('Lavoro iniziale, raccontato senza promesse.','Early work, told without promises.')]);
+const gap=g>0?L(`Il racconto anticipa la prova di ${g} ${g===1?'livello':'livelli'}: conviene chiedersi chi ha scritto il titolo, quali limiti sono spariti nel passaggio e quale scadenza viene evocata.`,`The story runs ${g} ${g===1?'level':'levels'} ahead of the evidence: ask who wrote the headline, which limits disappeared along the way and which deadline is evoked.`):g<0?L('La prova supera il racconto.','The evidence exceeds the story.'):L('Racconto e prova sono allineati.','Story and evidence are aligned.');
+$('rd-o').innerHTML=`<b>${esc(Q[0])}</b><br>${esc(Q[1])}<br><span style="color:var(--soft)">${esc(gap)}</span>`;
+}
+$('rd').addEventListener('change',e=>{if(e.target.name==='s')rdS=+e.target.value;if(e.target.name==='i')rdI=+e.target.value;rdOut()});
+
+/* METHOD */
+function method(){
+const nw=NEWS.notizie,dub=nw.filter(n=>n.dubbio&&!n.rivista).length;
+$('m-n').textContent=L(`Al momento: ${POL.documenti.length} documenti istituzionali, ${nw.length} notizie, ${D.schede.length} schede scientifiche, ${(D.sociali||[]).length} pubblicazioni di scienze sociali, ${IND.promesse.length} promesse datate. Notizie segnalate dal codificatore e in attesa di revisione: ${dub}.`,`At present: ${POL.documenti.length} institutional documents, ${nw.length} news items, ${D.schede.length} science entries, ${(D.sociali||[]).length} social science publications, ${IND.promesse.length} dated promises. News items flagged by the coder and awaiting review: ${dub}.`);
+reveal();
+}
+/* APPROACH + ABOUT */
+function approach(){}
+function about(){
+$('ab-n').textContent=AB.nome;$('ab-r').textContent=F(AB,'ruolo');$('ab-b').innerHTML=F(AB,'bio').split(/\n\n+/).map(x=>`<p>${esc(x)}</p>`).join('');
+const c=AB.contatti||{};$('ab-c').innerHTML=[['linkedin','LinkedIn'],['researchgate','ResearchGate']].filter(([k])=>c[k]).map(([k,l])=>`<a href="${esc(c[k])}" target="_blank" rel="noopener">${l}</a>`).join('');
+$('ab-p').innerHTML=AB.lavori.map(w=>`<div class="pub"><div><b>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(F(w,'t'))}</a>`:esc(F(w,'t'))}</b><small>${esc(F(w,'tipo'))}${w.coautori?' · '+esc(F(w,'coautori')):''}${w.sede?' · '+esc(F(w,'sede')):''}</small></div><span class="tag ${/stampa|press|concluso|completed|pubblicato|published/.test(w.stato+w.stato_en)?'s':'p'}">${esc(F(w,'stato'))}</span></div>`).join('');
+}
+
+
+/* router + lang */
+const PAGES=['home','policy','data','news','briefing','toolkit','approach','about','method'];
+const R={home,policy,data,news,briefing,toolkit,approach,about,method};
+let ready=false;
+const RT={en:{home:'/',policy:'/policy/',data:'/data/',news:'/news/',briefing:'/briefing/',toolkit:'/toolkit/',approach:'/why-sociology/',about:'/initiative/',method:'/method/'},it:{home:'/it/',policy:'/it/politiche/',data:'/it/dati/',news:'/it/notizie/',briefing:'/it/briefing/',toolkit:'/it/toolkit/',approach:'/it/perche-la-sociologia/',about:'/it/iniziativa/',method:'/it/metodo/'}};
+const where=()=>{const p=location.pathname.replace(/index\.html$/,'');for(const l in RT)for(const k in RT[l])if(RT[l][k]===p)return{l,k};return null};
+const PATHMODE=/notyetquantum\.eu$/.test(location.hostname)&&!!where();
+document.querySelectorAll('a[href^="#"]').forEach(a=>{const k=a.getAttribute('href').slice(1);if(PAGES.includes(k))a.dataset.k=k});
+if(PATHMODE){LANG=where().l;const h=(location.hash||'').slice(1);if(PAGES.includes(h))history.replaceState(null,'',RT[LANG][h])}
+function cur(){if(PATHMODE){const w=where();return w?w.k:'home'}const p=(location.hash||'#home').slice(1);return PAGES.includes(p)?p:'home'}
+function links(){if(PATHMODE)document.querySelectorAll('a[data-k]').forEach(a=>a.setAttribute('href',RT[LANG][a.dataset.k]))}
+function ttl(p){const TT={home:'',policy:L('Politiche quantistiche','Quantum policy'),data:L('Dati','Data'),method:L('Metodo e raccolta dei dati','Method and data collection'),news:L('Notizie','News'),briefing:L('Briefing scientifico','Science briefing'),toolkit:'Toolkit',approach:L('Perché la sociologia','Why sociology'),about:L("L'iniziativa",'The initiative')};document.title=(TT[p]?TT[p]+' · ':'')+'Not Yet · '+L('Osservatorio sociotecnico sui futuri quantistici','Sociotechnical Observatory on Quantum Futures')}
+function route(){
+const p=cur();
+document.querySelectorAll('.page').forEach(s=>s.hidden=s.dataset.p!==p);
+document.querySelectorAll('#nav a').forEach(a=>{if(a.dataset.k===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+if(ready)R[p]();
+ttl(p);
+scrollTo(0,0);
+}
+function setLang(l){LANG=l;document.documentElement.classList.toggle('en',l==='en');document.documentElement.lang=l;$('lang').textContent=l==='en'?'IT':'EN';$('lang').setAttribute('aria-label',l==='en'?'Passa all\'italiano':'Switch to English');AREE.sens=L('Sensing e metrologia','Sensing and metrology');try{localStorage.setItem('ny-lang2',l)}catch(e){}
+links();
+$('f-u').textContent=ready?L('Ultimo aggiornamento: ','Last update: ')+fd(D.aggiornato,{day:'numeric',month:'long',year:'numeric'}):'';
+if(ready){document.querySelectorAll('.anim').forEach(a=>a.classList.remove('in'));R[cur()]()}}
+$('lang').addEventListener('click',()=>{const k=cur(),l=LANG==='en'?'it':'en';if(PATHMODE)history.pushState(null,'',RT[l][k]);setLang(l);ttl(k)});
+document.addEventListener('click',e=>{if(!PATHMODE)return;const a=e.target.closest('a[data-k]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();const u=RT[LANG][a.dataset.k];if(u!==location.pathname)history.pushState(null,'',u);route()});
+addEventListener('popstate',()=>{if(!PATHMODE)return;const w=where();if(w&&w.l!==LANG)setLang(w.l);route()});
+addEventListener('hashchange',()=>{if(!PATHMODE)route()});
+setLang(LANG);route();
+const GH='https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/';const loc=f=>fetch('/'+f,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});const get=f=>{const c=new AbortController();const t=setTimeout(()=>c.abort(),6000);return fetch(GH+f+'?t='+Date.now(),{signal:c.signal}).then(r=>{clearTimeout(t);if(!r.ok)throw new Error(f);return r.json()}).catch(()=>loc(f))};
+Promise.all(['data.json','policy.json','news.json','indicators.json','about.json'].map(get)).then(([a,b,c,d,e])=>{D=a;POL=b;NEWS=c;IND=d;AB=e;ready=true;setLang(LANG);approach()}).catch(()=>{$('home-w').innerHTML=`<p class="empty">${L('Non è stato possibile caricare i dati. Ricarica la pagina.','Could not load data. Please reload.')}</p>`});
+}
+</script>
+</body>
+</html>

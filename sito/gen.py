@@ -16,28 +16,29 @@ SITO = os.path.join(ROOT, 'sito')
 OUT = os.path.join(ROOT, 'docs')
 SITE = 'https://www.notyetquantum.eu'
 DATA_FILES = ['data.json', 'policy.json', 'news.json', 'indicators.json', 'about.json']
-PAGES = ['home', 'policy', 'data', 'news', 'briefing', 'toolkit', 'approach', 'about']
+PAGES = ['home', 'policy', 'data', 'news', 'briefing', 'toolkit', 'approach', 'about', 'method']
 RT = {
     'en': {'home': '/', 'policy': '/policy/', 'data': '/data/', 'news': '/news/', 'briefing': '/briefing/',
-           'toolkit': '/toolkit/', 'approach': '/why-sociology/', 'about': '/initiative/', 'archive': '/archive/'},
+           'toolkit': '/toolkit/', 'approach': '/why-sociology/', 'about': '/initiative/', 'method': '/method/', 'archive': '/archive/'},
     'it': {'home': '/it/', 'policy': '/it/politiche/', 'data': '/it/dati/', 'news': '/it/notizie/',
            'briefing': '/it/briefing/', 'toolkit': '/it/toolkit/', 'approach': '/it/perche-la-sociologia/',
-           'about': '/it/iniziativa/', 'archive': '/it/archivio/'},
+           'about': '/it/iniziativa/', 'method': '/it/metodo/', 'archive': '/it/archivio/'},
 }
 SITENAME = {'en': 'Not Yet · Sociotechnical Observatory on Quantum Futures',
             'it': 'Not Yet · Osservatorio sociotecnico sui futuri quantistici'}
 TITLE = {
-    'en': {'home': '', 'policy': 'Quantum policy', 'data': 'Data and method', 'news': 'News', 'briefing': 'Science briefing',
-           'toolkit': 'Toolkit', 'approach': 'Why sociology', 'about': 'The initiative', 'archive': 'Archive'},
-    'it': {'home': '', 'policy': 'Politiche quantistiche', 'data': 'Dati e metodo', 'news': 'Notizie',
+    'en': {'home': '', 'policy': 'Quantum policy', 'data': 'Data', 'news': 'News', 'briefing': 'Science briefing',
+           'toolkit': 'Toolkit', 'approach': 'Why sociology', 'about': 'The initiative', 'method': 'Method and data collection', 'archive': 'Archive'},
+    'it': {'home': '', 'policy': 'Politiche quantistiche', 'data': 'Dati', 'news': 'Notizie',
            'briefing': 'Briefing scientifico', 'toolkit': 'Toolkit', 'approach': 'Perché la sociologia',
-           'about': "L'iniziativa", 'archive': 'Archivio'},
+           'about': "L'iniziativa", 'method': 'Metodo e raccolta dei dati', 'archive': 'Archivio'},
 }
 DESC = {
     'en': {
         'home': 'Not Yet is a sociotechnical observatory on quantum futures. Every week it follows quantum technology policy, news, research and dated promises through the Science and Technology Studies lens. Conceived and led by Suania Acampa.',
         'policy': 'European, national and international quantum technology strategies, laws and statements, on a map and a timeline, read through the frames they use to describe the quantum future.',
-        'data': 'Public investment, European public funds, patents and public opinion on quantum technologies, the distance between observed figures and projections, and the method of the observatory: sources, codebook, assisted coding and limits.',
+        'data': 'Public investment, European public funds, patents and public opinion on quantum technologies, with the distance between observed figures and projections.',
+        'method': 'How the Not Yet observatory collects and codes its data: sources, weekly collection, theory-driven codebook, supervised automatic coding, limits, open data on Zenodo and how to cite them.',
         'news': 'Weekly quantum technology news from Europe, Italy and the world, organised by priority issues and coded by narrative register, stabilisation and type of evidence.',
         'briefing': 'A weekly briefing on new social science research on quantum and emerging technologies, followed by key results in quantum key distribution, fault tolerant computing and sensing.',
         'toolkit': 'Interactive tools for a sociological reading of quantum technologies: the expectations barometer, the promise ledger, the actor network, the historical trend and a critical reader for any news item.',
@@ -48,7 +49,8 @@ DESC = {
     'it': {
         'home': "Not Yet è un osservatorio sociotecnico sui futuri quantistici. Ogni settimana segue politiche, notizie, ricerca e promesse datate sulle tecnologie quantistiche con lo sguardo degli Science and Technology Studies. Ideato e diretto da Suania Acampa.",
         'policy': "Strategie, leggi e dichiarazioni europee, nazionali e internazionali sulle tecnologie quantistiche, su mappa e linea del tempo, lette attraverso i frame con cui raccontano il futuro quantistico.",
-        'data': "Investimenti, fondi pubblici europei, brevetti e opinione pubblica sulle tecnologie quantistiche, la distanza fra cifre osservate e proiezioni e il metodo dell'osservatorio: fonti, codebook, codifica assistita e limiti.",
+        'data': "Investimenti, fondi pubblici europei, brevetti e opinione pubblica sulle tecnologie quantistiche, con la distanza fra cifre osservate e proiezioni.",
+        'method': "Come l'osservatorio Not Yet raccoglie e codifica i dati: fonti, rilevazione settimanale, codebook theory driven, codifica automatica supervisionata, limiti, dati aperti su Zenodo e come citarli.",
         'news': "Le notizie della settimana sulle tecnologie quantistiche dall'Europa, dall'Italia e dal mondo, ordinate per temi prioritari e codificate per registro narrativo, stabilizzazione e tipo di fonte.",
         'briefing': "Il briefing settimanale sulle nuove ricerche di scienze sociali sulle tecnologie quantistiche ed emergenti, seguito dai principali risultati su distribuzione quantistica delle chiavi, calcolo fault tolerant e sensing.",
         'toolkit': "Strumenti interattivi per una lettura sociologica delle tecnologie quantistiche: il barometro delle aspettative, il registro delle promesse, la rete degli attori, l'andamento storico e un lettore critico per ogni notizia.",

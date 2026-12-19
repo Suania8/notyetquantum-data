@@ -129,6 +129,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.notyetquantum.eu/method/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.notyetquantum.eu/method/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.notyetquantum.eu/it/metodo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.notyetquantum.eu/method/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.notyetquantum.eu/it/metodo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.notyetquantum.eu/method/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.notyetquantum.eu/it/metodo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.notyetquantum.eu/method/"/>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.notyetquantum.eu/archive/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.notyetquantum.eu/archive/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.notyetquantum.eu/it/archivio/"/>
