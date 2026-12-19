@@ -82,6 +82,7 @@ html.en .it,html:not(.en) .en{display:none!important}
 .nota-m h2{font-size:clamp(26px,3vw,38px);line-height:1.2;margin:8px 0 18px}
 .nota-m .kick{color:var(--pink)}
 @media(max-width:700px){.mt dl{grid-template-columns:1fr}.cw .c{min-width:110px}}
+.panel{scroll-margin-top:96px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.notyetquantum.eu/why-sociology/#webpage", "url": "https://www.notyetquantum.eu/why-sociology/", "name": "Why sociology · Not Yet · Sociotechnical Observatory on Quantum Futures", "description": "Why sociology should study quantum technologies now, while choices about who will control them and whom they will serve are still open. A plain language introduction.", "inLanguage": "en", "isPartOf": {"@id": "https://www.notyetquantum.eu/#website"}, "publisher": {"@id": "https://www.notyetquantum.eu/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Not Yet", "item": "https://www.notyetquantum.eu/"}, {"@type": "ListItem", "position": 2, "name": "Why sociology", "item": "https://www.notyetquantum.eu/why-sociology/"}]}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Not Yet (EN)" href="/archive/feed.xml">
@@ -1098,6 +1099,7 @@ if(PATHMODE){LANG=where().l;const h=(location.hash||'').slice(1);if(PAGES.includ
 function cur(){if(PATHMODE){const w=where();return w?w.k:'home'}const p=(location.hash||'#home').slice(1);return PAGES.includes(p)?p:'home'}
 function links(){if(PATHMODE)document.querySelectorAll('a[data-k]').forEach(a=>a.setAttribute('href',RT[LANG][a.dataset.k]))}
 function ttl(p){const TT={home:'',policy:L('Politiche quantistiche','Quantum policy'),data:L('Dati','Data'),method:L('Metodo e raccolta dei dati','Method and data collection'),news:L('Notizie','News'),briefing:L('Briefing scientifico','Science briefing'),toolkit:'Toolkit',approach:L('Perché la sociologia','Why sociology'),about:L("L'iniziativa",'The initiative')};document.title=(TT[p]?TT[p]+' · ':'')+'Not Yet · '+L('Osservatorio sociotecnico sui futuri quantistici','Sociotechnical Observatory on Quantum Futures')}
+function deep(){const h=decodeURIComponent((location.hash||'').slice(1));if(!h||PAGES.includes(h))return;setTimeout(()=>{const el=document.getElementById(h);if(el)(el.closest('.panel')||el).scrollIntoView({behavior:'smooth',block:'start'})},1200)}
 function route(){
 const p=cur();
 document.querySelectorAll('.page').forEach(s=>s.hidden=s.dataset.p!==p);
@@ -1116,7 +1118,7 @@ addEventListener('popstate',()=>{if(!PATHMODE)return;const w=where();if(w&&w.l!=
 addEventListener('hashchange',()=>{if(!PATHMODE)route()});
 setLang(LANG);route();
 const GH='https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/';const loc=f=>fetch('/'+f,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});const get=f=>{const c=new AbortController();const t=setTimeout(()=>c.abort(),6000);return fetch(GH+f+'?t='+Date.now(),{signal:c.signal}).then(r=>{clearTimeout(t);if(!r.ok)throw new Error(f);return r.json()}).catch(()=>loc(f))};
-Promise.all(['data.json','policy.json','news.json','indicators.json','about.json'].map(get)).then(([a,b,c,d,e])=>{D=a;POL=b;NEWS=c;IND=d;AB=e;ready=true;setLang(LANG);approach()}).catch(()=>{$('home-w').innerHTML=`<p class="empty">${L('Non è stato possibile caricare i dati. Ricarica la pagina.','Could not load data. Please reload.')}</p>`});
+Promise.all(['data.json','policy.json','news.json','indicators.json','about.json'].map(get)).then(([a,b,c,d,e])=>{D=a;POL=b;NEWS=c;IND=d;AB=e;ready=true;setLang(LANG);approach();deep()}).catch(()=>{$('home-w').innerHTML=`<p class="empty">${L('Non è stato possibile caricare i dati. Ricarica la pagina.','Could not load data. Please reload.')}</p>`});
 }
 
 document.getElementById('cite-c')?.addEventListener('click',e=>{const t=document.getElementById('cite-t').innerText;try{navigator.clipboard.writeText(t).then(()=>{e.currentTarget.dataset.ok=1})}catch(_){}const b=document.getElementById('cite-c');const o=b.innerHTML;b.textContent=LANG==='en'?'Copied':'Copiato';setTimeout(()=>b.innerHTML=o,1600)});
