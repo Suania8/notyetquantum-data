@@ -686,12 +686,17 @@ footer{position:relative;z-index:1;background:rgba(5,15,31,.92);border-top:1px s
 .fl a{color:var(--soft);text-decoration:none}
 .fl a:hover{color:var(--ink)}
 @media(max-width:760px){.fb{grid-template-columns:minmax(0,1fr)}}
+.cite{font-size:13px;color:var(--soft);max-width:560px;line-height:1.55;margin:10px 0 0}
+.cite b{color:var(--ink);font-weight:600}
+.cite a{color:inherit}
+.cbtn{font:inherit;font-size:12px;color:var(--sky);background:none;border:1px solid var(--line);border-radius:12px;padding:1px 10px;margin-left:4px;cursor:pointer}
 </style>
 <footer><div class="wrap fb">
 <div>
 <a class="brand" href="/" data-k="home"><span class="lg lgh" aria-hidden="true" style="width:44px;height:44px"></span><span><b>Not Yet</b><small><span class="it">Osservatorio sociotecnico sui futuri quantistici</span><span class="en">Sociotechnical Observatory on Quantum Futures</span></small></span></a>
 <p class="by"><span class="it">Ideato e diretto da</span><span class="en">Conceived and led by</span> <b>Suania Acampa</b></p>
-<p style="font-size:13px;color:var(--soft);margin:6px 0 0">Open data under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> licence · DOI <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener" style="color:inherit">10.5281/zenodo.25385094</a></p><p id="f-u"></p>
+<p class="cite"><b><span class="it">Come citare l'osservatorio</span><span class="en">How to cite the observatory</span></b><br><span id="cite-t">Acampa, S. (2026). <i>Not Yet · Sociotechnical Observatory on Quantum Futures: weekly data on quantum technology policy, news and research</i> [dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25385094" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25385094</a></span> <button type="button" class="cbtn" id="cite-c"><span class="it">Copia</span><span class="en">Copy</span></button></p>
+<p style="font-size:13px;color:var(--soft);margin:6px 0 0">Open data under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" style="color:inherit">CC BY 4.0</a> licence</p><p id="f-u"></p>
 <div class="follow"><span class="it">Seguici su</span><span class="en">Follow us on</span>
 <a href="https://www.linkedin.com/company/notyetquantum/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path fill="#050f1f" d="M6.9 9.6h2.6V18H6.9zM8.2 5.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.1 9.6h2.5v1.15h.04c.35-.66 1.2-1.36 2.47-1.36 2.64 0 3.13 1.74 3.13 4V18h-2.6v-4.06c0-.97-.02-2.22-1.35-2.22-1.36 0-1.57 1.06-1.57 2.15V18h-2.6z"/></svg>LinkedIn</a><a href="https://www.instagram.com/notyetquantum/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></div>
 </div>
@@ -1113,6 +1118,8 @@ setLang(LANG);route();
 const GH='https://raw.githubusercontent.com/Suania8/notyetquantum-data/main/';const loc=f=>fetch('/'+f,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});const get=f=>{const c=new AbortController();const t=setTimeout(()=>c.abort(),6000);return fetch(GH+f+'?t='+Date.now(),{signal:c.signal}).then(r=>{clearTimeout(t);if(!r.ok)throw new Error(f);return r.json()}).catch(()=>loc(f))};
 Promise.all(['data.json','policy.json','news.json','indicators.json','about.json'].map(get)).then(([a,b,c,d,e])=>{D=a;POL=b;NEWS=c;IND=d;AB=e;ready=true;setLang(LANG);approach()}).catch(()=>{$('home-w').innerHTML=`<p class="empty">${L('Non è stato possibile caricare i dati. Ricarica la pagina.','Could not load data. Please reload.')}</p>`});
 }
+
+document.getElementById('cite-c')?.addEventListener('click',e=>{const t=document.getElementById('cite-t').innerText;try{navigator.clipboard.writeText(t).then(()=>{e.currentTarget.dataset.ok=1})}catch(_){}const b=document.getElementById('cite-c');const o=b.innerHTML;b.textContent=LANG==='en'?'Copied':'Copiato';setTimeout(()=>b.innerHTML=o,1600)});
 </script>
 </body>
 </html>
