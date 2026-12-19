@@ -63,7 +63,90 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "post-quantum cryptography",
+     2
+    ],
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "current encryption",
+     2
+    ],
+    [
+     "encryption standards",
+     2
+    ],
+    [
+     "jpmorgan chase",
+     1
+    ],
+    [
+     "chase ceo",
+     1
+    ],
+    [
+     "ceo jamie",
+     1
+    ],
+    [
+     "jamie dimon",
+     1
+    ],
+    [
+     "dimon told",
+     1
+    ],
+    [
+     "told fellow",
+     1
+    ],
+    [
+     "fellow bank",
+     1
+    ],
+    [
+     "bank executives",
+     1
+    ],
+    [
+     "encryption july",
+     1
+    ],
+    [
+     "private meeting",
+     1
+    ],
+    [
+     "other bank",
+     1
+    ],
+    [
+     "bank ceos",
+     1
+    ],
+    [
+     "ceos earlier",
+     1
+    ],
+    [
+     "pushed others",
+     1
+    ],
+    [
+     "similar date",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 278,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-orca",
@@ -90,7 +173,226 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "photonic quantum",
+     3
+    ],
+    [
+     "orca computing",
+     2
+    ],
+    [
+     "two-qubit gates",
+     2
+    ],
+    [
+     "funding round",
+     1
+    ],
+    [
+     "total capital",
+     1
+    ],
+    [
+     "capital raised",
+     1
+    ],
+    [
+     "moulton goodies",
+     1
+    ],
+    [
+     "goodies limited",
+     1
+    ],
+    [
+     "jon moulton",
+     1
+    ],
+    [
+     "family office",
+     1
+    ],
+    [
+     "national security",
+     1
+    ],
+    [
+     "security strategic",
+     1
+    ],
+    [
+     "strategic investment",
+     1
+    ],
+    [
+     "investment fund",
+     1
+    ],
+    [
+     "verve ventures",
+     1
+    ],
+    [
+     "deploying additional",
+     1
+    ],
+    [
+     "additional pt-3",
+     1
+    ],
+    [
+     "pt-3 photonic",
+     1
+    ],
+    [
+     "quantum accelerators",
+     1
+    ],
+    [
+     "enterprise data",
+     1
+    ],
+    [
+     "data centers",
+     1
+    ],
+    [
+     "orca appointed",
+     1
+    ],
+    [
+     "appointed graham",
+     1
+    ],
+    [
+     "graham cairns",
+     1
+    ],
+    [
+     "chief technology",
+     1
+    ],
+    [
+     "technology officer",
+     1
+    ],
+    [
+     "oversee research",
+     1
+    ],
+    [
+     "full-stack product",
+     1
+    ],
+    [
+     "product engineering",
+     1
+    ],
+    [
+     "control systems",
+     1
+    ],
+    [
+     "cairns previously",
+     1
+    ],
+    [
+     "previously served",
+     1
+    ],
+    [
+     "sharp devices",
+     1
+    ],
+    [
+     "devices europe",
+     1
+    ],
+    [
+     "scaling optoelectronic",
+     1
+    ],
+    [
+     "camera device",
+     1
+    ],
+    [
+     "device revenues",
+     1
+    ],
+    [
+     "revenues past",
+     1
+    ],
+    [
+     "automotive holographic",
+     1
+    ],
+    [
+     "holographic display",
+     1
+    ],
+    [
+     "display production",
+     1
+    ],
+    [
+     "production program",
+     1
+    ],
+    [
+     "computing develops",
+     1
+    ],
+    [
+     "develops rack-mounted",
+     1
+    ],
+    [
+     "room-temperature photonic",
+     1
+    ],
+    [
+     "quantum systems",
+     1
+    ],
+    [
+     "systems designed",
+     1
+    ],
+    [
+     "operate alongside",
+     1
+    ],
+    [
+     "alongside classical",
+     1
+    ],
+    [
+     "classical gpus",
+     1
+    ],
+    [
+     "gpus inside",
+     1
+    ],
+    [
+     "inside standard",
+     1
+    ],
+    [
+     "standard data",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 488,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-cosmo-skymed",
@@ -122,7 +424,46 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "high-performance computing",
+     7
+    ],
+    [
+     "quantum computing",
+     4
+    ],
+    [
+     "quantum computers",
+     4
+    ],
+    [
+     "space exploration",
+     3
+    ],
+    [
+     "space agency",
+     3
+    ],
+    [
+     "classical computing",
+     2
+    ],
+    [
+     "scientific journal",
+     1
+    ],
+    [
+     "real data",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 940,
+    "lingua": "it",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-qphox",
@@ -149,7 +490,246 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum transducer",
+     2
+    ],
+    [
+     "optical fiber",
+     2
+    ],
+    [
+     "cryogenic systems",
+     2
+    ],
+    [
+     "product line",
+     2
+    ],
+    [
+     "optical control",
+     2
+    ],
+    [
+     "delft-based qphox",
+     1
+    ],
+    [
+     "funding round",
+     1
+    ],
+    [
+     "round co-led",
+     1
+    ],
+    [
+     "wind capital",
+     1
+    ],
+    [
+     "santander climate",
+     1
+    ],
+    [
+     "climate fund",
+     1
+    ],
+    [
+     "participating investors",
+     1
+    ],
+    [
+     "round include",
+     1
+    ],
+    [
+     "include imec",
+     1
+    ],
+    [
+     "waves capital",
+     1
+    ],
+    [
+     "ground state",
+     1
+    ],
+    [
+     "state ventures",
+     1
+    ],
+    [
+     "european innovation",
+     1
+    ],
+    [
+     "innovation council",
+     1
+    ],
+    [
+     "high-tech gründerfonds",
+     1
+    ],
+    [
+     "paeonia capital",
+     1
+    ],
+    [
+     "qai ventures",
+     1
+    ],
+    [
+     "ceo simon",
+     1
+    ],
+    [
+     "simon groeblacher",
+     1
+    ],
+    [
+     "cto rob",
+     1
+    ],
+    [
+     "rob stockill",
+     1
+    ],
+    [
+     "production capacity",
+     1
+    ],
+    [
+     "capacity expansion",
+     1
+    ],
+    [
+     "commercial partnerships",
+     1
+    ],
+    [
+     "partnerships focused",
+     1
+    ],
+    [
+     "distributed quantum",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing infrastructure",
+     1
+    ],
+    [
+     "qphox develops",
+     1
+    ],
+    [
+     "develops single-photon",
+     1
+    ],
+    [
+     "single-photon quantum",
+     1
+    ],
+    [
+     "quantum interfaces",
+     1
+    ],
+    [
+     "bridge microwave",
+     1
+    ],
+    [
+     "telecom frequencies",
+     1
+    ],
+    [
+     "primary hardware",
+     1
+    ],
+    [
+     "hardware product",
+     1
+    ],
+    [
+     "converts single",
+     1
+    ],
+    [
+     "single microwave",
+     1
+    ],
+    [
+     "microwave photons",
+     1
+    ],
+    [
+     "single optical",
+     1
+    ],
+    [
+     "optical photons",
+     1
+    ],
+    [
+     "allowing separate",
+     1
+    ],
+    [
+     "separate quantum",
+     1
+    ],
+    [
+     "quantum processing",
+     1
+    ],
+    [
+     "processing units",
+     1
+    ],
+    [
+     "standard optical",
+     1
+    ],
+    [
+     "optical interconnect",
+     1
+    ],
+    [
+     "interconnect architecture",
+     1
+    ],
+    [
+     "architecture reduces",
+     1
+    ],
+    [
+     "heat load",
+     1
+    ],
+    [
+     "physical footprint",
+     1
+    ],
+    [
+     "capital expense",
+     1
+    ],
+    [
+     "downtime associated",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 386,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-quantumct",
@@ -182,7 +762,242 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "d-wave quantum",
+     2
+    ],
+    [
+     "gate-model system",
+     2
+    ],
+    [
+     "gate-model hardware",
+     2
+    ],
+    [
+     "annealing systems",
+     2
+    ],
+    [
+     "two-qubit gates",
+     2
+    ],
+    [
+     "connecticut-based public-private",
+     1
+    ],
+    [
+     "public-private partnership",
+     1
+    ],
+    [
+     "partnership supported",
+     1
+    ],
+    [
+     "yale university",
+     1
+    ],
+    [
+     "connecticut department",
+     1
+    ],
+    [
+     "community development",
+     1
+    ],
+    [
+     "purchase agreement",
+     1
+    ],
+    [
+     "quantum inc",
+     1
+    ],
+    [
+     "gate-model quantum",
+     1
+    ],
+    [
+     "quantum computers",
+     1
+    ],
+    [
+     "provide quantumct",
+     1
+    ],
+    [
+     "existing annealing",
+     1
+    ],
+    [
+     "annealing quantum",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing platform",
+     1
+    ],
+    [
+     "agreement establishes",
+     1
+    ],
+    [
+     "establishes quantumct",
+     1
+    ],
+    [
+     "inaugural commercial",
+     1
+    ],
+    [
+     "commercial buyer",
+     1
+    ],
+    [
+     "hardware line",
+     1
+    ],
+    [
+     "occurring less",
+     1
+    ],
+    [
+     "d-wave completed",
+     1
+    ],
+    [
+     "haven-based quantum",
+     1
+    ],
+    [
+     "quantum circuits",
+     1
+    ],
+    [
+     "d-wave simultaneously",
+     1
+    ],
+    [
+     "simultaneously completed",
+     1
+    ],
+    [
+     "completed assembly",
+     1
+    ],
+    [
+     "initial 17-qubit",
+     1
+    ],
+    [
+     "17-qubit gate-model",
+     1
+    ],
+    [
+     "superconducting dual-rail",
+     1
+    ],
+    [
+     "dual-rail architecture",
+     1
+    ],
+    [
+     "architecture engineered",
+     1
+    ],
+    [
+     "hardware-level error",
+     1
+    ],
+    [
+     "error detection",
+     1
+    ],
+    [
+     "physical qubit",
+     1
+    ],
+    [
+     "qubit overhead",
+     1
+    ],
+    [
+     "overhead necessary",
+     1
+    ],
+    [
+     "fault-tolerant quantum",
+     1
+    ],
+    [
+     "dual-rail design",
+     1
+    ],
+    [
+     "design encodes",
+     1
+    ],
+    [
+     "encodes quantum",
+     1
+    ],
+    [
+     "quantum information",
+     1
+    ],
+    [
+     "physical paths",
+     1
+    ],
+    [
+     "detect errors",
+     1
+    ],
+    [
+     "errors natively",
+     1
+    ],
+    [
+     "qubit layer",
+     1
+    ],
+    [
+     "technical calibration",
+     1
+    ],
+    [
+     "engineering teams",
+     1
+    ],
+    [
+     "benchmarking error-detected",
+     1
+    ],
+    [
+     "error-corrected operations",
+     1
+    ],
+    [
+     "17-qubit platform",
+     1
+    ],
+    [
+     "platform incorporates",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 434,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-bis",
@@ -209,7 +1024,242 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "interim final",
+     2
+    ],
+    [
+     "final rule",
+     2
+    ],
+    [
+     "technical thresholds",
+     2
+    ],
+    [
+     "rin 0694-ak17",
+     1
+    ],
+    [
+     "cfr parts",
+     1
+    ],
+    [
+     "establish worldwide",
+     1
+    ],
+    [
+     "worldwide export",
+     1
+    ],
+    [
+     "in-country transfer",
+     1
+    ],
+    [
+     "transfer licensing",
+     1
+    ],
+    [
+     "licensing requirements",
+     1
+    ],
+    [
+     "four quantum",
+     1
+    ],
+    [
+     "semiconductor technology",
+     1
+    ],
+    [
+     "technology categories",
+     1
+    ],
+    [
+     "rule adds",
+     1
+    ],
+    [
+     "adds four",
+     1
+    ],
+    [
+     "export control",
+     1
+    ],
+    [
+     "control classification",
+     1
+    ],
+    [
+     "classification numbers",
+     1
+    ],
+    [
+     "commerce control",
+     1
+    ],
+    [
+     "control list",
+     1
+    ],
+    [
+     "revises four",
+     1
+    ],
+    [
+     "four existing",
+     1
+    ],
+    [
+     "existing eccns",
+     1
+    ],
+    [
+     "regional stability",
+     1
+    ],
+    [
+     "alongside anti-terrorism",
+     1
+    ],
+    [
+     "anti-terrorism controls",
+     1
+    ],
+    [
+     "regulatory action",
+     1
+    ],
+    [
+     "dual-use cryogenic",
+     1
+    ],
+    [
+     "integrated circuit",
+     1
+    ],
+    [
+     "circuit design",
+     1
+    ],
+    [
+     "design capabilities",
+     1
+    ],
+    [
+     "capabilities required",
+     1
+    ],
+    [
+     "scale quantum",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing systems",
+     1
+    ],
+    [
+     "advanced classical",
+     1
+    ],
+    [
+     "classical semiconductors",
+     1
+    ],
+    [
+     "regulations establish",
+     1
+    ],
+    [
+     "establish quantitative",
+     1
+    ],
+    [
+     "quantitative technical",
+     1
+    ],
+    [
+     "four distinct",
+     1
+    ],
+    [
+     "distinct hardware",
+     1
+    ],
+    [
+     "materials domains",
+     1
+    ],
+    [
+     "license applications",
+     1
+    ],
+    [
+     "newly controlled",
+     1
+    ],
+    [
+     "controlled items",
+     1
+    ],
+    [
+     "undergo case-by-case",
+     1
+    ],
+    [
+     "case-by-case review",
+     1
+    ],
+    [
+     "license exception",
+     1
+    ],
+    [
+     "exception eligibility",
+     1
+    ],
+    [
+     "eligibility generally",
+     1
+    ],
+    [
+     "generally restricted",
+     1
+    ],
+    [
+     "strategic trade",
+     1
+    ],
+    [
+     "trade authorization",
+     1
+    ],
+    [
+     "country group",
+     1
+    ],
+    [
+     "control designation",
+     1
+    ],
+    [
+     "critical technologies",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 371,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-ibm",
@@ -237,7 +1287,190 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "annual quantum",
+     2
+    ],
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "quantum day",
+     2
+    ],
+    [
+     "fault-tolerant quantum",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "computing revenue",
+     1
+    ],
+    [
+     "revenue within",
+     1
+    ],
+    [
+     "day investor",
+     1
+    ],
+    [
+     "investor event",
+     1
+    ],
+    [
+     "boston consulting",
+     1
+    ],
+    [
+     "consulting group",
+     1
+    ],
+    [
+     "near term",
+     1
+    ],
+    [
+     "realize approximately",
+     1
+    ],
+    [
+     "quantum orders",
+     1
+    ],
+    [
+     "cnbc following",
+     1
+    ],
+    [
+     "day event",
+     1
+    ],
+    [
+     "ibm ceo",
+     1
+    ],
+    [
+     "ceo arvind",
+     1
+    ],
+    [
+     "arvind krishna",
+     1
+    ],
+    [
+     "clear line",
+     1
+    ],
+    [
+     "figure based",
+     1
+    ],
+    [
+     "potential customer",
+     1
+    ],
+    [
+     "customer interest",
+     1
+    ],
+    [
+     "alongside ibm",
+     1
+    ],
+    [
+     "build enough",
+     1
+    ],
+    [
+     "enough systems",
+     1
+    ],
+    [
+     "meet demand",
+     1
+    ],
+    [
+     "30bn figure",
+     1
+    ],
+    [
+     "conservative number",
+     1
+    ],
+    [
+     "actually tell",
+     1
+    ],
+    [
+     "depending upon",
+     1
+    ],
+    [
+     "quantum processors",
+     1
+    ],
+    [
+     "booked 1bn",
+     1
+    ],
+    [
+     "quantum business",
+     1
+    ],
+    [
+     "ibm claimed",
+     1
+    ],
+    [
+     "achieve quantum",
+     1
+    ],
+    [
+     "quantum advantage",
+     1
+    ],
+    [
+     "funds set",
+     1
+    ],
+    [
+     "manufacturing scaling",
+     1
+    ],
+    [
+     "ecosystem partnerships",
+     1
+    ],
+    [
+     "help accelerate",
+     1
+    ],
+    [
+     "quantum roadmap",
+     1
+    ],
+    [
+     "roadmap beyond",
+     1
+    ],
+    [
+     "receive 1bn",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 412,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-telia",
@@ -272,7 +1505,234 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "telia finland",
+     3
+    ],
+    [
+     "base station",
+     2
+    ],
+    [
+     "ipsec tunnel",
+     2
+    ],
+    [
+     "technical white",
+     2
+    ],
+    [
+     "white paper",
+     2
+    ],
+    [
+     "key encapsulation",
+     2
+    ],
+    [
+     "encapsulation mechanism",
+     2
+    ],
+    [
+     "quantum circuit",
+     2
+    ],
+    [
+     "mobile network",
+     2
+    ],
+    [
+     "network encryption",
+     2
+    ],
+    [
+     "finnish quantum",
+     1
+    ],
+    [
+     "quantum software",
+     1
+    ],
+    [
+     "software developer",
+     1
+    ],
+    [
+     "developer qmill",
+     1
+    ],
+    [
+     "demonstrated hybrid",
+     1
+    ],
+    [
+     "hybrid quantum-powered",
+     1
+    ],
+    [
+     "quantum-powered encryption",
+     1
+    ],
+    [
+     "network testbed",
+     1
+    ],
+    [
+     "integrating qmill",
+     1
+    ],
+    [
+     "cloud-orchestrated cryptographic",
+     1
+    ],
+    [
+     "cryptographic primitives",
+     1
+    ],
+    [
+     "primitives directly",
+     1
+    ],
+    [
+     "tunnel securing",
+     1
+    ],
+    [
+     "radio access",
+     1
+    ],
+    [
+     "access site",
+     1
+    ],
+    [
+     "core network",
+     1
+    ],
+    [
+     "network functions",
+     1
+    ],
+    [
+     "supporting live",
+     1
+    ],
+    [
+     "live user",
+     1
+    ],
+    [
+     "user mobile",
+     1
+    ],
+    [
+     "mobile broadband",
+     1
+    ],
+    [
+     "broadband traffic",
+     1
+    ],
+    [
+     "standard telecom",
+     1
+    ],
+    [
+     "telecom hardware",
+     1
+    ],
+    [
+     "dedicated quantum",
+     1
+    ],
+    [
+     "quantum fiber",
+     1
+    ],
+    [
+     "fiber links",
+     1
+    ],
+    [
+     "joint nokia-qmill-telia",
+     1
+    ],
+    [
+     "nokia-qmill-telia technical",
+     1
+    ],
+    [
+     "architecture pairs",
+     1
+    ],
+    [
+     "pairs nist-standardized",
+     1
+    ],
+    [
+     "nist-standardized module-lattice",
+     1
+    ],
+    [
+     "module-lattice key",
+     1
+    ],
+    [
+     "primitives built",
+     1
+    ],
+    [
+     "classically verifiable",
+     1
+    ],
+    [
+     "verifiable random",
+     1
+    ],
+    [
+     "random quantum",
+     1
+    ],
+    [
+     "circuit sampling",
+     1
+    ],
+    [
+     "quantum-advantage key",
+     1
+    ],
+    [
+     "certified quantum",
+     1
+    ],
+    [
+     "quantum random",
+     1
+    ],
+    [
+     "random number",
+     1
+    ],
+    [
+     "number generator",
+     1
+    ],
+    [
+     "tunnel initialization",
+     1
+    ],
+    [
+     "station queries",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 358,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-c12",
@@ -304,7 +1764,218 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "paris-based quantum",
+     1
+    ],
+    [
+     "quantum hardware",
+     1
+    ],
+    [
+     "hardware developer",
+     1
+    ],
+    [
+     "developer c12",
+     1
+    ],
+    [
+     "simulation results",
+     1
+    ],
+    [
+     "carbon nanotube",
+     1
+    ],
+    [
+     "nanotube spin-qubit",
+     1
+    ],
+    [
+     "spin-qubit architecture",
+     1
+    ],
+    [
+     "strategic decision",
+     1
+    ],
+    [
+     "hardware development",
+     1
+    ],
+    [
+     "development outside",
+     1
+    ],
+    [
+     "outside france",
+     1
+    ],
+    [
+     "proqcima sovereign",
+     1
+    ],
+    [
+     "sovereign quantum",
+     1
+    ],
+    [
+     "quantum program",
+     1
+    ],
+    [
+     "architecture suspends",
+     1
+    ],
+    [
+     "suspends ultra-pure",
+     1
+    ],
+    [
+     "ultra-pure carbon-12",
+     1
+    ],
+    [
+     "carbon-12 nanotubes",
+     1
+    ],
+    [
+     "nanotubes above",
+     1
+    ],
+    [
+     "above electrodes",
+     1
+    ],
+    [
+     "isolate spin",
+     1
+    ],
+    [
+     "spin qubits",
+     1
+    ],
+    [
+     "substrate noise",
+     1
+    ],
+    [
+     "superconducting microwave",
+     1
+    ],
+    [
+     "microwave resonators",
+     1
+    ],
+    [
+     "long-range quantum",
+     1
+    ],
+    [
+     "quantum bus",
+     1
+    ],
+    [
+     "all-to-all qubit",
+     1
+    ],
+    [
+     "qubit connectivity",
+     1
+    ],
+    [
+     "companion statement",
+     1
+    ],
+    [
+     "c12 confirmed",
+     1
+    ],
+    [
+     "hardware roadmap",
+     1
+    ],
+    [
+     "proceed outside",
+     1
+    ],
+    [
+     "french ministry",
+     1
+    ],
+    [
+     "armed forces",
+     1
+    ],
+    [
+     "forces proqcima",
+     1
+    ],
+    [
+     "proqcima program",
+     1
+    ],
+    [
+     "major demonstration",
+     1
+    ],
+    [
+     "demonstration falls",
+     1
+    ],
+    [
+     "continue collaborating",
+     1
+    ],
+    [
+     "defense innovation",
+     1
+    ],
+    [
+     "innovation agency",
+     1
+    ],
+    [
+     "general secretariat",
+     1
+    ],
+    [
+     "directorate general",
+     1
+    ],
+    [
+     "national quantum",
+     1
+    ],
+    [
+     "quantum strategy",
+     1
+    ],
+    [
+     "french tech",
+     1
+    ],
+    [
+     "preparing upcoming",
+     1
+    ],
+    [
+     "upcoming scientific",
+     1
+    ],
+    [
+     "scientific publications",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 275,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-mimit-bando",
@@ -336,7 +2007,50 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "development fund",
+     1
+    ],
+    [
+     "industrial research",
+     1
+    ],
+    [
+     "experimental development",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "new materials",
+     1
+    ],
+    [
+     "innovative startups",
+     1
+    ],
+    [
+     "national strategy",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 184,
+    "lingua": "it",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-echoes",
@@ -363,7 +2077,254 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "simulation framework",
+     2
+    ],
+    [
+     "coherent-core simulation",
+     2
+    ],
+    [
+     "quantum echoes",
+     2
+    ],
+    [
+     "quantum advantage",
+     2
+    ],
+    [
+     "full many-body",
+     2
+    ],
+    [
+     "pauli pairs",
+     2
+    ],
+    [
+     "pablo bermejo",
+     1
+    ],
+    [
+     "donostia international",
+     1
+    ],
+    [
+     "international physics",
+     1
+    ],
+    [
+     "physics center",
+     1
+    ],
+    [
+     "basque country",
+     1
+    ],
+    [
+     "marco cerezo",
+     1
+    ],
+    [
+     "los alamos",
+     1
+    ],
+    [
+     "alamos national",
+     1
+    ],
+    [
+     "national laboratory",
+     1
+    ],
+    [
+     "classical simulation",
+     1
+    ],
+    [
+     "framework called",
+     1
+    ],
+    [
+     "called coherent-core",
+     1
+    ],
+    [
+     "second-order out-of-time-order",
+     1
+    ],
+    [
+     "out-of-time-order correlator",
+     1
+    ],
+    [
+     "google quantum",
+     1
+    ],
+    [
+     "commodity classical",
+     1
+    ],
+    [
+     "classical hardware",
+     1
+    ],
+    [
+     "transforming two-qubit",
+     1
+    ],
+    [
+     "two-qubit gates",
+     1
+    ],
+    [
+     "gate sequences",
+     1
+    ],
+    [
+     "moving reference",
+     1
+    ],
+    [
+     "reference frame",
+     1
+    ],
+    [
+     "absorbs swap",
+     1
+    ],
+    [
+     "swap operations",
+     1
+    ],
+    [
+     "qubit label",
+     1
+    ],
+    [
+     "label permutations",
+     1
+    ],
+    [
+     "method isolates",
+     1
+    ],
+    [
+     "small subset",
+     1
+    ],
+    [
+     "highly correlated",
+     1
+    ],
+    [
+     "correlated qubits",
+     1
+    ],
+    [
+     "coherent core",
+     1
+    ],
+    [
+     "surrounding qubits",
+     1
+    ],
+    [
+     "correlated stochastic",
+     1
+    ],
+    [
+     "stochastic fields",
+     1
+    ],
+    [
+     "fields sampled",
+     1
+    ],
+    [
+     "scrambled sobol",
+     1
+    ],
+    [
+     "sobol sequences",
+     1
+    ],
+    [
+     "nature publication",
+     1
+    ],
+    [
+     "65-qubit off-diagonal",
+     1
+    ],
+    [
+     "off-diagonal second-order",
+     1
+    ],
+    [
+     "second-order otoc",
+     1
+    ],
+    [
+     "otoc circuits",
+     1
+    ],
+    [
+     "circuits served",
+     1
+    ],
+    [
+     "claiming verifiable",
+     1
+    ],
+    [
+     "verifiable quantum",
+     1
+    ],
+    [
+     "exact tensor-network",
+     1
+    ],
+    [
+     "tensor-network contractions",
+     1
+    ],
+    [
+     "require roughly",
+     1
+    ],
+    [
+     "frontier supercomputer",
+     1
+    ],
+    [
+     "many-body wavefunction",
+     1
+    ],
+    [
+     "ccs tracks",
+     1
+    ],
+    [
+     "tracks forward",
+     1
+    ],
+    [
+     "backward influence",
+     1
+    ],
+    [
+     "influence weights",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 432,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-crunchbase",
@@ -390,7 +2351,74 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computers",
+     5
+    ],
+    [
+     "quantum computing",
+     4
+    ],
+    [
+     "logical qubits",
+     3
+    ],
+    [
+     "neutral atoms",
+     2
+    ],
+    [
+     "process information",
+     2
+    ],
+    [
+     "physical qubits",
+     2
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "next wave",
+     1
+    ],
+    [
+     "technology wave",
+     1
+    ],
+    [
+     "new unicorns",
+     1
+    ],
+    [
+     "record fundraising",
+     1
+    ],
+    [
+     "industrial scale",
+     1
+    ],
+    [
+     "funding round",
+     1
+    ],
+    [
+     "total capital",
+     1
+    ],
+    [
+     "european innovation council",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 803,
+    "lingua": "pt",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-quamcore",
@@ -417,7 +2445,246 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "funding round",
+     3
+    ],
+    [
+     "project nexus",
+     2
+    ],
+    [
+     "herzliya-based superconducting",
+     1
+    ],
+    [
+     "superconducting quantum",
+     1
+    ],
+    [
+     "quantum hardware",
+     1
+    ],
+    [
+     "hardware developer",
+     1
+    ],
+    [
+     "developer quamcore",
+     1
+    ],
+    [
+     "series a-1",
+     1
+    ],
+    [
+     "a-1 funding",
+     1
+    ],
+    [
+     "round led",
+     1
+    ],
+    [
+     "total capital",
+     1
+    ],
+    [
+     "capital raised",
+     1
+    ],
+    [
+     "raised since",
+     1
+    ],
+    [
+     "private investors",
+     1
+    ],
+    [
+     "israel innovation",
+     1
+    ],
+    [
+     "innovation authority",
+     1
+    ],
+    [
+     "investors deep",
+     1
+    ],
+    [
+     "deep insight",
+     1
+    ],
+    [
+     "aliya capital",
+     1
+    ],
+    [
+     "partners joined",
+     1
+    ],
+    [
+     "joined existing",
+     1
+    ],
+    [
+     "existing backers",
+     1
+    ],
+    [
+     "backers sentinel",
+     1
+    ],
+    [
+     "sentinel global",
+     1
+    ],
+    [
+     "viola ventures",
+     1
+    ],
+    [
+     "earth beyond",
+     1
+    ],
+    [
+     "beyond ventures",
+     1
+    ],
+    [
+     "ida venture",
+     1
+    ],
+    [
+     "venture partners",
+     1
+    ],
+    [
+     "surround ventures",
+     1
+    ],
+    [
+     "aleph general",
+     1
+    ],
+    [
+     "general partner",
+     1
+    ],
+    [
+     "partner tomer",
+     1
+    ],
+    [
+     "tomer diari",
+     1
+    ],
+    [
+     "diari joining",
+     1
+    ],
+    [
+     "joining quamcore",
+     1
+    ],
+    [
+     "semiconductor veteran",
+     1
+    ],
+    [
+     "veteran alon",
+     1
+    ],
+    [
+     "alon cohen",
+     1
+    ],
+    [
+     "cohen alongside",
+     1
+    ],
+    [
+     "alongside technion",
+     1
+    ],
+    [
+     "technion cto",
+     1
+    ],
+    [
+     "cto prof",
+     1
+    ],
+    [
+     "shay hacohen-gourgy",
+     1
+    ],
+    [
+     "weizmann institute",
+     1
+    ],
+    [
+     "institute chief",
+     1
+    ],
+    [
+     "chief scientist",
+     1
+    ],
+    [
+     "scientist prof",
+     1
+    ],
+    [
+     "serge rosenblum",
+     1
+    ],
+    [
+     "rochester co-founder",
+     1
+    ],
+    [
+     "co-founder prof",
+     1
+    ],
+    [
+     "quamcore currently",
+     1
+    ],
+    [
+     "currently employs",
+     1
+    ],
+    [
+     "united states",
+     1
+    ],
+    [
+     "approved among",
+     1
+    ],
+    [
+     "bidders advancing",
+     1
+    ],
+    [
+     "screening stage",
+     1
+    ],
+    [
+     "national project",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 328,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-egitto",
@@ -444,7 +2711,230 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "information technology",
+     2
+    ],
+    [
+     "national quantum",
+     2
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "technology strategy",
+     2
+    ],
+    [
+     "four-year framework",
+     1
+    ],
+    [
+     "framework structured",
+     1
+    ],
+    [
+     "structured around",
+     1
+    ],
+    [
+     "around five",
+     1
+    ],
+    [
+     "five strategic",
+     1
+    ],
+    [
+     "strategic pillars",
+     1
+    ],
+    [
+     "integrated national",
+     1
+    ],
+    [
+     "national initiatives",
+     1
+    ],
+    [
+     "national council",
+     1
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "emerging technologies",
+     1
+    ],
+    [
+     "technologies alongside",
+     1
+    ],
+    [
+     "technology industry",
+     1
+    ],
+    [
+     "industry development",
+     1
+    ],
+    [
+     "development agency",
+     1
+    ],
+    [
+     "higher education",
+     1
+    ],
+    [
+     "scientific research",
+     1
+    ],
+    [
+     "strategy prioritizes",
+     1
+    ],
+    [
+     "prioritizes shared",
+     1
+    ],
+    [
+     "shared research",
+     1
+    ],
+    [
+     "research infrastructure",
+     1
+    ],
+    [
+     "workforce development",
+     1
+    ],
+    [
+     "applied pilot",
+     1
+    ],
+    [
+     "pilot programs",
+     1
+    ],
+    [
+     "phased transition",
+     1
+    ],
+    [
+     "post-quantum cryptography",
+     1
+    ],
+    [
+     "pursuing domestic",
+     1
+    ],
+    [
+     "domestic hardware",
+     1
+    ],
+    [
+     "hardware manufacturing",
+     1
+    ],
+    [
+     "quantum modality",
+     1
+    ],
+    [
+     "framework emphasizes",
+     1
+    ],
+    [
+     "emphasizes shared",
+     1
+    ],
+    [
+     "shared access",
+     1
+    ],
+    [
+     "standalone ownership",
+     1
+    ],
+    [
+     "pairing national",
+     1
+    ],
+    [
+     "national high-performance",
+     1
+    ],
+    [
+     "high-performance computing",
+     1
+    ],
+    [
+     "cloud-based international",
+     1
+    ],
+    [
+     "international quantum",
+     1
+    ],
+    [
+     "quantum processors",
+     1
+    ],
+    [
+     "domestic experimental",
+     1
+    ],
+    [
+     "experimental testbeds",
+     1
+    ],
+    [
+     "priority application",
+     1
+    ],
+    [
+     "application pilots",
+     1
+    ],
+    [
+     "pilots target",
+     1
+    ],
+    [
+     "target nine",
+     1
+    ],
+    [
+     "nine strategic",
+     1
+    ],
+    [
+     "strategic sectors",
+     1
+    ],
+    [
+     "sectors including",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 337,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-qutech",
@@ -461,7 +2951,7 @@
    "attori": [
     "università"
    ],
-   "url": "https://quantumcomputingreport.com/news/",
+   "url": "https://quantumcomputingreport.com/qutech-demonstrates-shared-control-spin-shuttling-and-inter-register-entanglement-in-germanium/",
    "stab": 2,
    "imm": 2,
    "prova": "scientifica",
@@ -471,7 +2961,202 @@
      "e": "università"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "nature nanotechnology",
+     2
+    ],
+    [
+     "published experimental",
+     1
+    ],
+    [
+     "experimental results",
+     1
+    ],
+    [
+     "nanotechnology demonstrating",
+     1
+    ],
+    [
+     "shared-control quantum",
+     1
+    ],
+    [
+     "quantum shuttling",
+     1
+    ],
+    [
+     "shuttling link",
+     1
+    ],
+    [
+     "entangles hole-spin",
+     1
+    ],
+    [
+     "hole-spin qubits",
+     1
+    ],
+    [
+     "separate registers",
+     1
+    ],
+    [
+     "germanium chip",
+     1
+    ],
+    [
+     "four shared",
+     1
+    ],
+    [
+     "shared control",
+     1
+    ],
+    [
+     "control lines",
+     1
+    ],
+    [
+     "conventional conveyor-mode",
+     1
+    ],
+    [
+     "conveyor-mode shuttling",
+     1
+    ],
+    [
+     "shuttling architectures",
+     1
+    ],
+    [
+     "architectures require",
+     1
+    ],
+    [
+     "require individual",
+     1
+    ],
+    [
+     "individual wiring",
+     1
+    ],
+    [
+     "transport channel",
+     1
+    ],
+    [
+     "creating interconnect",
+     1
+    ],
+    [
+     "interconnect bottlenecks",
+     1
+    ],
+    [
+     "semiconductor processor",
+     1
+    ],
+    [
+     "processor footprints",
+     1
+    ],
+    [
+     "footprints expand",
+     1
+    ],
+    [
+     "grouping physical",
+     1
+    ],
+    [
+     "physical gates",
+     1
+    ],
+    [
+     "25-micrometer channel",
+     1
+    ],
+    [
+     "channel connecting",
+     1
+    ],
+    [
+     "three-dot germanium",
+     1
+    ],
+    [
+     "germanium registers",
+     1
+    ],
+    [
+     "team shuttled",
+     1
+    ],
+    [
+     "spin qubit",
+     1
+    ],
+    [
+     "dedicated per-gate",
+     1
+    ],
+    [
+     "per-gate wiring",
+     1
+    ],
+    [
+     "spin-orbit coupling",
+     1
+    ],
+    [
+     "coupling rotates",
+     1
+    ],
+    [
+     "quantum state",
+     1
+    ],
+    [
+     "hole moves",
+     1
+    ],
+    [
+     "semiconductor channel",
+     1
+    ],
+    [
+     "spin rapidly",
+     1
+    ],
+    [
+     "final orientation",
+     1
+    ],
+    [
+     "maintain state",
+     1
+    ],
+    [
+     "state accuracy",
+     1
+    ],
+    [
+     "researchers characterized",
+     1
+    ],
+    [
+     "motion-induced spin",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 336,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-planqc",
@@ -490,7 +3175,7 @@
     "impresa",
     "governo"
    ],
-   "url": "https://quantumzeitgeist.com/category/quantum-computing-news/",
+   "url": "https://quantumzeitgeist.com/phasecraft-fault-tolerant-quantum-computing-planqc/",
    "stab": 1,
    "imm": 3,
    "prova": "annuncio",
@@ -500,7 +3185,242 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computing",
+     9
+    ],
+    [
+     "neutral-atom quantum",
+     4
+    ],
+    [
+     "fault-tolerant quantum",
+     3
+    ],
+    [
+     "machine learning",
+     3
+    ],
+    [
+     "error correction",
+     3
+    ],
+    [
+     "advance fault-tolerant",
+     2
+    ],
+    [
+     "scaling neutral-atom",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "pulse-level control",
+     2
+    ],
+    [
+     "gate fidelities",
+     2
+    ],
+    [
+     "proqure program",
+     1
+    ],
+    [
+     "24-month beaqcon",
+     1
+    ],
+    [
+     "beaqcon project",
+     1
+    ],
+    [
+     "unite planqc",
+     1
+    ],
+    [
+     "computing testbed",
+     1
+    ],
+    [
+     "physical qubits",
+     1
+    ],
+    [
+     "quantum hardware",
+     1
+    ],
+    [
+     "progressed remarkably",
+     1
+    ],
+    [
+     "remarkably fast",
+     1
+    ],
+    [
+     "sebastian blatt",
+     1
+    ],
+    [
+     "decisive question",
+     1
+    ],
+    [
+     "question now",
+     1
+    ],
+    [
+     "scalable systems",
+     1
+    ],
+    [
+     "reliably solve",
+     1
+    ],
+    [
+     "solve useful",
+     1
+    ],
+    [
+     "useful problems",
+     1
+    ],
+    [
+     "quantum algorithm",
+     1
+    ],
+    [
+     "investigate impurities",
+     1
+    ],
+    [
+     "potential applications",
+     1
+    ],
+    [
+     "battery technology",
+     1
+    ],
+    [
+     "semiconductor design",
+     1
+    ],
+    [
+     "initiative unites",
+     1
+    ],
+    [
+     "unites planqc",
+     1
+    ],
+    [
+     "collaborative effort",
+     1
+    ],
+    [
+     "tackle complex",
+     1
+    ],
+    [
+     "complex challenges",
+     1
+    ],
+    [
+     "materials science",
+     1
+    ],
+    [
+     "scope extends",
+     1
+    ],
+    [
+     "extends beyond",
+     1
+    ],
+    [
+     "beyond hardware",
+     1
+    ],
+    [
+     "hardware development",
+     1
+    ],
+    [
+     "algorithms designed",
+     1
+    ],
+    [
+     "emerging quantum",
+     1
+    ],
+    [
+     "quantum platform",
+     1
+    ],
+    [
+     "cavendish laboratory",
+     1
+    ],
+    [
+     "contribute advanced",
+     1
+    ],
+    [
+     "advanced optical-lattice",
+     1
+    ],
+    [
+     "optical-lattice hardware",
+     1
+    ],
+    [
+     "directly influencing",
+     1
+    ],
+    [
+     "longer-term roadmap",
+     1
+    ],
+    [
+     "move beyond",
+     1
+    ],
+    [
+     "beyond laboratory",
+     1
+    ],
+    [
+     "laboratory research",
+     1
+    ],
+    [
+     "full-stack system",
+     1
+    ],
+    [
+     "computing platform",
+     1
+    ],
+    [
+     "comprehensive software",
+     1
+    ],
+    [
+     "software stack",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 851,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-evidim",
@@ -532,7 +3452,86 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     6
+    ],
+    [
+     "public procurement",
+     4
+    ],
+    [
+     "high-performance computing",
+     4
+    ],
+    [
+     "national ecosystem",
+     3
+    ],
+    [
+     "digital infrastructure",
+     3
+    ],
+    [
+     "technological sovereignty",
+     2
+    ],
+    [
+     "post-quantum cryptography",
+     2
+    ],
+    [
+     "national strategy",
+     2
+    ],
+    [
+     "european commission",
+     2
+    ],
+    [
+     "scientific skills",
+     2
+    ],
+    [
+     "member states",
+     2
+    ],
+    [
+     "italian industry",
+     2
+    ],
+    [
+     "national companies",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "italian companies",
+     2
+    ],
+    [
+     "european proposal",
+     2
+    ],
+    [
+     "recovery plan funds",
+     1
+    ],
+    [
+     "financial resources",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 2698,
+    "lingua": "it",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-google-mit",
@@ -544,13 +3543,13 @@
    ],
    "t": "Google installerà al MIT il suo primo computer quantistico on-premises",
    "t_en": "Google to install its first on-premises quantum computer at MIT",
-   "fonte": "The CODEW",
+   "fonte": "Quantum Computing Report",
    "frame": "mercato",
    "attori": [
     "impresa",
     "università"
    ],
-   "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html",
+   "url": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
    "stab": 2,
    "imm": 3,
    "prova": "annuncio",
@@ -564,7 +3563,242 @@
      "e": "università"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "google quantum",
+     6
+    ],
+    [
+     "quantum systems",
+     3
+    ],
+    [
+     "systems laboratory",
+     3
+    ],
+    [
+     "massachusetts institute",
+     1
+    ],
+    [
+     "multi-year agreement",
+     1
+    ],
+    [
+     "deploy google",
+     1
+    ],
+    [
+     "commercial on-premises",
+     1
+    ],
+    [
+     "on-premises quantum",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing system",
+     1
+    ],
+    [
+     "whose financial",
+     1
+    ],
+    [
+     "financial terms",
+     1
+    ],
+    [
+     "purchasing dedicated",
+     1
+    ],
+    [
+     "on-site access",
+     1
+    ],
+    [
+     "superconducting quantum",
+     1
+    ],
+    [
+     "quantum computers",
+     1
+    ],
+    [
+     "continuously maintain",
+     1
+    ],
+    [
+     "initial hardware",
+     1
+    ],
+    [
+     "hardware installation",
+     1
+    ],
+    [
+     "installation scheduled",
+     1
+    ],
+    [
+     "full researcher",
+     1
+    ],
+    [
+     "researcher availability",
+     1
+    ],
+    [
+     "availability targeted",
+     1
+    ],
+    [
+     "renovated building",
+     1
+    ],
+    [
+     "historic site",
+     1
+    ],
+    [
+     "project mac",
+     1
+    ],
+    [
+     "multics teams",
+     1
+    ],
+    [
+     "teams pioneered",
+     1
+    ],
+    [
+     "pioneered time-sharing",
+     1
+    ],
+    [
+     "time-sharing classical",
+     1
+    ],
+    [
+     "classical computing",
+     1
+    ],
+    [
+     "presidential mit",
+     1
+    ],
+    [
+     "mit quantum",
+     1
+    ],
+    [
+     "quantum initiative",
+     1
+    ],
+    [
+     "private philanthropy",
+     1
+    ],
+    [
+     "shared-use framework",
+     1
+    ],
+    [
+     "grant mit",
+     1
+    ],
+    [
+     "mit faculty",
+     1
+    ],
+    [
+     "authorized third-party",
+     1
+    ],
+    [
+     "third-party collaborators",
+     1
+    ],
+    [
+     "greater boston",
+     1
+    ],
+    [
+     "boston ecosystem",
+     1
+    ],
+    [
+     "ecosystem direct",
+     1
+    ],
+    [
+     "direct physical",
+     1
+    ],
+    [
+     "physical proximity",
+     1
+    ],
+    [
+     "cryogenic control",
+     1
+    ],
+    [
+     "control hardware",
+     1
+    ],
+    [
+     "manages day-to-day",
+     1
+    ],
+    [
+     "day-to-day system",
+     1
+    ],
+    [
+     "system calibration",
+     1
+    ],
+    [
+     "research programs",
+     1
+    ],
+    [
+     "primary areas",
+     1
+    ],
+    [
+     "quantum simulation",
+     1
+    ],
+    [
+     "strongly correlated",
+     1
+    ],
+    [
+     "correlated systems",
+     1
+    ],
+    [
+     "non-equilibrium phases",
+     1
+    ],
+    [
+     "molecular dynamics",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 316,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-atom",
@@ -576,12 +3810,12 @@
    ],
    "t": "Atom Computing raccoglie 355 milioni di dollari con una valutazione di 5,9 miliardi",
    "t_en": "Atom Computing raises $355m at a $5.9bn valuation",
-   "fonte": "qputer",
+   "fonte": "Quantum Computing Report",
    "frame": "mercato",
    "attori": [
     "impresa"
    ],
-   "url": "https://www.qputer.com/",
+   "url": "https://quantumcomputingreport.com/atom-computing-raises-355-million-series-d-at-5-9-billion-valuation-to-scale-fault-tolerant-quantum-system-manufacturing/",
    "stab": 2,
    "imm": 3,
    "prova": "annuncio",
@@ -591,7 +3825,238 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "atom computing",
+     5
+    ],
+    [
+     "funding milestone",
+     2
+    ],
+    [
+     "logical qubits",
+     2
+    ],
+    [
+     "colorado-based neutral-atom",
+     1
+    ],
+    [
+     "neutral-atom quantum",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing developer",
+     1
+    ],
+    [
+     "developer atom",
+     1
+    ],
+    [
+     "equity financing",
+     1
+    ],
+    [
+     "post-money valuation",
+     1
+    ],
+    [
+     "innovative technology",
+     1
+    ],
+    [
+     "round includes",
+     1
+    ],
+    [
+     "includes returning",
+     1
+    ],
+    [
+     "returning investors",
+     1
+    ],
+    [
+     "investors third",
+     1
+    ],
+    [
+     "third point",
+     1
+    ],
+    [
+     "point ventures",
+     1
+    ],
+    [
+     "funds managed",
+     1
+    ],
+    [
+     "fidelity international",
+     1
+    ],
+    [
+     "general innovation",
+     1
+    ],
+    [
+     "innovation capital",
+     1
+    ],
+    [
+     "including equity",
+     1
+    ],
+    [
+     "equity proceeds",
+     1
+    ],
+    [
+     "federal contract",
+     1
+    ],
+    [
+     "contract awards",
+     1
+    ],
+    [
+     "total capital",
+     1
+    ],
+    [
+     "cumulative funding",
+     1
+    ],
+    [
+     "agreement finalized",
+     1
+    ],
+    [
+     "sole neutral-atom",
+     1
+    ],
+    [
+     "neutral-atom vendor",
+     1
+    ],
+    [
+     "quantum benchmarking",
+     1
+    ],
+    [
+     "benchmarking initiative",
+     1
+    ],
+    [
+     "fund manufacturing",
+     1
+    ],
+    [
+     "manufacturing capacity",
+     1
+    ],
+    [
+     "capacity expansion",
+     1
+    ],
+    [
+     "boulder campus",
+     1
+    ],
+    [
+     "next-generation fault-tolerant",
+     1
+    ],
+    [
+     "fault-tolerant hardware",
+     1
+    ],
+    [
+     "hardware production",
+     1
+    ],
+    [
+     "quantum application",
+     1
+    ],
+    [
+     "application software",
+     1
+    ],
+    [
+     "software development",
+     1
+    ],
+    [
+     "commercial front",
+     1
+    ],
+    [
+     "magne system",
+     1
+    ],
+    [
+     "physical ytterbium",
+     1
+    ],
+    [
+     "ytterbium qubits",
+     1
+    ],
+    [
+     "nordic quantum",
+     1
+    ],
+    [
+     "quantum initiative",
+     1
+    ],
+    [
+     "initiative qunorth",
+     1
+    ],
+    [
+     "full operation",
+     1
+    ],
+    [
+     "mid-circuit measurement",
+     1
+    ],
+    [
+     "erasure conversion",
+     1
+    ],
+    [
+     "continuous atom",
+     1
+    ],
+    [
+     "atom reloading",
+     1
+    ],
+    [
+     "multi-cycle sub-threshold",
+     1
+    ],
+    [
+     "sub-threshold toric-code",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 329,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-eeroq",
@@ -619,7 +4084,222 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "maple lake",
+     5
+    ],
+    [
+     "quantum computing",
+     5
+    ],
+    [
+     "sandia national",
+     4
+    ],
+    [
+     "national laboratory",
+     4
+    ],
+    [
+     "quantum computers",
+     4
+    ],
+    [
+     "cmos fabrication",
+     2
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "complete platform",
+     1
+    ],
+    [
+     "future qubits",
+     1
+    ],
+    [
+     "scalable quantum",
+     1
+    ],
+    [
+     "chip maple",
+     1
+    ],
+    [
+     "largest scaling",
+     1
+    ],
+    [
+     "scaling architecture",
+     1
+    ],
+    [
+     "architecture developed",
+     1
+    ],
+    [
+     "fabrication techniques",
+     1
+    ],
+    [
+     "world leader",
+     1
+    ],
+    [
+     "computers hold",
+     1
+    ],
+    [
+     "hold tremendous",
+     1
+    ],
+    [
+     "tremendous potential",
+     1
+    ],
+    [
+     "drug discovery",
+     1
+    ],
+    [
+     "materials science",
+     1
+    ],
+    [
+     "yet scaling",
+     1
+    ],
+    [
+     "scaling quantum",
+     1
+    ],
+    [
+     "quantum processors",
+     1
+    ],
+    [
+     "single greatest",
+     1
+    ],
+    [
+     "greatest obstacle",
+     1
+    ],
+    [
+     "valuable applications",
+     1
+    ],
+    [
+     "largest qpus",
+     1
+    ],
+    [
+     "qpus contain",
+     1
+    ],
+    [
+     "contain fewer",
+     1
+    ],
+    [
+     "highest degree",
+     1
+    ],
+    [
+     "scalability yet",
+     1
+    ],
+    [
+     "chip designed",
+     1
+    ],
+    [
+     "individual electrons",
+     1
+    ],
+    [
+     "feature sizes",
+     1
+    ],
+    [
+     "sizes down",
+     1
+    ],
+    [
+     "microwave circuitry",
+     1
+    ],
+    [
+     "circuitry required",
+     1
+    ],
+    [
+     "perform quantum",
+     1
+    ],
+    [
+     "quantum readout",
+     1
+    ],
+    [
+     "future usage",
+     1
+    ],
+    [
+     "largest processors",
+     1
+    ],
+    [
+     "engineers perfect",
+     1
+    ],
+    [
+     "perfect two-qubit",
+     1
+    ],
+    [
+     "two-qubit gates",
+     1
+    ],
+    [
+     "opposite path",
+     1
+    ],
+    [
+     "treats scalability",
+     1
+    ],
+    [
+     "foundational challenge",
+     1
+    ],
+    [
+     "qubit quality",
+     1
+    ],
+    [
+     "qubits themselves",
+     1
+    ],
+    [
+     "nature physics",
+     1
+    ],
+    [
+     "tackled scalability",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 552,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-espresso",
@@ -647,7 +4327,66 @@
      "e": "società civile"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computers",
+     4
+    ],
+    [
+     "recovery plan funds",
+     3
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "academic excellence",
+     1
+    ],
+    [
+     "european country",
+     1
+    ],
+    [
+     "united kingdom",
+     1
+    ],
+    [
+     "annual report",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ],
+    [
+     "european regulation",
+     1
+    ],
+    [
+     "technologies considered",
+     1
+    ],
+    [
+     "strategic technologies",
+     1
+    ],
+    [
+     "experimental phase",
+     1
+    ],
+    [
+     "classical computers",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 1206,
+    "lingua": "it",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-helios",
@@ -678,7 +4417,190 @@
      "e": "impresa"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "entangled photons",
+     4
+    ],
+    [
+     "logical qubits",
+     4
+    ],
+    [
+     "physical qubits",
+     4
+    ],
+    [
+     "quantum processor",
+     3
+    ],
+    [
+     "real time",
+     2
+    ],
+    [
+     "decoded errors",
+     2
+    ],
+    [
+     "real magnet",
+     2
+    ],
+    [
+     "quantinuum reported",
+     2
+    ],
+    [
+     "helios processor",
+     2
+    ],
+    [
+     "error correction",
+     2
+    ],
+    [
+     "quantum circuits",
+     2
+    ],
+    [
+     "error checking",
+     2
+    ],
+    [
+     "hold information",
+     2
+    ],
+    [
+     "researchers corrected",
+     1
+    ],
+    [
+     "corrected quantum",
+     1
+    ],
+    [
+     "quantum errors",
+     1
+    ],
+    [
+     "lowered projected",
+     1
+    ],
+    [
+     "projected computing",
+     1
+    ],
+    [
+     "computing costs",
+     1
+    ],
+    [
+     "quantinuum decoded",
+     1
+    ],
+    [
+     "errors mid-calculation",
+     1
+    ],
+    [
+     "processor simulated",
+     1
+    ],
+    [
+     "results checked",
+     1
+    ],
+    [
+     "checked against",
+     1
+    ],
+    [
+     "against measurements",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "computing researchers",
+     1
+    ],
+    [
+     "researchers reported",
+     1
+    ],
+    [
+     "reported advances",
+     1
+    ],
+    [
+     "biggest obstacles",
+     1
+    ],
+    [
+     "building useful",
+     1
+    ],
+    [
+     "useful machines",
+     1
+    ],
+    [
+     "team decoded",
+     1
+    ],
+    [
+     "another generated",
+     1
+    ],
+    [
+     "generated entangled",
+     1
+    ],
+    [
+     "advances rely",
+     1
+    ],
+    [
+     "encode information",
+     1
+    ],
+    [
+     "seven breakthroughs",
+     1
+    ],
+    [
+     "98-qubit helios",
+     1
+    ],
+    [
+     "fault-tolerant quantum",
+     1
+    ],
+    [
+     "nvidia gpu",
+     1
+    ],
+    [
+     "encodes eight",
+     1
+    ],
+    [
+     "eight logical",
+     1
+    ],
+    [
+     "gpu interpreted",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 960,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-12stati",
@@ -705,7 +4627,12 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "pdf",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-grand-challenge",
@@ -734,7 +4661,238 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "grand challenge",
+     2
+    ],
+    [
+     "european investment",
+     2
+    ],
+    [
+     "investment bank",
+     2
+    ],
+    [
+     "european high-performance",
+     1
+    ],
+    [
+     "high-performance computing",
+     1
+    ],
+    [
+     "computing joint",
+     1
+    ],
+    [
+     "joint undertaking",
+     1
+    ],
+    [
+     "european full-stack",
+     1
+    ],
+    [
+     "full-stack quantum",
+     1
+    ],
+    [
+     "computing startups",
+     1
+    ],
+    [
+     "computing grand",
+     1
+    ],
+    [
+     "horizon europe",
+     1
+    ],
+    [
+     "europe programme",
+     1
+    ],
+    [
+     "total phase",
+     1
+    ],
+    [
+     "initiative awards",
+     1
+    ],
+    [
+     "selected company",
+     1
+    ],
+    [
+     "326k usd",
+     1
+    ],
+    [
+     "four-month period",
+     1
+    ],
+    [
+     "validate technical",
+     1
+    ],
+    [
+     "technical prototypes",
+     1
+    ],
+    [
+     "establish benchmarking",
+     1
+    ],
+    [
+     "financial roadmaps",
+     1
+    ],
+    [
+     "european supercomputing",
+     1
+    ],
+    [
+     "supercomputing infrastructures",
+     1
+    ],
+    [
+     "infrastructures ahead",
+     1
+    ],
+    [
+     "submitted proposals",
+     1
+    ],
+    [
+     "met eligibility",
+     1
+    ],
+    [
+     "eligibility criteria",
+     1
+    ],
+    [
+     "initially placed",
+     1
+    ],
+    [
+     "main list",
+     1
+    ],
+    [
+     "reserve list",
+     1
+    ],
+    [
+     "list following",
+     1
+    ],
+    [
+     "following eurohpc",
+     1
+    ],
+    [
+     "eurohpc governing",
+     1
+    ],
+    [
+     "governing board",
+     1
+    ],
+    [
+     "board decision",
+     1
+    ],
+    [
+     "companies span",
+     1
+    ],
+    [
+     "span eight",
+     1
+    ],
+    [
+     "eight european",
+     1
+    ],
+    [
+     "european nations",
+     1
+    ],
+    [
+     "nations led",
+     1
+    ],
+    [
+     "five startups",
+     1
+    ],
+    [
+     "four-month phase",
+     1
+    ],
+    [
+     "top-performing teams",
+     1
+    ],
+    [
+     "become eligible",
+     1
+    ],
+    [
+     "convertible loans",
+     1
+    ],
+    [
+     "venture debt",
+     1
+    ],
+    [
+     "investeu framework",
+     1
+    ],
+    [
+     "challenge complements",
+     1
+    ],
+    [
+     "complements eurohpc",
+     1
+    ],
+    [
+     "quantum deployment",
+     1
+    ],
+    [
+     "access initiatives",
+     1
+    ],
+    [
+     "pilot access",
+     1
+    ],
+    [
+     "access call",
+     1
+    ],
+    [
+     "call spanning",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 246,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-polimi",
@@ -761,7 +4919,98 @@
      "e": "università"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     4
+    ],
+    [
+     "new infrastructure",
+     3
+    ],
+    [
+     "industrial scale",
+     3
+    ],
+    [
+     "european union",
+     3
+    ],
+    [
+     "critical infrastructure",
+     3
+    ],
+    [
+     "united states",
+     3
+    ],
+    [
+     "scientific skills",
+     3
+    ],
+    [
+     "national strategy",
+     2
+    ],
+    [
+     "scientific research",
+     2
+    ],
+    [
+     "european commission",
+     2
+    ],
+    [
+     "cyber risks",
+     2
+    ],
+    [
+     "economic security",
+     2
+    ],
+    [
+     "industrial capacity",
+     2
+    ],
+    [
+     "production infrastructure",
+     2
+    ],
+    [
+     "private investment",
+     2
+    ],
+    [
+     "institutional attention",
+     2
+    ],
+    [
+     "neutral atoms",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "post-quantum cryptography",
+     2
+    ],
+    [
+     "quantum key distribution",
+     2
+    ],
+    [
+     "technological maturity",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 1914,
+    "lingua": "it",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-act",
@@ -789,7 +5038,198 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     8
+    ],
+    [
+     "supply chains",
+     5
+    ],
+    [
+     "bring together",
+     5
+    ],
+    [
+     "member states",
+     5
+    ],
+    [
+     "quantum act",
+     4
+    ],
+    [
+     "quantum europe",
+     4
+    ],
+    [
+     "technological sovereignty",
+     4
+    ],
+    [
+     "quantum research",
+     3
+    ],
+    [
+     "post-quantum cryptography",
+     3
+    ],
+    [
+     "sovereign tech",
+     3
+    ],
+    [
+     "tech equity",
+     3
+    ],
+    [
+     "equity fund",
+     3
+    ],
+    [
+     "industrial capacity",
+     3
+    ],
+    [
+     "national programmes",
+     3
+    ],
+    [
+     "quantum computers",
+     3
+    ],
+    [
+     "european commission",
+     2
+    ],
+    [
+     "turn europe",
+     2
+    ],
+    [
+     "strengthen supply",
+     2
+    ],
+    [
+     "digital systems",
+     2
+    ],
+    [
+     "secure communications",
+     2
+    ],
+    [
+     "cyber risks",
+     2
+    ],
+    [
+     "risks linked",
+     2
+    ],
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "europe framework",
+     2
+    ],
+    [
+     "framework initiative",
+     2
+    ],
+    [
+     "programmes around",
+     2
+    ],
+    [
+     "around shared",
+     2
+    ],
+    [
+     "shared priorities",
+     2
+    ],
+    [
+     "economic security",
+     2
+    ],
+    [
+     "europe strategy",
+     2
+    ],
+    [
+     "member countries",
+     2
+    ],
+    [
+     "help turn",
+     1
+    ],
+    [
+     "prepare europe",
+     1
+    ],
+    [
+     "faster drug",
+     1
+    ],
+    [
+     "drug discovery",
+     1
+    ],
+    [
+     "ultra-advanced batteries",
+     1
+    ],
+    [
+     "next-generation secure",
+     1
+    ],
+    [
+     "profound impact",
+     1
+    ],
+    [
+     "europe needs",
+     1
+    ],
+    [
+     "accelerate now",
+     1
+    ],
+    [
+     "key elements",
+     1
+    ],
+    [
+     "world-class quantum",
+     1
+    ],
+    [
+     "strengthen critical",
+     1
+    ],
+    [
+     "critical supply",
+     1
+    ],
+    [
+     "built strong",
+     1
+    ],
+    [
+     "strong foundations",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 952,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   },
   {
    "id": "n-pasqal",
@@ -822,7 +5262,178 @@
      "e": "governo"
     }
    ],
-   "codifica": "automatica"
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computing",
+     16
+    ],
+    [
+     "error correction",
+     9
+    ],
+    [
+     "thales nederland",
+     4
+    ],
+    [
+     "scalable quantum",
+     4
+    ],
+    [
+     "fault-tolerant quantum",
+     4
+    ],
+    [
+     "european defence",
+     3
+    ],
+    [
+     "quantum computers",
+     3
+    ],
+    [
+     "quantum technologies",
+     3
+    ],
+    [
+     "neutral-atom hardware",
+     2
+    ],
+    [
+     "global leader",
+     2
+    ],
+    [
+     "neutral-atom quantum",
+     2
+    ],
+    [
+     "fault tolerance",
+     2
+    ],
+    [
+     "copana brings",
+     2
+    ],
+    [
+     "brings together",
+     2
+    ],
+    [
+     "defence applications",
+     2
+    ],
+    [
+     "dual-use quantum",
+     2
+    ],
+    [
+     "defence systems",
+     2
+    ],
+    [
+     "future defense",
+     2
+    ],
+    [
+     "copana project",
+     1
+    ],
+    [
+     "project combines",
+     1
+    ],
+    [
+     "combines parity-based",
+     1
+    ],
+    [
+     "parity-based error",
+     1
+    ],
+    [
+     "advance scalable",
+     1
+    ],
+    [
+     "european security",
+     1
+    ],
+    [
+     "public launch",
+     1
+    ],
+    [
+     "concatenated parity",
+     1
+    ],
+    [
+     "parity codes",
+     1
+    ],
+    [
+     "neutral atoms",
+     1
+    ],
+    [
+     "three-year research",
+     1
+    ],
+    [
+     "research project",
+     1
+    ],
+    [
+     "project selected",
+     1
+    ],
+    [
+     "defence fund",
+     1
+    ],
+    [
+     "demanding problems",
+     1
+    ],
+    [
+     "computers must",
+     1
+    ],
+    [
+     "must detect",
+     1
+    ],
+    [
+     "together advances",
+     1
+    ],
+    [
+     "exploring future",
+     1
+    ],
+    [
+     "future applications",
+     1
+    ],
+    [
+     "defense relevant",
+     1
+    ],
+    [
+     "relevant simulations",
+     1
+    ],
+    [
+     "project aims",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 1002,
+    "lingua": "en",
+    "estratto": "2026-12-19"
+   }
   }
  ]
 }
