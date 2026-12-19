@@ -433,6 +433,10 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 .rd label:hover{background:rgba(143,211,255,.06)}
 .rd input{accent-color:var(--pink);width:18px;height:18px;margin-top:2px;flex:none}
 .out{font-size:17px}
+.mxbig{max-width:980px;margin-left:auto;margin-right:auto}
+.mxbig .box{aspect-ratio:1.7}
+.mxbig .q{font-size:15px;padding:16px}
+.mxbig .q b{font-size:18px}
 .out b{color:var(--pink)}
 .mxe p,.mxe li{font-size:16px;color:var(--soft)}.mxe li{margin-bottom:8px}.mxe b{color:var(--ink);font-weight:600}.mxe ul{padding-left:1.1em;margin:0 0 12px}
 .hx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -459,7 +463,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <div class="chips" id="hz-f"></div>
 <div class="hz" id="hz"></div>
 <p class="note" id="hz-t"></p>
-<h3 style="margin-top:28px;font-size:17px"><span class="it">Registro delle promesse</span><span class="en">Promise ledger</span></h3><p class="sub"><span class="it">Ogni promessa resta nel registro anche dopo la scadenza. Alla data indicata viene verificata: mantenuta, rinviata, ridimensionata, oppure scaduta senza riscontro.</span><span class="en">Every promise stays in the ledger after its deadline. At the stated date it is checked: kept, postponed, scaled back, or lapsed without confirmation.</span></p><div class="lg" id="lg-st"></div><div class="scroll" style="margin-top:12px"><table><thead><tr><th><span class="it">Scadenza</span><span class="en">Deadline</span></th><th><span class="it">Chi</span><span class="en">Who</span></th><th><span class="it">Promessa</span><span class="en">Promise</span></th><th><span class="it">Stato</span><span class="en">Status</span></th></tr></thead><tbody id="ledger"></tbody></table></div></div>
+<h3 style="margin-top:28px;font-size:17px"><span class="it">Registro delle promesse</span><span class="en">Promise ledger</span></h3><p class="sub"><span class="it">Ogni promessa resta nel registro anche dopo la scadenza e alla data indicata viene verificata. Nel grafico le promesse già verificate hanno un anello colorato; passa sopra un punto per leggerne lo stato.</span><span class="en">Every promise stays in the ledger after its deadline and is checked at the stated date. In the chart, promises already checked have a coloured ring; hover over a dot to read its status.</span></p><div class="lg" id="lg-st" style="margin-top:4px"></div></div>
 <div class="panel wide anim"><h3><span class="it">4. Quadrupla elica e rete degli attori</span><span class="en">4. Quadruple helix and actor network</span></h3><p class="sub"><span class="it">Quali attori compaiono nelle notizie e di quali temi parlano. Nella rete ogni soggetto nominato è collegato ai temi prioritari delle notizie in cui compare; le linee tratteggiate uniscono soggetti presenti nella stessa notizia.</span><span class="en">Which actors appear in the news and which issues they speak to. In the network each named actor is linked to the priority issues of the news items in which it appears; dashed lines join actors present in the same item.</span></p>
 <div class="grid2 g12" style="margin-top:12px"><div><div class="hx" id="hx"></div><p class="note" id="hx-t"></p></div><div><div id="an" class="scroll"></div><div class="lg" id="an-l"></div><p class="note" id="an-t"></p></div></div></div>
 <div class="panel wide anim"><h3><span class="it">5. Andamento storico</span><span class="en">5. Historical trend</span></h3><p class="sub"><span class="it">A sinistra i frame dei documenti istituzionali per anno di emanazione. A destra, settimana per settimana, la quota di notizie in registro espansivo e la distanza media fra promessa e prova.</span><span class="en">On the left, the frames of institutional documents by year of issue. On the right, week by week, the share of news in an expansive register and the mean gap between promise and evidence.</span></p>
@@ -482,10 +486,12 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <div>
 <p class="sub" style="margin-top:0"><span class="it">Applica la matrice a una notizia o a un comunicato.</span><span class="en">Apply the matrix to a news item or press release.</span></p>
 <form class="rd" id="rd"></form>
-<div class="mx" style="margin-top:6px"><div class="yl"><span class="it">densità →</span><span class="en">density →</span></div><div class="box" id="rd-mx"></div><div class="xl"><span class="it">stabilizzazione →</span><span class="en">stabilisation →</span></div></div>
-<p class="out" id="rd-o" style="margin-top:16px"></p>
+<p class="sub"><span class="it">Le due domande sono un esempio di domande possibili, una per ciascun asse della matrice. Ogni asse si può indagare anche con altre domande, per esempio chi ha prodotto la notizia o quale scadenza viene evocata.</span><span class="en">These two questions are an example of possible questions, one for each axis of the matrix. Each axis can also be investigated with other questions, for instance who produced the news item or which deadline it invokes.</span></p>
 </div>
-</div></div>
+</div>
+<div class="mxbig" style="margin-top:28px"><div class="mx" ><div class="yl"><span class="it">densità →</span><span class="en">density →</span></div><div class="box" id="rd-mx"></div><div class="xl"><span class="it">stabilizzazione →</span><span class="en">stabilisation →</span></div></div>
+<p class="out" id="rd-o" style="margin-top:16px"></p></div>
+</div>
 </div></div>
 <div class="band"></div>
 </section>
@@ -973,7 +979,7 @@ $('hz-f').innerHTML=[['tutti',L('Tutti','All')],['governo',ACT('governo')],['imp
 const P=IND.promesse.filter(p=>hzF==='tutti'||p.attore===hzF);
 const st={};let h='';for(let y=years[0]+1;y<=years[1];y+=2)h+=`<div class="y" style="left:${xp(y)}%">${y}</div>`;
 h+=`<div class="ax"></div><div class="now" style="left:${xp(now)}%"><span>${L('oggi','today')}</span></div>`;
-h+=P.map((p,i)=>{const n=st[p.anno]=(st[p.anno]||0)+1;return `<a class="pm" href="${esc(p.url)}" target="_blank" rel="noopener" style="left:${xp(p.anno)}%;bottom:${30+12+(n-1)*30}px;background:${AC[p.attore]};${stOf(p)!=='aperta'?`box-shadow:0 0 0 3px ${ST[stOf(p)][2]};`:''}transition-delay:${i*70}ms" data-tip="<b>${p.anno} · ${esc(F(p,'chi'))}</b><br>${esc(F(p,'c'))}" aria-label="${esc(F(p,'c'))}"></a>`}).join('');
+h+=P.map((p,i)=>{const n=st[p.anno]=(st[p.anno]||0)+1;return `<a class="pm" href="${esc(p.url)}" target="_blank" rel="noopener" style="left:${xp(p.anno)}%;bottom:${30+12+(n-1)*30}px;background:${AC[p.attore]};${stOf(p)!=='aperta'?`box-shadow:0 0 0 3px ${ST[stOf(p)][2]};`:''}transition-delay:${i*70}ms" data-tip="<b>${p.anno} · ${esc(F(p,'chi'))}</b><br>${esc(F(p,'c'))}<br><span style='color:${ST[stOf(p)][2]}'>${esc(L(ST[stOf(p)][0],ST[stOf(p)][1]))}</span>${p.nota?'<br>'+esc(F(p,'nota')):''}" aria-label="${esc(F(p,'c'))}"></a>`}).join('');
 $('hz').innerHTML=h;
 const by=IND.promesse.filter(p=>p.anno===2030).length;
 $('hz-t').textContent=L(`${by} promesse su ${IND.promesse.length} convergono sul 2030. La scadenza comune funziona come dispositivo di coordinamento: allinea governi e imprese su un orizzonte che nessuna scheda scientifica ha ancora reso raggiungibile.`,`${by} of ${IND.promesse.length} promises converge on 2030. The shared deadline works as a coordination device, aligning governments and companies on a horizon that no science entry has yet made reachable.`);
@@ -988,7 +994,7 @@ const ST={aperta:['Aperta','Open','var(--soft)'],mantenuta:['Mantenuta','Kept','
 const stOf=p=>{const s=p.stato||'aperta';return s==='aperta'&&p.anno<today.getFullYear()?'scaduta':s};
 function ledger(){
 $('lg-st').innerHTML=Object.keys(ST).map(k=>`<span><i style="background:${ST[k][2]}"></i>${esc(L(ST[k][0],ST[k][1]))} · ${IND.promesse.filter(p=>stOf(p)===k).length}</span>`).join('');
-$('ledger').innerHTML=[...IND.promesse].sort((a,b)=>a.anno-b.anno).map(p=>{const s=stOf(p);return `<tr><td>${p.anno}${p.anno_orig?` <span class="sub">(${L('era','was')} ${p.anno_orig})</span>`:''}</td><td>${esc(F(p,'chi'))}</td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(F(p,'c'))}</a>${p.nota?`<br><span class="sub">${esc(F(p,'nota'))}${p.url_esito?` <a href="${esc(p.url_esito)}" target="_blank" rel="noopener">${L('verifica','check')}</a>`:''}</span>`:''}</td><td><span class="stc" style="color:${ST[s][2]}">${esc(L(ST[s][0],ST[s][1]))}</span></td></tr>`}).join('');
+
 }
 function actornet(){
 const NW=NEWS.notizie,T=NEWS.temi,nodes=[],idx={},E=[],ew={};
