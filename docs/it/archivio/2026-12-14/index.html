@@ -47,8 +47,12 @@ html.en .it,html:not(.en) .en{display:none!important}
 
 .net{width:100%;height:auto;display:block;margin-top:10px}
 .net text{font-family:inherit;fill:var(--ink);font-size:11px;pointer-events:none;paint-order:stroke;stroke:#0b1f38;stroke-width:4px;stroke-linejoin:round}
-.g12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
-@media(max-width:900px){.g12{grid-template-columns:1fr}.net{min-width:680px}}
+.hx.cmp{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hx.cmp div{padding:10px 14px;display:flex;align-items:baseline;gap:10px}
+.hx.cmp b{font-size:24px;display:inline}
+.hx.cmp span{font-size:13px}
+@media(max-width:900px){.net{min-width:680px}}
+@media(max-width:600px){.hx.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .net text.th{font-size:13px;font-weight:600;fill:#fff}
 .net circle{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
 .net line{stroke:var(--line);stroke-opacity:.9}

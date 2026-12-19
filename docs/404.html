@@ -47,8 +47,12 @@ html.en .it,html:not(.en) .en{display:none!important}
 
 .net{width:100%;height:auto;display:block;margin-top:10px}
 .net text{font-family:inherit;fill:var(--ink);font-size:11px;pointer-events:none;paint-order:stroke;stroke:#0b1f38;stroke-width:4px;stroke-linejoin:round}
-.g12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
-@media(max-width:900px){.g12{grid-template-columns:1fr}.net{min-width:680px}}
+.hx.cmp{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.hx.cmp div{padding:10px 14px;display:flex;align-items:baseline;gap:10px}
+.hx.cmp b{font-size:24px;display:inline}
+.hx.cmp span{font-size:13px}
+@media(max-width:900px){.net{min-width:680px}}
+@media(max-width:600px){.hx.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .net text.th{font-size:13px;font-weight:600;fill:#fff}
 .net circle{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
 .net line{stroke:var(--line);stroke-opacity:.9}
@@ -447,7 +451,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <p class="note" id="hz-t"></p>
 <h3 style="margin-top:28px;font-size:17px"><span class="it">Registro delle promesse</span><span class="en">Promise ledger</span></h3><p class="sub"><span class="it">Ogni promessa resta nel registro anche dopo la scadenza e alla data indicata viene verificata. Nel grafico le promesse già verificate hanno un anello colorato; passa sopra un punto per leggerne lo stato.</span><span class="en">Every promise stays in the ledger after its deadline and is checked at the stated date. In the chart, promises already checked have a coloured ring; hover over a dot to read its status.</span></p><div class="lg" id="lg-st" style="margin-top:4px"></div></div>
 <div class="panel wide anim"><h3><span class="it">4. Quadrupla elica e rete degli attori</span><span class="en">4. Quadruple helix and actor network</span></h3><p class="sub"><span class="it">Quali attori compaiono nelle notizie e di quali temi parlano. Nella rete ogni soggetto nominato è collegato ai temi prioritari delle notizie in cui compare; le linee tratteggiate uniscono soggetti presenti nella stessa notizia.</span><span class="en">Which actors appear in the news and which issues they speak to. In the network each named actor is linked to the priority issues of the news items in which it appears; dashed lines join actors present in the same item.</span></p>
-<div class="grid2 g12" style="margin-top:12px"><div><div class="hx" id="hx"></div><p class="note" id="hx-t"></p></div><div><div id="an" class="scroll"></div><div class="lg" id="an-l"></div><p class="note" id="an-t"></p></div></div></div>
+<div class="hx cmp" id="hx" style="margin-top:14px"></div><p class="note" id="hx-t"></p><div id="an" class="scroll" style="margin-top:8px"></div><div class="lg" id="an-l"></div><p class="note" id="an-t"></p></div>
 <div class="panel wide anim"><h3><span class="it">5. Andamento storico</span><span class="en">5. Historical trend</span></h3><p class="sub"><span class="it">A sinistra i frame dei documenti istituzionali per anno di emanazione. A destra, settimana per settimana, la quota di notizie in registro espansivo e la distanza media fra promessa e prova.</span><span class="en">On the left, the frames of institutional documents by year of issue. On the right, week by week, the share of news in an expansive register and the mean gap between promise and evidence.</span></p>
 <div class="grid2" style="margin-top:14px;gap:32px"><div id="tr-p"></div><div id="tr-n"></div></div><div class="lg" id="tr-l"></div><p class="note" id="tr-t"></p></div>
 <div class="panel wide"><h3><span class="it">6. La matrice e il lettore critico</span><span class="en">6. The matrix and the critical reader</span></h3>
@@ -867,7 +871,7 @@ for(let it=0;it<320;it++){
 N.forEach(p=>{p.dx=0;p.dy=0});
 for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const a=N[i],b=N[j],x=a.x-b.x,y=a.y-b.y,d=Math.max(.5,Math.hypot(x,y)),f=k*k/d;a.dx+=x/d*f;a.dy+=y/d*f;b.dx-=x/d*f;b.dy-=y/d*f}
 E.forEach(e=>{const a=N[e.s],b=N[e.t],x=a.x-b.x,y=a.y-b.y,d=Math.max(.5,Math.hypot(x,y)),f=d*d/k*Math.min(3,e.w||1)*.6;a.dx-=x/d*f;a.dy-=y/d*f;b.dx+=x/d*f;b.dy+=y/d*f});
-N.forEach(p=>{p.dx+=(W/2-p.x)*.9;p.dy+=(H/2-p.y)*1.3;const d=Math.max(.5,Math.hypot(p.dx,p.dy));p.x+=p.dx/d*Math.min(d,T);p.y+=p.dy/d*Math.min(d,T);p.x=Math.max(p.th?130:40,Math.min(W-(p.th?130:120),p.x));p.y=Math.max(18,Math.min(H-18,p.y))});
+N.forEach(p=>{p.dx+=(W/2-p.x)*.9;p.dy+=(H/2-p.y)*1.3;const d=Math.max(.5,Math.hypot(p.dx,p.dy));p.x+=p.dx/d*Math.min(d,T);p.y+=p.dy/d*Math.min(d,T);p.x=Math.max(p.th?130:40,Math.min(W-(p.th?130:170),p.x));p.y=Math.max(30,Math.min(H-24,p.y))});
 T=Math.max(1,T*.975)}
 return N}
 function svgNet(N,E,W,H){
@@ -986,7 +990,7 @@ NW.forEach(n=>{const S=n.soggetti||[];S.forEach(a=>{const k='a:'+a.n;if(!(k in i
 n.temi.forEach(t=>{const e=idx[k]+'|'+idx['t:'+t];ew[e]=(ew[e]||0)+1})});
 for(let i=0;i<S.length;i++)for(let j=i+1;j<S.length;j++){const e=idx['a:'+S[i].n]+'|'+idx['a:'+S[j].n]+'|c';ew[e]=(ew[e]||0)+1}});
 Object.entries(ew).forEach(([k,w])=>{const[a,b,c]=k.split('|');E.push({s:+a,t:+b,w,co:!!c})});
-const W=820,H=560;force(nodes,E,W,H);$('an').innerHTML=svgNet(nodes,E,W,H);
+const W=1100,H=700;force(nodes,E,W,H);$('an').innerHTML=svgNet(nodes,E,W,H);
 $('an-l').innerHTML=Object.keys(HC).map(k=>`<span><i style="background:${HC[k]}"></i>${esc(ACT(k))}</span>`).join('')+`<span><i style="background:#fff"></i>${L('Tema prioritario','Priority issue')}</span>`;
 const ti={};NW.forEach(n=>(n.soggetti||[]).forEach(a=>n.temi.forEach(t=>{(ti[t]=ti[t]||{});ti[t][a.e]=(ti[t][a.e]||0)+1})));
 const cap=ti.capitale||{},act=ti.act||{};
