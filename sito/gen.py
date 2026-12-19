@@ -27,9 +27,9 @@ RT = {
 SITENAME = {'en': 'Not Yet · Sociotechnical Observatory on Quantum Futures',
             'it': 'Not Yet · Osservatorio sociotecnico sui futuri quantistici'}
 TITLE = {
-    'en': {'home': '', 'policy': 'Quantum policy', 'data': 'Data', 'news': 'News', 'briefing': 'Science briefing',
+    'en': {'home': '', 'policy': 'Quantum policy', 'data': 'Data and method', 'news': 'News', 'briefing': 'Science briefing',
            'toolkit': 'Toolkit', 'approach': 'Why sociology', 'about': 'The initiative', 'archive': 'Archive'},
-    'it': {'home': '', 'policy': 'Politiche quantistiche', 'data': 'Dati', 'news': 'Notizie',
+    'it': {'home': '', 'policy': 'Politiche quantistiche', 'data': 'Dati e metodo', 'news': 'Notizie',
            'briefing': 'Briefing scientifico', 'toolkit': 'Toolkit', 'approach': 'Perché la sociologia',
            'about': "L'iniziativa", 'archive': 'Archivio'},
 }
@@ -37,10 +37,10 @@ DESC = {
     'en': {
         'home': 'Not Yet is a sociotechnical observatory on quantum futures. Every week it follows quantum technology policy, news, research and dated promises through the Science and Technology Studies lens. Conceived and led by Suania Acampa.',
         'policy': 'European, national and international quantum technology strategies, laws and statements, on a map and a timeline, read through the frames they use to describe the quantum future.',
-        'data': 'Public investment, commitments and patents in quantum technologies, with the dated promises of governments and companies and the distance between observed figures and projections.',
+        'data': 'Public investment, European public funds, patents and public opinion on quantum technologies, the distance between observed figures and projections, and the method of the observatory: sources, codebook, assisted coding and limits.',
         'news': 'Weekly quantum technology news from Europe, Italy and the world, organised by priority issues and coded by narrative register, stabilisation and type of evidence.',
         'briefing': 'A weekly briefing on new social science research on quantum and emerging technologies, followed by key results in quantum key distribution, fault tolerant computing and sensing.',
-        'toolkit': 'Interactive tools for a sociological reading of quantum technologies: the expectations barometer, the promise horizon, the quadruple helix and a critical reader for any news item.',
+        'toolkit': 'Interactive tools for a sociological reading of quantum technologies: the expectations barometer, the promise ledger, the actor network, the historical trend and a critical reader for any news item.',
         'approach': 'Why sociology should study quantum technologies now, while choices about who will control them and whom they will serve are still open. A plain language introduction.',
         'about': 'Not Yet is an independent research initiative conceived and led by sociologist Suania Acampa, born from the post-doc project Tales of the Future at the University of Naples Federico II.',
         'archive': 'Every weekly update of the Not Yet observatory, kept as a fixed page: social science research, physics results, institutional documents and news on quantum technologies.',
@@ -48,10 +48,10 @@ DESC = {
     'it': {
         'home': "Not Yet è un osservatorio sociotecnico sui futuri quantistici. Ogni settimana segue politiche, notizie, ricerca e promesse datate sulle tecnologie quantistiche con lo sguardo degli Science and Technology Studies. Ideato e diretto da Suania Acampa.",
         'policy': "Strategie, leggi e dichiarazioni europee, nazionali e internazionali sulle tecnologie quantistiche, su mappa e linea del tempo, lette attraverso i frame con cui raccontano il futuro quantistico.",
-        'data': "Investimenti pubblici, impegni e brevetti nelle tecnologie quantistiche, con le promesse datate di governi e imprese e la distanza fra cifre osservate e proiezioni.",
+        'data': "Investimenti, fondi pubblici europei, brevetti e opinione pubblica sulle tecnologie quantistiche, la distanza fra cifre osservate e proiezioni e il metodo dell'osservatorio: fonti, codebook, codifica assistita e limiti.",
         'news': "Le notizie della settimana sulle tecnologie quantistiche dall'Europa, dall'Italia e dal mondo, ordinate per temi prioritari e codificate per registro narrativo, stabilizzazione e tipo di fonte.",
         'briefing': "Il briefing settimanale sulle nuove ricerche di scienze sociali sulle tecnologie quantistiche ed emergenti, seguito dai principali risultati su distribuzione quantistica delle chiavi, calcolo fault tolerant e sensing.",
-        'toolkit': "Strumenti interattivi per una lettura sociologica delle tecnologie quantistiche: il barometro delle aspettative, l'orizzonte delle promesse, la quadrupla elica e un lettore critico per ogni notizia.",
+        'toolkit': "Strumenti interattivi per una lettura sociologica delle tecnologie quantistiche: il barometro delle aspettative, il registro delle promesse, la rete degli attori, l'andamento storico e un lettore critico per ogni notizia.",
         'approach': "Perché la sociologia deve occuparsi adesso delle tecnologie quantistiche, mentre le scelte su chi le controllerà e a chi serviranno sono ancora aperte. Una spiegazione in parole semplici.",
         'about': "Not Yet è un'iniziativa di ricerca indipendente ideata e diretta dalla sociologa Suania Acampa, nata dal progetto post-doc Tales of the Future all'Università di Napoli Federico II.",
         'archive': "Tutte le rilevazioni settimanali dell'osservatorio Not Yet, conservate come pagine fisse: ricerca sociale, risultati di fisica, documenti istituzionali e notizie sulle tecnologie quantistiche.",

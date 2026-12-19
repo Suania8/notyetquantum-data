@@ -1,71 +1,547 @@
 {
-"aggiornato": "2026-12-18",
-"conteggi_2025": [
-{"fonte": "McKinsey", "v": 12.6, "cosa": "investimenti in start-up quantistiche, inclusi mercati dei capitali", "cosa_en": "investment in quantum start-ups, including capital-market deals", "url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point"},
-{"fonte": "Dealroom", "v": 5.0, "cosa": "finanziamenti globali alle tecnologie quantistiche", "cosa_en": "global funding for quantum technologies", "url": "https://sifted.eu/articles/quantonation-220m-fund"},
-{"fonte": "QED-C", "v": 4.9, "cosa": "venture capital privato nel quantum", "cosa_en": "private venture capital in quantum", "url": "https://thequantuminsider.com/2026/06/26/top-quantum-computing-investors-in-2026/"},
-{"fonte": "Crunchbase", "v": 4.1, "cosa": "round da seed a growth nel quantum computing", "cosa_en": "seed-through-growth rounds in quantum computing", "url": "https://news.crunchbase.com/?p=93546"},
-{"fonte": "PitchBook", "v": 3.9, "cosa": "venture capital nel quantum computing, 125 operazioni", "cosa_en": "VC in quantum computing, 125 deals", "url": "https://pitchbook.brightspotcdn.com/09/70/b62bfd94428194b7dd4ee728f116/q2-2026-bit-by-qubit-global-quantum-computing-funding-hits-new-records-and-is-accelerating.pdf"}
-],
-"quota_pubblica": [
-{"anno": "2024", "pubblico": 34, "nota": "circa 680 milioni di dollari", "nota_en": "about $680 million"},
-{"anno": "2025", "pubblico": 3, "nota": "il resto da capitale privato e mercati", "nota_en": "the rest from private capital and markets"}
-],
-"quota_pubblica_url": "https://www.mckinsey.com.br/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point",
-"destinazione_2025": [
-{"k": "Calcolo", "k_en": "Computing", "v": 90},
-{"k": "Sensing e comunicazione", "k_en": "Sensing and communication", "v": 10}
-],
-"destinazione_url": "https://www.mckinsey.com.br/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point",
-"geografia": [
-{"fonte": "McKinsey", "voci": [{"k": "Stati Uniti", "k_en": "United States", "v": 64}], "cosa": "quota degli investimenti in start-up USA", "cosa_en": "share of investment going to US start-ups", "url": "https://en.it-daily.net/?p=175063"},
-{"fonte": "PitchBook", "voci": [{"k": "Nord America", "k_en": "North America", "v": 52.5}, {"k": "Europa", "k_en": "Europe", "v": 33.6}], "cosa": "quota del valore delle operazioni VC nel quantum computing", "cosa_en": "share of VC deal value in quantum computing", "url": "https://www.crowdfundinsider.com/?p=287859"}
-],
-"pubblico_globale": [
-{"fonte": "OCSE", "v": 55.7, "cosa": "sostegno pubblico annunciato dal 2013, al novembre 2025", "cosa_en": "public support announced since 2013, as of November 2025", "url": "https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html"},
-{"fonte": "PitchBook", "v": 60, "cosa": "impegni governativi cumulati, «oltre», giugno 2026", "cosa_en": "cumulative government commitments, \"over\", June 2026", "url": "https://pitchbook.brightspotcdn.com/09/70/b62bfd94428194b7dd4ee728f116/q2-2026-bit-by-qubit-global-quantum-computing-funding-hits-new-records-and-is-accelerating.pdf"}
-],
-"osservato_vs_promesso": [
-{"k": "Ricavi delle imprese di quantum computing, 2025", "k_en": "Quantum computing company revenues, 2025", "v": 1, "tipo": "osservato"},
-{"k": "Valore in gioco al 2035, stima bassa", "k_en": "Value at stake by 2035, low estimate", "v": 1300, "tipo": "proiezione"},
-{"k": "Valore in gioco al 2035, stima alta", "k_en": "Value at stake by 2035, high estimate", "v": 2700, "tipo": "proiezione"}
-],
-"osservato_url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf",
-"brevetti": {"cina_quota": 50, "cina_annue": 10000, "url": "https://www.china-briefing.com/news/chinas-quantum-technology-15th-fyp-commercialization/"},
-"strategie_ocse": {"n": 18, "data": "novembre 2025", "data_en": "November 2025", "url": "https://www.oecd.org/en/publications/an-overview-of-national-strategies-and-policies-for-quantum-technologies_5e55e7ab-en/full-report/component-3.html"},
-"italia": {"fabbisogno": 200, "fonte": "EviDimensional, The State of Quantum 2026 – Italy", "url": "https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/"},
-"promesse": [
-{"id": "p-us", "chi": "Stati Uniti, DOE (Quantum Genesis)", "chi_en": "United States, DOE (Quantum Genesis)", "anno": 2028, "attore": "governo",
-"c": "Capacità fault-tolerant scientificamente rilevante", "c_en": "Scientifically relevant fault-tolerant capability", "area": "ftqc", "url": "https://www.itechguides.com/trump-administration-planning-expansion-of-u-s-quantum-strategy-what-has-changed/"},
-{"id": "p-google", "chi": "Google e MIT", "chi_en": "Google and MIT", "anno": 2028, "attore": "impresa",
-"c": "Laboratorio con computer quantistico on-premises operativo", "c_en": "Laboratory with an on-premises quantum computer in operation", "area": "ftqc", "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html"},
-{"id": "p-de", "chi": "Germania, Hightech Agenda", "chi_en": "Germany, High-Tech Agenda", "anno": 2030, "attore": "governo",
-"c": "Due computer quantistici con correzione d'errore di livello europeo", "c_en": "Two error-corrected quantum computers at top European level", "area": "ftqc", "url": "https://hightech-agenda-deutschland.de/fileadmin/Redaktion/Media_Kit/Leporellos/Leporello_Quantentechnologien_HTAD-Roadmaps.pdf"},
-{"id": "p-fr", "chi": "Francia, Stratégie nationale quantique", "chi_en": "France, National Quantum Strategy", "anno": 2030, "attore": "governo",
-"c": "Un computer quantistico universale sovrano", "c_en": "A sovereign universal quantum computer", "area": "ftqc", "url": "https://www.info.gouv.fr/actualite/souverainete-technologique-la-france-investit-1-milliard-d-euros-supplementaire-dans-la-strategie-nationale-quantique"},
-{"id": "p-eu", "chi": "Commissione europea", "chi_en": "European Commission", "anno": 2030, "attore": "governo",
-"c": "L'Europa leader globale delle tecnologie quantistiche", "c_en": "Europe as global leader in quantum technologies", "area": "tutte", "url": "https://digital-strategy.ec.europa.eu/en/library/quantum-europe-strategy"},
-{"id": "p-uk", "chi": "Regno Unito, UKRI", "chi_en": "United Kingdom, UKRI", "anno": 2030, "attore": "governo",
-"c": "Leadership globale nel sensing quantistico", "c_en": "Global leadership in quantum sensing", "area": "sens", "url": "https://quantumcomputingreport.com/?p=47823"},
-{"id": "p-eg", "chi": "Egitto, MCIT", "chi_en": "Egypt, MCIT", "anno": 2030, "attore": "governo",
-"c": "Nove dimostratori quantistici in energia, finanza, sanità, trasporti", "c_en": "Nine quantum demonstrators in energy, finance, health, transport", "area": "tutte", "url": "https://dig.watch/updates/egypt-national-quantum-technology-strategy"},
-{"id": "p-mck", "chi": "McKinsey", "chi_en": "McKinsey", "anno": 2035, "attore": "consulenza",
-"c": "Tra 1.300 e 2.700 miliardi di dollari di valore economico in gioco", "c_en": "$1.3–2.7 trillion of economic value at stake", "area": "tutte", "url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf"},
-{"id": "p-jpm", "chi": "JPMorgan Chase", "chi_en": "JPMorgan Chase", "anno": 2027, "attore": "impresa",
-"c": "Passaggio completo alla crittografia post-quantistica entro luglio", "c_en": "Complete move to post-quantum encryption by July", "area": "tutte", "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html"},
-{"id": "p-quantinuum", "chi": "Quantinuum", "chi_en": "Quantinuum", "anno": 2029, "attore": "impresa",
-"c": "Apollo, primo computer quantistico universale pienamente fault-tolerant", "c_en": "Apollo, first universal, fully fault-tolerant quantum computer", "area": "ftqc", "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"},
-{"id": "p-ibm-ftqc", "chi": "IBM", "chi_en": "IBM", "anno": 2029, "attore": "impresa",
-"c": "Un computer quantistico fault-tolerant", "c_en": "A fault-tolerant quantum computer", "area": "ftqc", "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/"},
-{"id": "p-eu-act-qubit", "chi": "Commissione europea, proposta di Quantum Act", "chi_en": "European Commission, Quantum Act proposal", "anno": 2030, "attore": "governo",
-"c": "Circa 100 qubit logici con correzione d'errore per sistema, entro il 2030 o poco dopo", "c_en": "About 100 error-corrected logical qubits per system, by 2030 or soon after", "area": "ftqc", "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf"},
-{"id": "p-eu-act-reti", "chi": "Commissione europea, proposta di Quantum Act", "chi_en": "European Commission, Quantum Act proposal", "anno": 2030, "attore": "governo",
-"c": "Prime reti quantistiche metropolitane interoperabili, con impianti pilota fino a circa 50 km", "c_en": "First interoperable metropolitan quantum networks, with pilot facilities up to about 50 km", "area": "qkd", "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf"},
-{"id": "p-ibm-ordini", "chi": "IBM", "chi_en": "IBM", "anno": 2030, "attore": "impresa",
-"c": "Circa 5 miliardi di dollari di ordini quantistici annui", "c_en": "About $5 billion in annual quantum orders", "area": "tutte", "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/"},
-{"id": "p-quamcore", "chi": "QuamCore", "chi_en": "QuamCore", "anno": 2030, "attore": "impresa",
-"c": "Un milione di qubit in un solo criostato", "c_en": "One million qubits in a single cryostat", "area": "ftqc", "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/"},
-{"id": "p-nl", "chi": "Paesi Bassi, Rijksbrede Quantumstrategie", "chi_en": "Netherlands, government-wide Quantum Strategy", "anno": 2035, "attore": "governo",
-"c": "Leadership tecnologica e minore dipendenza da fornitori esterni all'Unione", "c_en": "Technological leadership and lower dependence on non-EU suppliers", "area": "tutte", "url": "https://www.hollandhightech.nl/en/news-calendar/news/with-its-government-wide-quantum-strategy-the-cabinet-is-committed-to-dutch-leadership-by-2035"}
-]
+ "aggiornato": "2026-12-18",
+ "conteggi_2025": [
+  {
+   "fonte": "McKinsey",
+   "v": 12.6,
+   "cosa": "investimenti in start-up quantistiche, inclusi mercati dei capitali",
+   "cosa_en": "investment in quantum start-ups, including capital-market deals",
+   "url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point"
+  },
+  {
+   "fonte": "Dealroom",
+   "v": 5.0,
+   "cosa": "finanziamenti globali alle tecnologie quantistiche",
+   "cosa_en": "global funding for quantum technologies",
+   "url": "https://sifted.eu/articles/quantonation-220m-fund"
+  },
+  {
+   "fonte": "QED-C",
+   "v": 4.9,
+   "cosa": "venture capital privato nel quantum",
+   "cosa_en": "private venture capital in quantum",
+   "url": "https://thequantuminsider.com/2026/06/26/top-quantum-computing-investors-in-2026/"
+  },
+  {
+   "fonte": "Crunchbase",
+   "v": 4.1,
+   "cosa": "round da seed a growth nel quantum computing",
+   "cosa_en": "seed-through-growth rounds in quantum computing",
+   "url": "https://news.crunchbase.com/?p=93546"
+  },
+  {
+   "fonte": "PitchBook",
+   "v": 3.9,
+   "cosa": "venture capital nel quantum computing, 125 operazioni",
+   "cosa_en": "VC in quantum computing, 125 deals",
+   "url": "https://pitchbook.brightspotcdn.com/09/70/b62bfd94428194b7dd4ee728f116/q2-2026-bit-by-qubit-global-quantum-computing-funding-hits-new-records-and-is-accelerating.pdf"
+  }
+ ],
+ "quota_pubblica": [
+  {
+   "anno": "2024",
+   "pubblico": 34,
+   "nota": "circa 680 milioni di dollari",
+   "nota_en": "about $680 million"
+  },
+  {
+   "anno": "2025",
+   "pubblico": 3,
+   "nota": "il resto da capitale privato e mercati",
+   "nota_en": "the rest from private capital and markets"
+  }
+ ],
+ "quota_pubblica_url": "https://www.mckinsey.com.br/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point",
+ "destinazione_2025": [
+  {
+   "k": "Calcolo",
+   "k_en": "Computing",
+   "v": 90
+  },
+  {
+   "k": "Sensing e comunicazione",
+   "k_en": "Sensing and communication",
+   "v": 10
+  }
+ ],
+ "destinazione_url": "https://www.mckinsey.com.br/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point",
+ "geografia": [
+  {
+   "fonte": "McKinsey",
+   "voci": [
+    {
+     "k": "Stati Uniti",
+     "k_en": "United States",
+     "v": 64
+    }
+   ],
+   "cosa": "quota degli investimenti in start-up USA",
+   "cosa_en": "share of investment going to US start-ups",
+   "url": "https://en.it-daily.net/?p=175063"
+  },
+  {
+   "fonte": "PitchBook",
+   "voci": [
+    {
+     "k": "Nord America",
+     "k_en": "North America",
+     "v": 52.5
+    },
+    {
+     "k": "Europa",
+     "k_en": "Europe",
+     "v": 33.6
+    }
+   ],
+   "cosa": "quota del valore delle operazioni VC nel quantum computing",
+   "cosa_en": "share of VC deal value in quantum computing",
+   "url": "https://www.crowdfundinsider.com/?p=287859"
+  }
+ ],
+ "pubblico_globale": [
+  {
+   "fonte": "OCSE",
+   "v": 55.7,
+   "cosa": "sostegno pubblico annunciato dal 2013, al novembre 2025",
+   "cosa_en": "public support announced since 2013, as of November 2025",
+   "url": "https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html"
+  },
+  {
+   "fonte": "PitchBook",
+   "v": 60,
+   "cosa": "impegni governativi cumulati, «oltre», giugno 2026",
+   "cosa_en": "cumulative government commitments, \"over\", June 2026",
+   "url": "https://pitchbook.brightspotcdn.com/09/70/b62bfd94428194b7dd4ee728f116/q2-2026-bit-by-qubit-global-quantum-computing-funding-hits-new-records-and-is-accelerating.pdf"
+  }
+ ],
+ "osservato_vs_promesso": [
+  {
+   "k": "Ricavi delle imprese di quantum computing, 2025",
+   "k_en": "Quantum computing company revenues, 2025",
+   "v": 1,
+   "tipo": "osservato"
+  },
+  {
+   "k": "Valore in gioco al 2035, stima bassa",
+   "k_en": "Value at stake by 2035, low estimate",
+   "v": 1300,
+   "tipo": "proiezione"
+  },
+  {
+   "k": "Valore in gioco al 2035, stima alta",
+   "k_en": "Value at stake by 2035, high estimate",
+   "v": 2700,
+   "tipo": "proiezione"
+  }
+ ],
+ "osservato_url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf",
+ "brevetti": {
+  "cina_quota": 50,
+  "cina_annue": 10000,
+  "url": "https://www.china-briefing.com/news/chinas-quantum-technology-15th-fyp-commercialization/"
+ },
+ "strategie_ocse": {
+  "n": 18,
+  "data": "novembre 2025",
+  "data_en": "November 2025",
+  "url": "https://www.oecd.org/en/publications/an-overview-of-national-strategies-and-policies-for-quantum-technologies_5e55e7ab-en/full-report/component-3.html"
+ },
+ "italia": {
+  "fabbisogno": 200,
+  "fonte": "EviDimensional, The State of Quantum 2026 – Italy",
+  "url": "https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/"
+ },
+ "promesse": [
+  {
+   "id": "p-us",
+   "chi": "Stati Uniti, DOE (Quantum Genesis)",
+   "chi_en": "United States, DOE (Quantum Genesis)",
+   "anno": 2028,
+   "attore": "governo",
+   "c": "Capacità fault-tolerant scientificamente rilevante",
+   "c_en": "Scientifically relevant fault-tolerant capability",
+   "area": "ftqc",
+   "url": "https://www.itechguides.com/trump-administration-planning-expansion-of-u-s-quantum-strategy-what-has-changed/",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-google",
+   "chi": "Google e MIT",
+   "chi_en": "Google and MIT",
+   "anno": 2028,
+   "attore": "impresa",
+   "c": "Laboratorio con computer quantistico on-premises operativo",
+   "c_en": "Laboratory with an on-premises quantum computer in operation",
+   "area": "ftqc",
+   "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-de",
+   "chi": "Germania, Hightech Agenda",
+   "chi_en": "Germany, High-Tech Agenda",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Due computer quantistici con correzione d'errore di livello europeo",
+   "c_en": "Two error-corrected quantum computers at top European level",
+   "area": "ftqc",
+   "url": "https://hightech-agenda-deutschland.de/fileadmin/Redaktion/Media_Kit/Leporellos/Leporello_Quantentechnologien_HTAD-Roadmaps.pdf",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-fr",
+   "chi": "Francia, Stratégie nationale quantique",
+   "chi_en": "France, National Quantum Strategy",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Un computer quantistico universale sovrano",
+   "c_en": "A sovereign universal quantum computer",
+   "area": "ftqc",
+   "url": "https://www.info.gouv.fr/actualite/souverainete-technologique-la-france-investit-1-milliard-d-euros-supplementaire-dans-la-strategie-nationale-quantique",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-eu",
+   "chi": "Commissione europea",
+   "chi_en": "European Commission",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "L'Europa leader globale delle tecnologie quantistiche",
+   "c_en": "Europe as global leader in quantum technologies",
+   "area": "tutte",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/quantum-europe-strategy",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-uk",
+   "chi": "Regno Unito, UKRI",
+   "chi_en": "United Kingdom, UKRI",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Leadership globale nel sensing quantistico",
+   "c_en": "Global leadership in quantum sensing",
+   "area": "sens",
+   "url": "https://quantumcomputingreport.com/?p=47823",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-eg",
+   "chi": "Egitto, MCIT",
+   "chi_en": "Egypt, MCIT",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Nove dimostratori quantistici in energia, finanza, sanità, trasporti",
+   "c_en": "Nine quantum demonstrators in energy, finance, health, transport",
+   "area": "tutte",
+   "url": "https://dig.watch/updates/egypt-national-quantum-technology-strategy",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-mck",
+   "chi": "McKinsey",
+   "chi_en": "McKinsey",
+   "anno": 2035,
+   "attore": "consulenza",
+   "c": "Tra 1.300 e 2.700 miliardi di dollari di valore economico in gioco",
+   "c_en": "$1.3–2.7 trillion of economic value at stake",
+   "area": "tutte",
+   "url": "https://conteudos.meo.pt/empresarial/Documentos/Outros/quantum-technology-monitor-2026.pdf",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-jpm",
+   "chi": "JPMorgan Chase",
+   "chi_en": "JPMorgan Chase",
+   "anno": 2027,
+   "attore": "impresa",
+   "c": "Passaggio completo alla crittografia post-quantistica entro luglio",
+   "c_en": "Complete move to post-quantum encryption by July",
+   "area": "tutte",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-quantinuum",
+   "chi": "Quantinuum",
+   "chi_en": "Quantinuum",
+   "anno": 2029,
+   "attore": "impresa",
+   "c": "Apollo, primo computer quantistico universale pienamente fault-tolerant",
+   "c_en": "Apollo, first universal, fully fault-tolerant quantum computer",
+   "area": "ftqc",
+   "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-ibm-ftqc",
+   "chi": "IBM",
+   "chi_en": "IBM",
+   "anno": 2029,
+   "attore": "impresa",
+   "c": "Un computer quantistico fault-tolerant",
+   "c_en": "A fault-tolerant quantum computer",
+   "area": "ftqc",
+   "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-eu-act-qubit",
+   "chi": "Commissione europea, proposta di Quantum Act",
+   "chi_en": "European Commission, Quantum Act proposal",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Circa 100 qubit logici con correzione d'errore per sistema, entro il 2030 o poco dopo",
+   "c_en": "About 100 error-corrected logical qubits per system, by 2030 or soon after",
+   "area": "ftqc",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-eu-act-reti",
+   "chi": "Commissione europea, proposta di Quantum Act",
+   "chi_en": "European Commission, Quantum Act proposal",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Prime reti quantistiche metropolitane interoperabili, con impianti pilota fino a circa 50 km",
+   "c_en": "First interoperable metropolitan quantum networks, with pilot facilities up to about 50 km",
+   "area": "qkd",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16438-2026-ADD-1/en/pdf",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-ibm-ordini",
+   "chi": "IBM",
+   "chi_en": "IBM",
+   "anno": 2030,
+   "attore": "impresa",
+   "c": "Circa 5 miliardi di dollari di ordini quantistici annui",
+   "c_en": "About $5 billion in annual quantum orders",
+   "area": "tutte",
+   "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-quamcore",
+   "chi": "QuamCore",
+   "chi_en": "QuamCore",
+   "anno": 2030,
+   "attore": "impresa",
+   "c": "Un milione di qubit in un solo criostato",
+   "c_en": "One million qubits in a single cryostat",
+   "area": "ftqc",
+   "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-nl",
+   "chi": "Paesi Bassi, Rijksbrede Quantumstrategie",
+   "chi_en": "Netherlands, government-wide Quantum Strategy",
+   "anno": 2035,
+   "attore": "governo",
+   "c": "Leadership tecnologica e minore dipendenza da fornitori esterni all'Unione",
+   "c_en": "Technological leadership and lower dependence on non-EU suppliers",
+   "area": "tutte",
+   "url": "https://www.hollandhightech.nl/en/news-calendar/news/with-its-government-wide-quantum-strategy-the-cabinet-is-committed-to-dutch-leadership-by-2035",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-ibm-condor",
+   "chi": "IBM",
+   "chi_en": "IBM",
+   "anno": 2023,
+   "attore": "impresa",
+   "c": "Processore Condor da 1.121 qubit entro la fine del 2023",
+   "c_en": "1,121-qubit Condor processor by the end of 2023",
+   "area": "ftqc",
+   "url": "https://www.ibm.com/quantum/blog/ibm-quantum-roadmap",
+   "stato": "mantenuta",
+   "nota": "Presentato il 4 dicembre 2023; nello stesso giorno IBM sposta l'obiettivo dal numero di qubit alla loro qualità.",
+   "nota_en": "Unveiled on 4 December 2023; the same day IBM shifted its goal from qubit count to qubit quality.",
+   "url_esito": "https://www.hpcwire.com/?p=166384"
+  },
+  {
+   "id": "p-eu-2025",
+   "chi": "Commissione europea, Bussola digitale 2030",
+   "chi_en": "European Commission, 2030 Digital Compass",
+   "anno": 2025,
+   "attore": "governo",
+   "c": "Primo computer europeo con accelerazione quantistica entro il 2025",
+   "c_en": "Europe's first computer with quantum acceleration by 2025",
+   "area": "ftqc",
+   "url": "https://www.insidequantumtechnology.com/?p=11474",
+   "stato": "mantenuta",
+   "nota": "Il primo computer quantistico acquisito da EuroHPC è inaugurato a Poznań nel giugno 2025.",
+   "nota_en": "The first EuroHPC-acquired quantum computer is inaugurated in Poznań in June 2025.",
+   "url_esito": "https://digital-strategy.ec.europa.eu/en/policies/quantum"
+  },
+  {
+   "id": "p-ibm-moduli",
+   "chi": "IBM",
+   "chi_en": "IBM",
+   "anno": 2028,
+   "anno_orig": 2027,
+   "attore": "impresa",
+   "c": "Diversificare il vantaggio quantistico e collegare moduli fault-tolerant",
+   "c_en": "Diversify quantum advantage and entangle fault-tolerant modules",
+   "area": "ftqc",
+   "url": "https://ibm.com/roadmaps/quantum",
+   "stato": "rinviata",
+   "nota": "Nella roadmap aggiornata ad aprile 2025 la tappa è fissata al 2027; nella versione di marzo 2026 compare al 2028.",
+   "nota_en": "In the roadmap updated in April 2025 the milestone is set for 2027; in the March 2026 version it appears under 2028.",
+   "url_esito": "https://www.ibm.com/roadmaps/quantum/2028/"
+  }
+ ],
+ "europa_pubblico": [
+  {
+   "chi": "Quantum Technologies Flagship (UE)",
+   "chi_en": "Quantum Technologies Flagship (EU)",
+   "importo": "oltre 1 miliardo di euro",
+   "importo_en": "over €1 billion",
+   "periodo": "dieci anni dal 2018",
+   "periodo_en": "ten years from 2018",
+   "url": "https://worldquantumday.org/news/new-survey-reveals-public-support-for-quantum-science-and-technology"
+  },
+  {
+   "chi": "Chips JU, linee pilota quantistiche (UE)",
+   "chi_en": "Chips JU quantum pilot lines (EU)",
+   "importo": "145 milioni di euro, sei consorzi",
+   "importo_en": "€145 million, six consortia",
+   "periodo": "selezione aprile 2025",
+   "periodo_en": "selected April 2025",
+   "url": "https://aeneas-office.org/2025/04/28/chips-ju-accelerates-quantum-innovation-with-the-selection-of-six-consortia-chips-ju-press-release/"
+  },
+  {
+   "chi": "EuroHPC, computer quantistici",
+   "chi_en": "EuroHPC quantum computers",
+   "importo": "sei sistemi in Cechia, Germania, Spagna, Francia, Italia e Polonia",
+   "importo_en": "six systems in Czechia, Germany, Spain, France, Italy and Poland",
+   "periodo": "primi inaugurati nel 2025",
+   "periodo_en": "first inaugurated in 2025",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/quantum"
+  },
+  {
+   "chi": "Polonia",
+   "chi_en": "Poland",
+   "importo": "almeno 1 miliardo di euro",
+   "importo_en": "at least €1 billion",
+   "periodo": "2025-2035",
+   "periodo_en": "2025-2035",
+   "url": "https://cent.uw.edu.pl/?p=3373"
+  },
+  {
+   "chi": "Danimarca",
+   "chi_en": "Denmark",
+   "importo": "1 miliardo di corone",
+   "importo_en": "DKK 1 billion",
+   "periodo": "2023-2027",
+   "periodo_en": "2023-2027",
+   "url": "https://nordforsk.org/node/1688"
+  },
+  {
+   "chi": "Svizzera, Swiss Quantum Initiative",
+   "chi_en": "Switzerland, Swiss Quantum Initiative",
+   "importo": "fino a 82,1 milioni di franchi",
+   "importo_en": "up to CHF 82.1 million",
+   "periodo": "2025-2028",
+   "periodo_en": "2025-2028",
+   "url": "https://www.sbfi.admin.ch/en/swiss-quantum-initiative-en"
+  },
+  {
+   "chi": "Svezia, programma Vinnova",
+   "chi_en": "Sweden, Vinnova programme",
+   "importo": "62 milioni di corone nel 2025, 537 previsti nel 2028",
+   "importo_en": "SEK 62 million in 2025, 537 million projected for 2028",
+   "periodo": "2025-2028",
+   "periodo_en": "2025-2028",
+   "url": "https://postquantum.com/quantum-policy/sweden-national-quantum-strategy/"
+  },
+  {
+   "chi": "Italia, NQSTI",
+   "chi_en": "Italy, NQSTI",
+   "importo": "circa 120 milioni di dollari",
+   "importo_en": "about USD 120 million",
+   "periodo": "2023-2026",
+   "periodo_en": "2023-2026",
+   "url": "https://www.oecd.org/en/publications/an-overview-of-national-strategies-and-policies-for-quantum-technologies_5e55e7ab-en/full-report/component-5.html"
+  }
+ ],
+ "opinione": {
+  "eu": {
+   "fonte": "YouGov per il Quantum Technologies Flagship",
+   "fonte_en": "YouGov for the Quantum Technologies Flagship",
+   "dove": "Francia e Germania, campione rappresentativo online",
+   "dove_en": "France and Germany, representative online sample",
+   "data": "aprile 2025",
+   "data_en": "April 2025",
+   "url": "https://worldquantumday.org/news/new-survey-reveals-public-support-for-quantum-science-and-technology",
+   "voci": [
+    {
+     "k": "Ha sentito parlare di tecnologie quantistiche",
+     "k_en": "Aware of quantum technologies",
+     "v": 78
+    },
+    {
+     "k": "Ne ha sentito parlare ma non sa cosa siano",
+     "k_en": "Heard of them but do not know what they are",
+     "v": 49,
+     "neg": true
+    },
+    {
+     "k": "Dichiara una buona comprensione",
+     "k_en": "Report a good understanding",
+     "v": 29
+    },
+    {
+     "k": "Si aspetta un impatto positivo sul proprio paese entro cinque anni",
+     "k_en": "Expect a positive impact on their country within five years",
+     "v": 47
+    },
+    {
+     "k": "Entusiasta delle possibili applicazioni in sanità",
+     "k_en": "Excited about possible healthcare applications",
+     "v": 53
+    }
+   ],
+   "nota": "Consapevolezza 81% in Germania, 73% in Francia.",
+   "nota_en": "Awareness 81% in Germany, 73% in France."
+  },
+  "us": {
+   "fonte": "MIT Quantum Index Report",
+   "fonte_en": "MIT Quantum Index Report",
+   "dove": "Stati Uniti, 1.375 residenti",
+   "dove_en": "United States, 1,375 residents",
+   "data": "ottobre 2024",
+   "data_en": "October 2024",
+   "url": "https://qir.mit.edu/survey",
+   "voci": [
+    {
+     "k": "Per nulla familiare con il calcolo quantistico",
+     "k_en": "Not at all familiar with quantum computing",
+     "v": 25,
+     "neg": true
+    },
+    {
+     "k": "Molto o estremamente familiare",
+     "k_en": "Very or extremely familiar",
+     "v": 34
+    },
+    {
+     "k": "Entusiasta degli usi per sicurezza dei dati e crittografia",
+     "k_en": "Excited about uses for data security and cryptography",
+     "v": 46
+    },
+    {
+     "k": "Preoccupato per gli stessi usi",
+     "k_en": "Nervous about the same uses",
+     "v": 24,
+     "neg": true
+    },
+    {
+     "k": "Si fida del controllo pubblico su chi usa queste tecnologie",
+     "k_en": "Trust the state to control organisations using these technologies",
+     "v": 42
+    }
+   ]
+  }
+ }
 }

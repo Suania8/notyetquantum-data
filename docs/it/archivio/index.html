@@ -44,6 +44,39 @@ p{margin:0 0 12px}
 :focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 html.en .it,html:not(.en) .en{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.net{width:100%;height:auto;display:block;margin-top:10px}
+.net text{font-family:inherit;fill:var(--ink);font-size:11px;pointer-events:none;paint-order:stroke;stroke:#0b1f38;stroke-width:4px;stroke-linejoin:round}
+.g12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+@media(max-width:900px){.g12{grid-template-columns:1fr}.net{min-width:680px}}
+.net text.th{font-size:13px;font-weight:600;fill:#fff}
+.net circle{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+.net line{stroke:var(--line);stroke-opacity:.9}
+.net line.co{stroke:var(--pink);stroke-dasharray:3 3;stroke-opacity:.8}
+.lg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--soft);margin-top:8px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.stc{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;border:1px solid currentColor;white-space:nowrap}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px 12px;align-items:center;margin-top:14px;font-size:14px}
+.cw .l{display:flex;justify-content:flex-end}.cw .l b,.cw .r b{display:block;height:14px;border-radius:3px}
+.cw .l b{background:var(--sky)}.cw .r b{background:var(--pink)}
+.cw .c{text-align:center;color:var(--ink);min-width:150px}
+.cw .h{font-size:13px;color:var(--soft)}
+.cw .n{font-size:12px;color:var(--soft);margin:0 6px}
+.yr{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.yr .sb{display:flex;height:18px;border-radius:3px;overflow:hidden;background:rgba(255,255,255,.04)}
+.yr .sb span{height:100%}
+.yr .v{color:var(--soft);font-size:13px;text-align:right}
+.mt{border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px);margin-top:clamp(28px,4vw,48px)}
+.mt h2{margin-top:0}
+.mt dl{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:10px 22px;margin:12px 0 0}
+.mt dt{color:var(--sky);font-weight:600}.mt dd{margin:0;color:var(--ink)}
+.mt p{max-width:none}
+.mt .panel h3{margin-bottom:12px}
+.nota-m{border-left:3px solid var(--pink);padding-left:clamp(16px,2.4vw,28px)}
+.nota-m p{max-width:68ch}
+.nota-m h2{font-size:clamp(26px,3vw,38px);line-height:1.2;margin:8px 0 18px}
+.nota-m .kick{color:var(--pink)}
+@media(max-width:700px){.mt dl{grid-template-columns:1fr}.cw .c{min-width:110px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.notyetquantum.eu/it/archivio/#webpage", "url": "https://www.notyetquantum.eu/it/archivio/", "name": "Archivio · Not Yet · Osservatorio sociotecnico sui futuri quantistici", "description": "Tutte le rilevazioni settimanali dell'osservatorio Not Yet, conservate come pagine fisse: ricerca sociale, risultati di fisica, documenti istituzionali e notizie sulle tecnologie quantistiche.", "inLanguage": "it", "isPartOf": {"@id": "https://www.notyetquantum.eu/#website"}, "publisher": {"@id": "https://www.notyetquantum.eu/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Not Yet", "item": "https://www.notyetquantum.eu/it/"}, {"@type": "ListItem", "position": 2, "name": "Archivio", "item": "https://www.notyetquantum.eu/it/archivio/"}]}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Not Yet (EN)" href="/archive/feed.xml">

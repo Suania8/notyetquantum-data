@@ -56,7 +56,14 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-dimon-says-targeting-post-061250296.html",
    "stab": 1,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "JPMorgan Chase",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-orca",
@@ -76,7 +83,14 @@
    "url": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
    "stab": 2,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "ORCA Computing",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-cosmo-skymed",
@@ -97,7 +111,18 @@
    "url": "https://www.meteoweb.eu/2026/12/computer-quantistici-nello-spazio-cosi-lalgoritmo-italiano-batte-la-nasa/1002016704/",
    "stab": 3,
    "imm": 3,
-   "prova": "scientifica"
+   "prova": "scientifica",
+   "soggetti": [
+    {
+     "n": "Università di Milano",
+     "e": "università"
+    },
+    {
+     "n": "Agenzia Spaziale Italiana",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-qphox",
@@ -117,7 +142,14 @@
    "url": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
    "stab": 2,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "QphoX",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-quantumct",
@@ -139,7 +171,18 @@
    "url": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
    "stab": 3,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "QuantumCT",
+     "e": "governo"
+    },
+    {
+     "n": "D-Wave",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-bis",
@@ -159,7 +202,14 @@
    "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
    "stab": 4,
    "imm": 2,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Dipartimento del Commercio USA",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-ibm",
@@ -180,7 +230,14 @@
    "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
    "stab": 1,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "IBM",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-telia",
@@ -200,7 +257,22 @@
    "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
    "stab": 2,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Telia",
+     "e": "impresa"
+    },
+    {
+     "n": "Nokia",
+     "e": "impresa"
+    },
+    {
+     "n": "QMill",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-c12",
@@ -221,7 +293,18 @@
    "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
    "stab": 2,
    "imm": 1,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "C12",
+     "e": "impresa"
+    },
+    {
+     "n": "Governo francese",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-mimit-bando",
@@ -242,7 +325,18 @@
    "url": "https://www.osservatoriorecovery.it/tecnologie-quantistiche-dal-fondo-sviluppo-e-coesione-20-milioni-per-il-primo-bando-mimit-dopo-il-pnrr-servirebbe-un-piano-da-un-miliardo/",
    "stab": 2,
    "imm": 1,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "MIMIT",
+     "e": "governo"
+    },
+    {
+     "n": "Corte dei conti",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-echoes",
@@ -262,7 +356,14 @@
    "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
    "stab": 2,
    "imm": 1,
-   "prova": "scientifica"
+   "prova": "scientifica",
+   "soggetti": [
+    {
+     "n": "Google",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-crunchbase",
@@ -282,7 +383,14 @@
    "url": "https://www.infomoney.com.br/business/startups-aportes-em-computacao-quantica-crescem-60-em-2026/",
    "stab": 3,
    "imm": 2,
-   "prova": "stima"
+   "prova": "stima",
+   "soggetti": [
+    {
+     "n": "Crunchbase",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-quamcore",
@@ -302,7 +410,14 @@
    "url": "https://quantumcomputingreport.com/quamcore-raises-34-million-series-a-1-to-accelerate-128-qubit-cryogenic-processor-roadmap-to-2027/",
    "stab": 2,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "QuamCore",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-egitto",
@@ -322,7 +437,14 @@
    "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
    "stab": 1,
    "imm": 3,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo egiziano",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-qutech",
@@ -342,7 +464,14 @@
    "url": "https://quantumcomputingreport.com/news/",
    "stab": 2,
    "imm": 2,
-   "prova": "scientifica"
+   "prova": "scientifica",
+   "soggetti": [
+    {
+     "n": "QuTech",
+     "e": "università"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-planqc",
@@ -364,7 +493,14 @@
    "url": "https://quantumzeitgeist.com/category/quantum-computing-news/",
    "stab": 1,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Planqc",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-evidim",
@@ -385,7 +521,18 @@
    "url": "https://www.corrierecomunicazioni.it/quantum-computing/italia-alla-prova-del-quantum-act-servono-200-milioni-lanno-per-colmare-il-gap-industriale/",
    "stab": 1,
    "imm": 1,
-   "prova": "stima"
+   "prova": "stima",
+   "soggetti": [
+    {
+     "n": "EviDimensional",
+     "e": "impresa"
+    },
+    {
+     "n": "Commissione europea",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-google-mit",
@@ -406,7 +553,18 @@
    "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-10.html",
    "stab": 2,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Google",
+     "e": "impresa"
+    },
+    {
+     "n": "MIT",
+     "e": "università"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-atom",
@@ -426,7 +584,14 @@
    "url": "https://www.qputer.com/",
    "stab": 2,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Atom Computing",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-eeroq",
@@ -447,7 +612,14 @@
    "url": "https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html",
    "stab": 2,
    "imm": 3,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "EeroQ",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-espresso",
@@ -468,7 +640,14 @@
    "url": "https://lespresso.it/c/opinioni/2026/12/8/innovazione-aziende-quantum-finanziamenti-ricerca-universita/66218",
    "stab": 1,
    "imm": 1,
-   "prova": "commento"
+   "prova": "commento",
+   "soggetti": [
+    {
+     "n": "L'Espresso",
+     "e": "società civile"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-helios",
@@ -488,7 +667,18 @@
    "url": "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
    "stab": 2,
    "imm": 3,
-   "prova": "scientifica"
+   "prova": "scientifica",
+   "soggetti": [
+    {
+     "n": "Quantinuum",
+     "e": "impresa"
+    },
+    {
+     "n": "NVIDIA",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-12stati",
@@ -508,7 +698,14 @@
    "url": "https://data.consilium.europa.eu/doc/document/ST-16455-2026-INIT/en/pdf",
    "stab": 1,
    "imm": 3,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Consiglio dell'UE",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-grand-challenge",
@@ -530,7 +727,14 @@
    "url": "https://quantumcomputingreport.com/eurohpc-ju-selects-16-european-quantum-startups-for-e4-million-4-34-million-usd-quantum-computing-grand-challenge/amp/",
    "stab": 3,
    "imm": 3,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "EuroHPC JU",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-polimi",
@@ -550,7 +754,14 @@
    "url": "https://www.corrierecomunicazioni.it/digital-economy/quantum-accelera-la-corsa-alle-applicazioni-pratiche/",
    "stab": 2,
    "imm": 3,
-   "prova": "stima"
+   "prova": "stima",
+   "soggetti": [
+    {
+     "n": "Politecnico di Milano",
+     "e": "università"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-act",
@@ -571,7 +782,14 @@
    "url": "https://thequantuminsider.com/2026/11/25/european-commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund/",
    "stab": 2,
    "imm": 3,
-   "prova": "istituzionale"
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Commissione europea",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   },
   {
    "id": "n-pasqal",
@@ -593,7 +811,18 @@
    "url": "https://www.hpcwire.com/off-the-wire/pasqal-leads-eu-backed-project-on-quantum-error-correction/",
    "stab": 3,
    "imm": 2,
-   "prova": "annuncio"
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Pasqal",
+     "e": "impresa"
+    },
+    {
+     "n": "Commissione europea",
+     "e": "governo"
+    }
+   ],
+   "codifica": "singola"
   }
  ]
 }
