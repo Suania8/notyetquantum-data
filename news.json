@@ -63,7 +63,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-orca",
@@ -90,7 +90,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-cosmo-skymed",
@@ -122,7 +122,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-qphox",
@@ -149,7 +149,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-quantumct",
@@ -182,7 +182,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-bis",
@@ -209,7 +209,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-ibm",
@@ -237,7 +237,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-telia",
@@ -272,7 +272,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-c12",
@@ -304,7 +304,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-mimit-bando",
@@ -336,7 +336,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-echoes",
@@ -363,7 +363,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-crunchbase",
@@ -390,7 +390,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-quamcore",
@@ -417,7 +417,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-egitto",
@@ -444,7 +444,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-qutech",
@@ -471,7 +471,7 @@
      "e": "università"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-planqc",
@@ -500,7 +500,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-evidim",
@@ -532,7 +532,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-google-mit",
@@ -564,7 +564,7 @@
      "e": "università"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-atom",
@@ -591,7 +591,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-eeroq",
@@ -619,7 +619,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-espresso",
@@ -647,7 +647,7 @@
      "e": "società civile"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-helios",
@@ -678,7 +678,7 @@
      "e": "impresa"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-12stati",
@@ -705,7 +705,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-grand-challenge",
@@ -734,7 +734,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-polimi",
@@ -761,7 +761,7 @@
      "e": "università"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-act",
@@ -789,7 +789,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   },
   {
    "id": "n-pasqal",
@@ -822,7 +822,7 @@
      "e": "governo"
     }
    ],
-   "codifica": "singola"
+   "codifica": "automatica"
   }
  ]
 }
