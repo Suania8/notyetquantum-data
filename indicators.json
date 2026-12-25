@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "conteggi_2025": [
   {
    "fonte": "McKinsey",
@@ -389,6 +389,42 @@
    "nota": "Nella roadmap aggiornata ad aprile 2025 la tappa è fissata al 2027; nella versione di marzo 2026 compare al 2028.",
    "nota_en": "In the roadmap updated in April 2025 the milestone is set for 2027; in the March 2026 version it appears under 2028.",
    "url_esito": "https://www.ibm.com/roadmaps/quantum/2028/"
+  },
+  {
+   "id": "p-it-pqc",
+   "chi": "Italia, strategia nazionale per la migrazione post-quantistica",
+   "chi_en": "Italy, national post-quantum migration strategy",
+   "anno": 2026,
+   "attore": "governo",
+   "c": "Completare la strategia nazionale per la crittografia post-quantistica entro la fine del 2026",
+   "c_en": "Complete the national post-quantum cryptography strategy by the end of 2026",
+   "area": "tutte",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/italy-working-to-meet-year-end-deadline-for-quantum-safe-migration-strategy-sources-say",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-pasqal-fpt",
+   "chi": "Pasqal e FPT",
+   "chi_en": "Pasqal and FPT",
+   "anno": 2027,
+   "attore": "impresa",
+   "c": "Sistema Orion Gamma da 140 qubit operativo in Vietnam",
+   "c_en": "140-qubit Orion Gamma system in operation in Vietnam",
+   "area": "ftqc",
+   "url": "https://postquantum.com/industry-news/pasqal-fpt-vietnam-quantum-computer/",
+   "stato": "aperta"
+  },
+  {
+   "id": "p-seoul",
+   "chi": "Seul, Governo metropolitano",
+   "chi_en": "Seoul Metropolitan Government",
+   "anno": 2030,
+   "attore": "governo",
+   "c": "Completare il Seoul Quantum Hub",
+   "c_en": "Complete the Seoul Quantum Hub",
+   "area": "ftqc",
+   "url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+   "stato": "aperta"
   }
  ],
  "europa_pubblico": [
@@ -463,6 +499,24 @@
    "periodo": "2023-2026",
    "periodo_en": "2023-2026",
    "url": "https://www.oecd.org/en/publications/an-overview-of-national-strategies-and-policies-for-quantum-technologies_5e55e7ab-en/full-report/component-5.html"
+  },
+  {
+   "chi": "Spagna",
+   "chi_en": "Spain",
+   "importo": "808 milioni di euro di investimento pubblico impegnato",
+   "importo_en": "€808 million in committed public investment",
+   "periodo": "2025-2030",
+   "periodo_en": "2025-2030",
+   "url": "https://cotec.es/wp-content/uploads/2026/11/Informe-Cotec_TECNOLOGIAS-CUANTICAS.pdf"
+  },
+  {
+   "chi": "Germania, BMFTR (progetto OrQa)",
+   "chi_en": "Germany, BMFTR (OrQa project)",
+   "importo": "circa 9 milioni di euro",
+   "importo_en": "about €9 million",
+   "periodo": "quattro anni, fino al 2030",
+   "periodo_en": "four years, until 2030",
+   "url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/"
   }
  ],
  "opinione": {

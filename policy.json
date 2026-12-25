@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "documenti": [
   {
    "id": "eu-quantum-act",
@@ -617,6 +617,62 @@
     "governance"
    ],
    "url": "https://pace.coe.int/files/36246/html"
+  },
+  {
+   "id": "ca-champions-2",
+   "liv": "int",
+   "paese": "CA",
+   "tipo": "programma",
+   "data": "2026-12-21",
+   "titolo": "Canadian Quantum Champions Program, Phase 2",
+   "titolo_en": "Canadian Quantum Champions Program, Phase 2",
+   "ente": "Innovation, Science and Economic Development Canada",
+   "fondi": "Fino a 200 milioni di dollari canadesi in contributi proposti",
+   "fondi_en": "Up to CAD 200 million in proposed contributions",
+   "sintesi": "Seconda fase del programma per le imprese quantistiche canadesi, aperta solo a chi ha completato la prima. Il governo la presenta come rafforzamento delle capacità di calcolo sovrane; candidature e negoziati dal 2027.",
+   "sintesi_en": "Second phase of the programme for Canadian quantum companies, open only to those that completed the first. The government presents it as strengthening sovereign computing capabilities; applications and negotiations from 2027.",
+   "frame": [
+    "sovranità",
+    "competitività"
+   ],
+   "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"
+  },
+  {
+   "id": "de-orqa",
+   "liv": "naz",
+   "paese": "DE",
+   "tipo": "programma",
+   "data": "2026-12",
+   "titolo": "OrQa, progetto nazionale sulla comunicazione quantistica",
+   "titolo_en": "OrQa, national quantum communication project",
+   "ente": "Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR)",
+   "fondi": "Circa 9 milioni di euro in quattro anni, fino al 2030",
+   "fondi_en": "About €9 million over four years, until 2030",
+   "sintesi": "Consorzio di 13 istituti coordinato da Fraunhofer IOF e PTB per individuare ostacoli scientifici, strutturali e regolatori al trasferimento della comunicazione quantistica. Il ministero lo collega alla sovranità tecnologica tedesca.",
+   "sintesi_en": "A consortium of 13 institutes coordinated by Fraunhofer IOF and PTB to identify scientific, structural and regulatory barriers to transferring quantum communication. The ministry links it to German technological sovereignty.",
+   "frame": [
+    "sovranità",
+    "infrastruttura"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/"
+  },
+  {
+   "id": "us-uscc-2026",
+   "liv": "int",
+   "paese": "US",
+   "tipo": "rapporto",
+   "data": "2026-11",
+   "titolo": "2026 Annual Report to Congress",
+   "titolo_en": "2026 Annual Report to Congress",
+   "ente": "U.S.-China Economic and Security Review Commission",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Il rapporto annuale descrive gli obiettivi quantistici del 15° piano quinquennale cinese e il rischio di dati cifrati raccolti oggi per essere decifrati in futuro. Raccomanda al Congresso di imporre la migrazione dei sistemi federali critici alla crittografia post-quantistica entro 24 mesi.",
+   "sintesi_en": "The annual report describes the quantum goals of China's 15th Five-Year Plan and the risk of encrypted data collected now to be decrypted later. It recommends that Congress require critical federal systems to migrate to post-quantum cryptography within 24 months.",
+   "frame": [
+    "sicurezza"
+   ],
+   "url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf"
   }
  ]
 }
