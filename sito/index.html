@@ -405,6 +405,11 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 .gauge{width:100%;max-width:360px;display:block;margin:0 auto}
 .gauge .nd{transform-origin:150px 150px;transition:transform 1.6s cubic-bezier(.3,1.3,.5,1)}
 .hz{position:relative;height:300px;margin-top:20px}
+.hz .pl{position:absolute;height:14px;transform:translateY(-50%);cursor:pointer}.hz .pl i{position:absolute;left:0;right:0;top:6px;height:2px;opacity:.55}
+.hz .rv{position:absolute;height:0;border-top:2px dashed var(--pink);transform:translateY(-1px)}
+.hz .fo{position:absolute;width:10px;height:10px;border-radius:50%;border:2px solid;background:var(--bg);transform:translate(-50%,-50%);cursor:pointer}
+.hz .ro{position:absolute;width:12px;height:12px;border-radius:50%;border:2px dashed var(--pink);transform:translate(-50%,-50%)}
+.hz .pm.r{transform:translate(-50%,-50%) scale(0)}.in .hz .pm.r{transform:translate(-50%,-50%) scale(1)}
 .hz .ax{position:absolute;left:0;right:0;bottom:30px;height:2px;background:var(--line)}
 .hz .y{position:absolute;bottom:0;font-size:13px;color:var(--soft);transform:translateX(-50%)}
 .hz .now{position:absolute;top:0;bottom:30px;width:2px;background:var(--pink)}
@@ -444,7 +449,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <p class="note" id="baro-t"></p></div>
 <div class="panel anim"><h3><span class="it">2. Registri narrativi</span><span class="en">2. Narrative registers</span></h3><p class="sub"><span class="it">Come vengono raccontati gli sviluppi nelle notizie, per area geografica.</span><span class="en">How developments are told in the news, by region.</span></p>
 <div class="chips tog" id="fr-r"></div><div id="frames"></div></div>
-<div class="panel wide anim"><h3><span class="it">3. Orizzonte delle promesse</span><span class="en">3. Promise horizon</span></h3><p class="sub"><span class="it">Le scadenze che governi, imprese e consulenze assegnano al futuro quantistico. Ogni punto è una promessa datata; passa sopra per leggerla.</span><span class="en">The deadlines that governments, companies and consultancies set for the quantum future. Each dot is a dated promise; hover to read it.</span></p>
+<div class="panel wide anim"><h3><span class="it">3. Orizzonte delle promesse</span><span class="en">3. Promise horizon</span></h3><p class="sub"><span class="it">Le scadenze che governi, imprese e consulenze assegnano al futuro quantistico. Ogni riga è una promessa: il cerchio vuoto segna quando è stata formulata, il punto pieno la scadenza, il tratteggio un rinvio. Passa sopra per leggerla.</span><span class="en">The deadlines that governments, companies and consultancies set for the quantum future. Each row is a promise: the hollow circle marks when it was stated, the solid dot its deadline, the dashed line a postponement. Hover to read it.</span></p>
 <div class="chips" id="hz-f"></div>
 <div class="hz" id="hz"></div>
 <p class="note" id="hz-t"></p>
@@ -605,7 +610,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <dt>Statuto della prova</dt><dd>Annuncio aziendale, atto istituzionale, pubblicazione scientifica, stima o rapporto, commento.</dd>
 <dt>Attori</dt><dd>Categoria della quadrupla elica (università, impresa, governo, società civile) e soggetti nominati.</dd>
 <dt>Bigrammi</dt><dd>Coppie di parole consecutive estratte dal testo completo degli articoli, con la loro frequenza; quelli in italiano e portoghese sono resi in inglese.</dd>
-<dt>Promesse</dt><dd>Chi promette, che cosa, entro quando, con quale stato: aperta, mantenuta, rinviata, ridimensionata, scaduta senza riscontro.</dd></dl></div>
+<dt>Promesse</dt><dd>Chi promette, che cosa, entro quando, con quale stato: aperta, mantenuta, rinviata, ridimensionata, scaduta senza riscontro. Ogni promessa porta la data in cui è stata formulata pubblicamente, al giorno o al mese. Quando la prima formulazione non è documentata si registra la data della fonte più antica trovata e la promessa viene marcata come tale, perché potrebbe essere più vecchia. Ogni spostamento della scadenza entra in un elenco di revisioni con data, scadenza precedente, nuova scadenza e fonte. Da questi campi derivano la durata dell'orizzonte, cioè gli anni fra la formulazione e la fine dell'anno di scadenza, e la storia dei rinvii.</dd></dl></div>
 <div class="en"><p>The units are the document, the news item, the science entry and the dated promise. Each unit receives the following variables.</p><dl>
 <dt>Frame</dt><dd>For documents: sovereignty, leadership, competitiveness, security, infrastructure, research, evaluation, responsibility, governance. For news: market, threshold, race, promise, leadership, sovereignty, security, delay, caution.</dd>
 <dt>Stabilisation</dt><dd>From 1 to 4: theoretical proposal, non-reviewed experiment, peer-reviewed demonstration, system in use or being deployed.</dd>
@@ -613,7 +618,7 @@ th{font-size:13px;color:var(--soft);font-weight:500}
 <dt>Status of evidence</dt><dd>Company announcement, institutional act, scientific publication, estimate or report, commentary.</dd>
 <dt>Actors</dt><dd>Quadruple helix category (university, industry, government, civil society) and named actors.</dd>
 <dt>Bigrams</dt><dd>Pairs of consecutive words extracted from the full text of the articles, with their frequency; Italian and Portuguese ones are rendered in English.</dd>
-<dt>Promises</dt><dd>Who promises what, by when, with which status: open, kept, postponed, scaled back, lapsed without confirmation.</dd></dl></div></div>
+<dt>Promises</dt><dd>Who promises what, by when, with which status: open, kept, postponed, scaled back, lapsed without confirmation. Each promise carries the date on which it was first stated in public, to the day or the month. When the first statement is not documented, the date of the earliest source found is recorded and the promise is flagged as such, since it may be older. Every shift of the deadline enters a list of revisions with its date, previous deadline, new deadline and source. These fields yield the length of the horizon, that is the years between formulation and the end of the deadline year, and the history of postponements.</dd></dl></div></div>
 <div class="panel"><h3><span class="it">Codifica automatica supervisionata</span><span class="en">Supervised automatic coding</span></h3>
 <div class="it"><p>Le variabili del codebook derivano dal quadro teorico dell'osservatorio, cioè dalla sociologia della scienza e delle tecnologie, dalla sociologia delle aspettative e dalla quadrupla elica, e sono state definite prima della raccolta con criteri e livelli espliciti. La responsabile scientifica ha annotato manualmente un insieme di unità, scelto in modo da coprire tutti i valori di ciascuna variabile compresi i casi di confine. Le definizioni, le regole di decisione e questi esempi annotati costituiscono le istruzioni del codificatore automatico, un modello linguistico.</p><p>Prima dell'uso la codifica automatica è stata confrontata con quella manuale su unità non impiegate per istruire il modello. La codifica automatica è stata estesa al corpus e alle rilevazioni settimanali solo dopo aver verificato la concordanza con le annotazioni manuali.</p><p>Il codificatore lavora sotto un vincolo. Quando un'unità non rientra con chiarezza in un solo valore, perché due livelli contigui sono entrambi plausibili oppure perché la fonte e le regole non bastano a decidere, segnala il dubbio invece di risolverlo da solo. Le unità segnalate passano alla responsabile scientifica, che stabilisce la codifica e, quando il caso lo richiede, precisa le regole del codebook per le rilevazioni successive. Le note interpretative sono scritte e firmate dalla responsabile scientifica.</p></div>
 <div class="en"><p>The codebook variables derive from the observatory's theoretical framework, namely the sociology of science and technology, the sociology of expectations and the quadruple helix, and were defined before data collection with explicit criteria and levels. The scientific lead manually annotated a set of units, selected to cover every value of each variable including borderline cases. The definitions, the decision rules and these annotated examples make up the instructions of the automatic coder, a language model.</p><p>Before use, the automatic coding was compared with the manual coding on units not used to instruct the model. Automatic coding was extended to the corpus and to the weekly updates only after its agreement with the manual annotations had been checked.</p><p>The coder works under one constraint. When a unit does not clearly fall into a single value, because two adjacent levels are equally plausible or because the source and the rules are not enough to decide, it flags the doubt instead of resolving it on its own. Flagged units go to the scientific lead, who settles the coding and, where the case calls for it, refines the codebook rules for later updates. Interpretive notes are written and signed by the scientific lead.</p></div></div>
@@ -972,17 +977,27 @@ $('baro-k').innerHTML=`<div><b class="acc">${b.p}%</b>${L('notizie in registro e
 $('baro-t').textContent=b.p>=60?L('Il racconto pubblico della settimana è dominato da soglie, corse e mercati, mentre ciò che raccontano resta in gran parte allo stadio di annuncio o di laboratorio.','This week\'s public story is dominated by thresholds, races and markets, while what they report remains largely at the stage of announcement or lab.'):b.p>=35?L('Registro misto: le notizie alternano promesse e richiami istituzionali o critici.','Mixed register: news alternates promises with institutional or critical notes.'):L('Prevale un registro riflessivo: ritardi, cautele e valutazioni.','A reflexive register prevails: lags, caution and assessments.');
 $('fr-r').innerHTML=[['tutte',L('Tutte','All')],['ue',L('Europa','Europe')],['it',L('Italia','Italy')],['int',L('Internazionale','International')]].map(x=>`<button type="button" class="chip" data-r="${x[0]}" aria-pressed="${frR===x[0]}">${esc(x[1])}</button>`).join('');
 frames();
-const years=[2023,2036],xp=y=>(y-years[0])/(years[1]-years[0])*100;
-const now=today.getFullYear()+today.getMonth()/12;
+const years=[2020,2037],xp=y=>(y-years[0])/(years[1]-years[0])*100;
+const now=today.getFullYear()+(today.getMonth()+today.getDate()/31)/12;
 const AC={governo:'var(--sky)',impresa:'var(--pink)',consulenza:'var(--int)'};
 $('hz-f').innerHTML=[['tutti',L('Tutti','All')],['governo',ACT('governo')],['impresa',ACT('impresa')],['consulenza',ACT('consulenza')]].map(x=>`<button type="button" class="chip" data-f="${x[0]}" aria-pressed="${hzF===x[0]}">${esc(x[1])}</button>`).join('');
-const P=IND.promesse.filter(p=>hzF==='tutti'||p.attore===hzF);
-const st={};let h='';for(let y=years[0]+1;y<=years[1];y+=2)h+=`<div class="y" style="left:${xp(y)}%">${y}</div>`;
+const P=IND.promesse.filter(p=>hzF==='tutti'||p.attore===hzF).slice().sort((a,b)=>fDec(a)-fDec(b)||a.anno-b.anno);
+const RH=24,top0=14,HZH=top0+P.length*RH+40;$('hz').style.height=HZH+'px';
+const stp=($('hz').clientWidth||900)<600?4:2;let h='';for(let y=years[0];y<years[1];y++)h+=`<div class="y" style="left:${xp(y+.5)}%">${y%stp===0?y:''}</div>`;
 h+=`<div class="ax"></div><div class="now" style="left:${xp(now)}%"><span>${L('oggi','today')}</span></div>`;
-h+=P.map((p,i)=>{const n=st[p.anno]=(st[p.anno]||0)+1;return `<a class="pm" href="${esc(p.url)}" target="_blank" rel="noopener" style="left:${xp(p.anno)}%;bottom:${30+12+(n-1)*30}px;background:${AC[p.attore]};${stOf(p)!=='aperta'?`box-shadow:0 0 0 3px ${ST[stOf(p)][2]};`:''}transition-delay:${i*70}ms" data-tip="<b>${p.anno} · ${esc(F(p,'chi'))}</b><br>${esc(F(p,'c'))}<br><span style='color:${ST[stOf(p)][2]}'>${esc(L(ST[stOf(p)][0],ST[stOf(p)][1]))}</span>${p.nota?'<br>'+esc(F(p,'nota')):''}" aria-label="${esc(F(p,'c'))}"></a>`}).join('');
+h+=P.map((p,i)=>{const y=top0+i*RH+RH/2,f=fDec(p),dx=p.anno+.5,c=AC[p.attore],s=stOf(p),tp=tipP(p);
+const rv=(p.revisioni||[]).map(r=>`<div class="rv" style="left:${xp(Math.min(r.da,r.a)+.5)}%;width:${Math.abs(xp(r.a)-xp(r.da))}%;top:${y}px"></div><div class="ro" style="left:${xp(r.da+.5)}%;top:${y}px"></div>`).join('');
+const st0=(p.revisioni&&p.revisioni.length)?Math.min(dx,...p.revisioni.map(r=>r.da+.5)):dx;
+return `<div class="pl" data-tip="${tp}" style="left:${xp(f)}%;width:${Math.max(0,xp(st0)-xp(f))}%;top:${y}px"><i style="background:${c}"></i></div>${rv}<span class="fo" data-tip="${tp}" style="left:${xp(f)}%;top:${y}px;border-color:${c}"></span><a class="pm r" href="${esc(p.url)}" target="_blank" rel="noopener" style="left:${xp(dx)}%;top:${y}px;width:16px;height:16px;background:${c};${s!=='aperta'?`box-shadow:0 0 0 3px ${ST[s][2]};`:''}transition-delay:${i*50}ms" data-tip="${tp}" aria-label="${esc(F(p,'c'))}"></a>`}).join('');
 $('hz').innerHTML=h;
 const by=IND.promesse.filter(p=>p.anno===2030).length;
-$('hz-t').textContent=L(`${by} promesse su ${IND.promesse.length} convergono sul 2030. La scadenza comune funziona come dispositivo di coordinamento: allinea governi e imprese su un orizzonte che nessuna scheda scientifica ha ancora reso raggiungibile.`,`${by} of ${IND.promesse.length} promises converge on 2030. The shared deadline works as a coordination device, aligning governments and companies on a horizon that no science entry has yet made reachable.`);
+const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length?(a.length%2?a[m]:(a[m-1]+a[m])/2):0};
+const DUR=g=>IND.promesse.filter(p=>p.formulata&&(!g||p.attore===g)).map(durP);
+const nfm=x=>x.toLocaleString(LANG==='en'?'en-GB':'it-IT',{maximumFractionDigits:1});
+const nFonte=IND.promesse.filter(p=>p.formulata_tipo==='fonte').length;
+const RV=IND.promesse.flatMap(p=>(p.revisioni||[]).map(r=>({p,r})));
+const rvTxt=RV.length?RV.map(({p,r})=>L(`${p.chi} ha spostato la scadenza dal ${r.da} al ${r.a} (${fmtD(r.data)}), dopo averla fissata ${fmtD(p.formulata)}.`,`${p.chi_en||p.chi} moved the deadline from ${r.da} to ${r.a} (${fmtD(r.data)}), having set it ${String(p.formulata).split('-').length>2?'on':'in'} ${fmtD(p.formulata)}.`)).join(' '):'';
+$('hz-t').textContent=L(`Fra il momento in cui una promessa viene formulata e la fine dell'anno di scadenza passano in mediana ${nfm(med(DUR()))} anni: ${nfm(med(DUR('governo')))} per i governi, ${nfm(med(DUR('impresa')))} per le imprese. ${by} promesse su ${IND.promesse.length} convergono sul 2030, anche quando sono state formulate a distanza di anni l'una dall'altra; la scadenza comune funziona come dispositivo di coordinamento. ${rvTxt} Per ${nFonte} promesse la data disponibile è quella della fonte più antica trovata e la formulazione potrebbe essere precedente.`,`Between the moment a promise is stated and the end of its deadline year, the median span is ${nfm(med(DUR()))} years: ${nfm(med(DUR('governo')))} for governments, ${nfm(med(DUR('impresa')))} for companies. ${by} of ${IND.promesse.length} promises converge on 2030, even when they were stated years apart; the shared deadline works as a coordination device. ${rvTxt} For ${nFonte} promises the available date is that of the earliest source found, so the first statement may be older.`);
 const ac={università:0,impresa:0,governo:0,'società civile':0};NEWS.notizie.forEach(n=>n.attori.forEach(a=>{if(a in ac)ac[a]++}));
 const am=Math.max(...Object.values(ac));
 $('hx').innerHTML=Object.entries(ac).map(([k,v])=>`<div class="${v<=1?'z':''}" style="--h:${v/am*100}%"><b>${v}</b><span>${esc(ACT(k))}</span></div>`).join('');
@@ -991,6 +1006,14 @@ ledger();actornet();trends();reader();reveal();
 }
 
 const ST={aperta:['Aperta','Open','var(--soft)'],mantenuta:['Mantenuta','Kept','#5fd3a6'],rinviata:['Rinviata','Postponed','var(--pink)'],ridimensionata:['Ridimensionata','Scaled back','#f4c95d'],scaduta:['Scaduta senza riscontro','Lapsed without confirmation','#f4c95d']};
+const fDec=p=>{const f=(p.formulata||String(p.anno)).split('-').map(Number);return f[0]+((f[1]||1)-1+((f[2]||15)-1)/31)/12};
+const durP=p=>(p.anno+1)-fDec(p);
+const MES=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmtD=d=>{if(!d)return '';const f=String(d).split('-').map(Number);return LANG==='en'?(f[2]?f[2]+' ':'')+(f[1]?MON[f[1]-1]+' ':'')+f[0]:(f[2]?'il '+f[2]+' ':'a ')+(f[1]?MES[f[1]-1]+' ':'')+f[0]};
+const tipP=p=>{const s=stOf(p),fu=p.formulata_tipo==='fonte'?L(' (fonte più antica trovata)',' (earliest source found)'):'';
+let t=`<b>${p.anno} · ${esc(F(p,'chi'))}</b><br>${esc(F(p,'c'))}<br>${esc(L('Formulata','Stated'))} ${esc(fmtD(p.formulata).replace(/^(il |a )/,''))}${esc(fu)} · ${esc(L('orizzonte','horizon'))} ${esc(durP(p).toLocaleString(LANG==='en'?'en-GB':'it-IT',{maximumFractionDigits:1}))} ${esc(L('anni','years'))}`;
+(p.revisioni||[]).forEach(r=>{t+=`<br>${esc(L('Rinvio','Postponed'))}: ${r.da} → ${r.a} (${esc(fmtD(r.data).replace(/^(il |a )/,''))})`});
+t+=`<br><span style='color:${ST[s][2]}'>${esc(L(ST[s][0],ST[s][1]))}</span>${p.nota?'<br>'+esc(F(p,'nota')):''}`;return esc(t)};
 const stOf=p=>{const s=p.stato||'aperta';return s==='aperta'&&p.anno<today.getFullYear()?'scaduta':s};
 function ledger(){
 $('lg-st').innerHTML=Object.keys(ST).map(k=>`<span><i style="background:${ST[k][2]}"></i>${esc(L(ST[k][0],ST[k][1]))} · ${IND.promesse.filter(p=>stOf(p)===k).length}</span>`).join('');

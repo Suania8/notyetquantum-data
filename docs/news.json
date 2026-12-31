@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-25",
  "temi": [
   {
    "id": "act",
@@ -38,6 +38,2333 @@
   }
  ],
  "notizie": [
+  {
+   "id": "n-whatsapp-pqc",
+   "data": "2026-12-23",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "WhatsApp avvia la crittografia ibrida post-quantistica per le chat individuali",
+   "t_en": "WhatsApp begins rolling out hybrid post-quantum encryption for one-to-one chats",
+   "fonte": "The Hacker News",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "stab": 4,
+   "imm": 2,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Meta",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "post-quantum protection",
+     3
+    ],
+    [
+     "end-to-end encryption",
+     3
+    ],
+    [
+     "begun rolling",
+     2
+    ],
+    [
+     "hybrid post-quantum",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "one-on-one chats",
+     1
+    ],
+    [
+     "parent company",
+     1
+    ],
+    [
+     "company meta",
+     1
+    ],
+    [
+     "upgrade pairs",
+     1
+    ],
+    [
+     "existing encryption",
+     1
+    ],
+    [
+     "newer methods",
+     1
+    ],
+    [
+     "methods designed",
+     1
+    ],
+    [
+     "withstand future",
+     1
+    ],
+    [
+     "future quantum",
+     1
+    ],
+    [
+     "chats recorded",
+     1
+    ],
+    [
+     "encrypted end-to-end",
+     1
+    ],
+    [
+     "provides quantum-resistant",
+     1
+    ],
+    [
+     "quantum-resistant protection",
+     1
+    ],
+    [
+     "work extends",
+     1
+    ],
+    [
+     "message encryption",
+     1
+    ],
+    [
+     "encryption itself",
+     1
+    ],
+    [
+     "one-to-one messages",
+     1
+    ],
+    [
+     "announcement does",
+     1
+    ],
+    [
+     "many chats",
+     1
+    ],
+    [
+     "tell whether",
+     1
+    ],
+    [
+     "particular conversation",
+     1
+    ],
+    [
+     "messaging services",
+     1
+    ],
+    [
+     "capable quantum",
+     1
+    ],
+    [
+     "computer exists",
+     1
+    ],
+    [
+     "recorded traffic",
+     1
+    ],
+    [
+     "company tied",
+     1
+    ],
+    [
+     "faster schedule",
+     1
+    ],
+    [
+     "recent ai-assisted",
+     1
+    ],
+    [
+     "ai-assisted cryptanalysis",
+     1
+    ],
+    [
+     "estimated security",
+     1
+    ],
+    [
+     "security margins",
+     1
+    ],
+    [
+     "encryption standards",
+     1
+    ],
+    [
+     "migration update",
+     1
+    ],
+    [
+     "break encryption",
+     1
+    ],
+    [
+     "government warning",
+     1
+    ],
+    [
+     "white house",
+     1
+    ],
+    [
+     "national cyber",
+     1
+    ],
+    [
+     "cyber director",
+     1
+    ],
+    [
+     "recent frontier",
+     1
+    ],
+    [
+     "solved previously",
+     1
+    ],
+    [
+     "previously unsolved",
+     1
+    ],
+    [
+     "unsolved math",
+     1
+    ],
+    [
+     "math problems",
+     1
+    ],
+    [
+     "widespread threat",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 695,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-key4biz-pqc",
+   "data": "2026-12-23",
+   "reg": "it",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "La migrazione post-quantistica può costare all'Italia fino a 2,2 miliardi di euro",
+   "t_en": "Post-quantum migration could cost Italy up to €2.2 billion",
+   "fonte": "Key4biz",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://www.key4biz.it/quantum-in-italia-la-migrazione-post-quantistica-puo-costare-fino-a-22-miliardi/596262/",
+   "stab": 1,
+   "imm": 2,
+   "prova": "stima",
+   "soggetti": [
+    {
+     "n": "BCG",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computing",
+     3
+    ],
+    [
+     "cryptographic vulnerabilities",
+     2
+    ],
+    [
+     "artificial intelligence",
+     2
+    ],
+    [
+     "logical qubits",
+     2
+    ],
+    [
+     "post-quantum cryptography",
+     1
+    ],
+    [
+     "boston consulting",
+     1
+    ],
+    [
+     "consulting group",
+     1
+    ],
+    [
+     "critical data",
+     1
+    ],
+    [
+     "regulatory deadlines",
+     1
+    ],
+    [
+     "cryptographic inventory",
+     1
+    ],
+    [
+     "corporate strategies",
+     1
+    ],
+    [
+     "large companies",
+     1
+    ],
+    [
+     "pilot projects",
+     1
+    ],
+    [
+     "algorithmic breakthroughs",
+     1
+    ],
+    [
+     "machine learning",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 643,
+    "lingua": "it",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-uscc",
+   "data": "2026-12-22",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Il rapporto della commissione USA-Cina al Congresso descrive le ambizioni quantistiche cinesi, dai sottomarini ai dati raccolti oggi per decifrarli domani",
+   "t_en": "The US-China commission's report to Congress outlines China's quantum ambitions, from submarine detection to data harvested now for later decryption",
+   "fonte": "The Quantum Insider",
+   "frame": "sicurezza",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "USCC",
+     "e": "governo"
+    },
+    {
+     "n": "Governo cinese",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 1 o 2: il rapporto combina stime sulle capacità cinesi e raccomandazioni al Congresso non ancora adottate",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     10
+    ],
+    [
+     "quantum computers",
+     6
+    ],
+    [
+     "fault-tolerant quantum",
+     3
+    ],
+    [
+     "quantum communication",
+     3
+    ],
+    [
+     "quantum sensors",
+     3
+    ],
+    [
+     "intelligence agencies",
+     3
+    ],
+    [
+     "quantum ambitions",
+     3
+    ],
+    [
+     "quantum sensing",
+     3
+    ],
+    [
+     "artificial intelligence",
+     3
+    ],
+    [
+     "commission writes",
+     3
+    ],
+    [
+     "quantum insider",
+     3
+    ],
+    [
+     "national security",
+     2
+    ],
+    [
+     "annual report",
+     2
+    ],
+    [
+     "encrypted information",
+     2
+    ],
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "post-quantum risk",
+     2
+    ],
+    [
+     "coming faster",
+     2
+    ],
+    [
+     "federal response",
+     2
+    ],
+    [
+     "response does",
+     2
+    ],
+    [
+     "yet match",
+     2
+    ],
+    [
+     "cryptographically relevant",
+     2
+    ],
+    [
+     "relevant quantum",
+     2
+    ],
+    [
+     "investigating quantum",
+     2
+    ],
+    [
+     "american submarines",
+     2
+    ],
+    [
+     "intelligence collected",
+     2
+    ],
+    [
+     "latest five-year",
+     2
+    ],
+    [
+     "development plan",
+     2
+    ],
+    [
+     "five-year plan",
+     2
+    ],
+    [
+     "integrated space-ground",
+     2
+    ],
+    [
+     "space-ground quantum",
+     2
+    ],
+    [
+     "communication network",
+     2
+    ],
+    [
+     "quantum systems",
+     2
+    ],
+    [
+     "commission reports",
+     2
+    ],
+    [
+     "harvest now",
+     2
+    ],
+    [
+     "decrypt later",
+     2
+    ],
+    [
+     "sensitive information",
+     2
+    ],
+    [
+     "intelligence officers",
+     2
+    ],
+    [
+     "state security",
+     2
+    ],
+    [
+     "military operators",
+     2
+    ],
+    [
+     "including submarines",
+     2
+    ],
+    [
+     "cryptographic standards",
+     2
+    ],
+    [
+     "federal government",
+     2
+    ],
+    [
+     "global quantum",
+     2
+    ],
+    [
+     "national quantum",
+     1
+    ],
+    [
+     "technology ambitions",
+     1
+    ],
+    [
+     "pursuing fault-tolerant",
+     1
+    ],
+    [
+     "integrated satellite",
+     1
+    ],
+    [
+     "terrestrial quantum",
+     1
+    ],
+    [
+     "communication networks",
+     1
+    ],
+    [
+     "advanced quantum",
+     1
+    ],
+    [
+     "intelligence advantages",
+     1
+    ],
+    [
+     "congressional commission",
+     1
+    ],
+    [
+     "security risks",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 1682,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-canada-champions",
+   "data": "2026-12-21",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Il Canada propone fino a 200 milioni di dollari canadesi per la seconda fase del programma Quantum Champions",
+   "t_en": "Canada proposes up to CAD 200 million for phase two of the Quantum Champions Program",
+   "fonte": "Vanguard Defence",
+   "frame": "sovranità",
+   "attori": [
+    "governo",
+    "impresa"
+   ],
+   "url": "https://www.vanguarddefence.ca/p/ottawa-proposes-up-to-200-million-for-next-phase-of-quantum-program",
+   "stab": 2,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo canadese",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computing",
+     10
+    ],
+    [
+     "fault-tolerant quantum",
+     4
+    ],
+    [
+     "defence industrial",
+     4
+    ],
+    [
+     "industrial strategy",
+     4
+    ],
+    [
+     "canadian quantum",
+     3
+    ],
+    [
+     "national security",
+     3
+    ],
+    [
+     "quantum technologies",
+     3
+    ],
+    [
+     "quantum champions",
+     2
+    ],
+    [
+     "champions program",
+     2
+    ],
+    [
+     "support canadian",
+     2
+    ],
+    [
+     "canadian companies",
+     2
+    ],
+    [
+     "sovereign capability",
+     2
+    ],
+    [
+     "advanced materials",
+     2
+    ],
+    [
+     "strengthen canada",
+     2
+    ],
+    [
+     "program page",
+     2
+    ],
+    [
+     "companies moving",
+     1
+    ],
+    [
+     "government ties",
+     1
+    ],
+    [
+     "federal government",
+     1
+    ],
+    [
+     "government intends",
+     1
+    ],
+    [
+     "proposed contributions",
+     1
+    ],
+    [
+     "economic development",
+     1
+    ],
+    [
+     "development canada",
+     1
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "digital innovation",
+     1
+    ],
+    [
+     "innovation minister",
+     1
+    ],
+    [
+     "minister evan",
+     1
+    ],
+    [
+     "evan solomon",
+     1
+    ],
+    [
+     "industry minister",
+     1
+    ],
+    [
+     "minister melanie",
+     1
+    ],
+    [
+     "melanie joly",
+     1
+    ],
+    [
+     "joly announced",
+     1
+    ],
+    [
+     "ised describes",
+     1
+    ],
+    [
+     "key initiative",
+     1
+    ],
+    [
+     "domestic quantum",
+     1
+    ],
+    [
+     "computing sector",
+     1
+    ],
+    [
+     "strengthen national",
+     1
+    ],
+    [
+     "building fault-tolerant",
+     1
+    ],
+    [
+     "help canada",
+     1
+    ],
+    [
+     "canada shape",
+     1
+    ],
+    [
+     "world stays",
+     1
+    ],
+    [
+     "stays secure",
+     1
+    ],
+    [
+     "quantum era",
+     1
+    ],
+    [
+     "systems canadians",
+     1
+    ],
+    [
+     "canadians rely",
+     1
+    ],
+    [
+     "quantum-safe encryption",
+     1
+    ],
+    [
+     "strategy lists",
+     1
+    ],
+    [
+     "digital systems",
+     1
+    ],
+    [
+     "systems sovereign",
+     1
+    ],
+    [
+     "ised release",
+     1
+    ],
+    [
+     "computing technologies",
+     1
+    ],
+    [
+     "defence applications",
+     1
+    ],
+    [
+     "applications including",
+     1
+    ],
+    [
+     "including cryptography",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 707,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-orqa",
+   "data": "2026-12-21",
+   "reg": "ue",
+   "area": "politiche",
+   "temi": [
+    "sicurezza",
+    "capitale"
+   ],
+   "t": "La Germania finanzia con 9 milioni di euro OrQa, progetto sulla comunicazione quantistica",
+   "t_en": "Germany funds OrQa, a €9 million quantum communication project",
+   "fonte": "The Quantum Insider",
+   "frame": "sovranità",
+   "attori": [
+    "governo",
+    "università"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "BMFTR",
+     "e": "governo"
+    },
+    {
+     "n": "Fraunhofer IOF",
+     "e": "università"
+    },
+    {
+     "n": "PTB",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum communication",
+     8
+    ],
+    [
+     "research results",
+     5
+    ],
+    [
+     "practical applications",
+     3
+    ],
+    [
+     "quantum communications",
+     3
+    ],
+    [
+     "communications ecosystem",
+     3
+    ],
+    [
+     "quantenkommunikation deutschland",
+     3
+    ],
+    [
+     "joint project",
+     2
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "secure digital",
+     2
+    ],
+    [
+     "project aims",
+     2
+    ],
+    [
+     "innovation ecosystem",
+     2
+    ],
+    [
+     "develop approaches",
+     2
+    ],
+    [
+     "technological sovereignty",
+     2
+    ],
+    [
+     "hightech agenda",
+     2
+    ],
+    [
+     "agenda deutschland",
+     2
+    ],
+    [
+     "dachprojekt quantenkommunikation",
+     2
+    ],
+    [
+     "technology transfer",
+     2
+    ],
+    [
+     "project orqa",
+     1
+    ],
+    [
+     "bundesministerium für",
+     1
+    ],
+    [
+     "für forschung",
+     1
+    ],
+    [
+     "technologie und",
+     1
+    ],
+    [
+     "und raumfahrt",
+     1
+    ],
+    [
+     "thereby supporting",
+     1
+    ],
+    [
+     "faster transfer",
+     1
+    ],
+    [
+     "important building",
+     1
+    ],
+    [
+     "building block",
+     1
+    ],
+    [
+     "digital infrastructure",
+     1
+    ],
+    [
+     "excellent position",
+     1
+    ],
+    [
+     "outstanding research",
+     1
+    ],
+    [
+     "initial quantum",
+     1
+    ],
+    [
+     "turn research",
+     1
+    ],
+    [
+     "research findings",
+     1
+    ],
+    [
+     "concrete applications",
+     1
+    ],
+    [
+     "closer cooperation",
+     1
+    ],
+    [
+     "stakeholders involved",
+     1
+    ],
+    [
+     "orqa comes",
+     1
+    ],
+    [
+     "jointly identify",
+     1
+    ],
+    [
+     "identify scientific",
+     1
+    ],
+    [
+     "regulatory barriers",
+     1
+    ],
+    [
+     "barriers within",
+     1
+    ],
+    [
+     "thereby support",
+     1
+    ],
+    [
+     "key technology",
+     1
+    ],
+    [
+     "further development",
+     1
+    ],
+    [
+     "digital communications",
+     1
+    ],
+    [
+     "communications infrastructures",
+     1
+    ],
+    [
+     "protecting sensitive",
+     1
+    ],
+    [
+     "sensitive data",
+     1
+    ],
+    [
+     "meaningful contribution",
+     1
+    ],
+    [
+     "federal cabinet",
+     1
+    ],
+    [
+     "strategic importance",
+     1
+    ],
+    [
+     "various stakeholders",
+     1
+    ],
+    [
+     "innovation chain",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 679,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-pasqal-fpt",
+   "data": "2026-12-21",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "FPT acquista un computer Pasqal da 140 qubit per il Vietnam, ma ne diventerà proprietaria solo nel 2033",
+   "t_en": "FPT buys a 140-qubit Pasqal computer for Vietnam but will only own it in 2033",
+   "fonte": "PostQuantum",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://postquantum.com/industry-news/pasqal-fpt-vietnam-quantum-computer/",
+   "stab": 2,
+   "imm": 2,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Pasqal",
+     "e": "impresa"
+    },
+    {
+     "n": "FPT",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 2 o 3: accordo firmato con valore minimo dichiarato in un deposito SEC, ma consegna, pagamenti e proprietà sono rinviati",
+   "bigrammi": [
+    [
+     "quantum computers",
+     6
+    ],
+    [
+     "quantum computing",
+     3
+    ],
+    [
+     "minimum value",
+     3
+    ],
+    [
+     "orion gamma",
+     3
+    ],
+    [
+     "ordinary computers",
+     3
+    ],
+    [
+     "computing center",
+     2
+    ],
+    [
+     "computing services",
+     2
+    ],
+    [
+     "companies plan",
+     2
+    ],
+    [
+     "fpt wants",
+     2
+    ],
+    [
+     "materials simulation",
+     2
+    ],
+    [
+     "vietnamese researchers",
+     2
+    ],
+    [
+     "pasqal lists",
+     2
+    ],
+    [
+     "whether fpt",
+     2
+    ],
+    [
+     "pasqal didn",
+     2
+    ],
+    [
+     "eurohpc expected",
+     2
+    ],
+    [
+     "get access",
+     2
+    ],
+    [
+     "vietnamese technology",
+     1
+    ],
+    [
+     "technology company",
+     1
+    ],
+    [
+     "company fpt",
+     1
+    ],
+    [
+     "french quantum",
+     1
+    ],
+    [
+     "computer maker",
+     1
+    ],
+    [
+     "maker pasqal",
+     1
+    ],
+    [
+     "pasqal announced",
+     1
+    ],
+    [
+     "140-qubit quantum",
+     1
+    ],
+    [
+     "companies expect",
+     1
+    ],
+    [
+     "seven-year agreement",
+     1
+    ],
+    [
+     "sell quantum",
+     1
+    ],
+    [
+     "pasqal gave",
+     1
+    ],
+    [
+     "same day",
+     1
+    ],
+    [
+     "exchange commission",
+     1
+    ],
+    [
+     "legal owner",
+     1
+    ],
+    [
+     "owner until",
+     1
+    ],
+    [
+     "third quarter",
+     1
+    ],
+    [
+     "fpt must",
+     1
+    ],
+    [
+     "required export",
+     1
+    ],
+    [
+     "export licenses",
+     1
+    ],
+    [
+     "regulatory approvals",
+     1
+    ],
+    [
+     "approvals must",
+     1
+    ],
+    [
+     "low-to-mid-teens millions",
+     1
+    ],
+    [
+     "machine time",
+     1
+    ],
+    [
+     "services above",
+     1
+    ],
+    [
+     "annual minimum",
+     1
+    ],
+    [
+     "companies agreed",
+     1
+    ],
+    [
+     "current model",
+     1
+    ],
+    [
+     "neutral-atom system",
+     1
+    ],
+    [
+     "system whose",
+     1
+    ],
+    [
+     "whose qubits",
+     1
+    ],
+    [
+     "single atoms",
+     1
+    ],
+    [
+     "atoms held",
+     1
+    ],
+    [
+     "graphics processors",
+     1
+    ],
+    [
+     "another french",
+     1
+    ],
+    [
+     "french company",
+     1
+    ],
+    [
+     "supply vietnam",
+     1
+    ],
+    [
+     "quang trung",
+     1
+    ],
+    [
+     "trung university",
+     1
+    ],
+    [
+     "cloud company",
+     1
+    ],
+    [
+     "fpt smart",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 1168,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-ai-crittoanalisi",
+   "data": "2026-12-21",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Anthropic e OpenAI vietano l'uso dei loro modelli per attaccare la crittografia, mentre l'NSA valuta restrizioni",
+   "t_en": "Anthropic and OpenAI ban the use of their models to attack cryptography as the NSA weighs restrictions",
+   "fonte": "PostQuantum",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://postquantum.com/quantum-policy/ai-cryptanalysis-restrictions-nsa/",
+   "stab": 4,
+   "imm": 3,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Anthropic",
+     "e": "impresa"
+    },
+    {
+     "n": "OpenAI",
+     "e": "impresa"
+    },
+    {
+     "n": "NSA",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "cryptography research",
+     5
+    ],
+    [
+     "outside researchers",
+     3
+    ],
+    [
+     "ai-powered cryptography",
+     3
+    ],
+    [
+     "algebraic geometry",
+     3
+    ],
+    [
+     "post-quantum algorithms",
+     2
+    ],
+    [
+     "national security",
+     2
+    ],
+    [
+     "government rule",
+     2
+    ],
+    [
+     "written policies",
+     2
+    ],
+    [
+     "filters trigger",
+     2
+    ],
+    [
+     "reuters report",
+     2
+    ],
+    [
+     "foreign intelligence",
+     2
+    ],
+    [
+     "intelligence services",
+     2
+    ],
+    [
+     "axios reported",
+     2
+    ],
+    [
+     "lyubashevsky signed",
+     2
+    ],
+    [
+     "nist lists",
+     2
+    ],
+    [
+     "zhang posted",
+     2
+    ],
+    [
+     "openai banned",
+     2
+    ],
+    [
+     "banned him",
+     2
+    ],
+    [
+     "anthropic published",
+     2
+    ],
+    [
+     "hugging face",
+     2
+    ],
+    [
+     "end date",
+     2
+    ],
+    [
+     "companies should",
+     2
+    ],
+    [
+     "updated december",
+     1
+    ],
+    [
+     "pilot program",
+     1
+    ],
+    [
+     "extend access",
+     1
+    ],
+    [
+     "four days",
+     1
+    ],
+    [
+     "barred customers",
+     1
+    ],
+    [
+     "develop attacks",
+     1
+    ],
+    [
+     "similar ban",
+     1
+    ],
+    [
+     "same day",
+     1
+    ],
+    [
+     "releasing cryptographic",
+     1
+    ],
+    [
+     "cryptographic findings",
+     1
+    ],
+    [
+     "bans remain",
+     1
+    ],
+    [
+     "neither company",
+     1
+    ],
+    [
+     "cover attacks",
+     1
+    ],
+    [
+     "security agency",
+     1
+    ],
+    [
+     "urged operators",
+     1
+    ],
+    [
+     "security systems",
+     1
+    ],
+    [
+     "algorithms immediately",
+     1
+    ],
+    [
+     "considering limits",
+     1
+    ],
+    [
+     "rule putting",
+     1
+    ],
+    [
+     "openai introduced",
+     1
+    ],
+    [
+     "joint statement",
+     1
+    ],
+    [
+     "separately found",
+     1
+    ],
+    [
+     "found weaknesses",
+     1
+    ],
+    [
+     "internet cryptography",
+     1
+    ],
+    [
+     "testing unreleased",
+     1
+    ],
+    [
+     "unreleased models",
+     1
+    ],
+    [
+     "usage policy",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 2452,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-india-chip",
+   "data": "2026-12-21",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "capitale"
+   ],
+   "t": "L'Andhra Pradesh presenta ad Amaravati il primo chip quantistico progettato in India",
+   "t_en": "Andhra Pradesh unveils in Amaravati the first quantum chip designed in India",
+   "fonte": "The Quantum Insider",
+   "frame": "leadership",
+   "attori": [
+    "governo",
+    "impresa",
+    "università"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo dell'Andhra Pradesh",
+     "e": "governo"
+    },
+    {
+     "n": "IBM",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [
+    [
+     "quantum computers",
+     4
+    ],
+    [
+     "quantum technologies",
+     3
+    ],
+    [
+     "siliconindia reported",
+     2
+    ],
+    [
+     "amaravati quantum",
+     2
+    ],
+    [
+     "united states",
+     2
+    ],
+    [
+     "domestically designed",
+     1
+    ],
+    [
+     "designed quantum",
+     1
+    ],
+    [
+     "quantum chip",
+     1
+    ],
+    [
+     "andhra pradesh",
+     1
+    ],
+    [
+     "chief minister",
+     1
+    ],
+    [
+     "chandrababu naidu",
+     1
+    ],
+    [
+     "packaged quantum",
+     1
+    ],
+    [
+     "quantum processor",
+     1
+    ],
+    [
+     "quantum leap",
+     1
+    ],
+    [
+     "leap day",
+     1
+    ],
+    [
+     "day event",
+     1
+    ],
+    [
+     "same event",
+     1
+    ],
+    [
+     "quantum valley",
+     1
+    ],
+    [
+     "state government",
+     1
+    ],
+    [
+     "technology hub",
+     1
+    ],
+    [
+     "building local",
+     1
+    ],
+    [
+     "local capabilities",
+     1
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "benchmark national",
+     1
+    ],
+    [
+     "national programmes",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ],
+    [
+     "domestic ecosystems",
+     1
+    ],
+    [
+     "intelligence platform",
+     1
+    ],
+    [
+     "flag off",
+     1
+    ],
+    [
+     "off export",
+     1
+    ],
+    [
+     "export orders",
+     1
+    ],
+    [
+     "quantum systems",
+     1
+    ],
+    [
+     "international buyers",
+     1
+    ],
+    [
+     "outlet listed",
+     1
+    ],
+    [
+     "open quantum",
+     1
+    ],
+    [
+     "quantum foundry",
+     1
+    ],
+    [
+     "amaravati among",
+     1
+    ],
+    [
+     "main announcements",
+     1
+    ],
+    [
+     "let indian",
+     1
+    ],
+    [
+     "indian startups",
+     1
+    ],
+    [
+     "researchers produce",
+     1
+    ],
+    [
+     "produce quantum",
+     1
+    ],
+    [
+     "quantum chips",
+     1
+    ],
+    [
+     "chips within",
+     1
+    ],
+    [
+     "manufacturing facilities",
+     1
+    ],
+    [
+     "facilities abroad",
+     1
+    ],
+    [
+     "locally developed",
+     1
+    ],
+    [
+     "developed quantum",
+     1
+    ],
+    [
+     "quantum control",
+     1
+    ],
+    [
+     "control systems",
+     1
+    ],
+    [
+     "specialized power",
+     1
+    ],
+    [
+     "power systems",
+     1
+    ],
+    [
+     "run quantum",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 532,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-seoul",
+   "data": "2026-12-21",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Seul prevede 14,3 miliardi di won per l'industria quantistica nel 2027",
+   "t_en": "Seoul plans 14.3 billion won for the quantum industry in 2027",
+   "fonte": "The Quantum Insider",
+   "frame": "promessa",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo metropolitano di Seul",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 2 o 3: bilancio 2027 annunciato dalla città, approvazione definitiva non verificata",
+   "bigrammi": [
+    [
+     "quantum technologies",
+     8
+    ],
+    [
+     "quantum computing",
+     4
+    ],
+    [
+     "seoul economic",
+     3
+    ],
+    [
+     "economic daily",
+     3
+    ],
+    [
+     "conventional computers",
+     3
+    ],
+    [
+     "seoul quantum",
+     3
+    ],
+    [
+     "strategic technology",
+     2
+    ],
+    [
+     "industrial problems",
+     2
+    ],
+    [
+     "financial optimization",
+     2
+    ],
+    [
+     "semiconductor process",
+     2
+    ],
+    [
+     "process design",
+     2
+    ],
+    [
+     "state funds",
+     2
+    ],
+    [
+     "technology development",
+     2
+    ],
+    [
+     "quantum industry",
+     2
+    ],
+    [
+     "seoul plans",
+     1
+    ],
+    [
+     "computing industry",
+     1
+    ],
+    [
+     "daily reported",
+     1
+    ],
+    [
+     "outlet described",
+     1
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "city intends",
+     1
+    ],
+    [
+     "applying quantum",
+     1
+    ],
+    [
+     "computers struggle",
+     1
+    ],
+    [
+     "drug development",
+     1
+    ],
+    [
+     "central government",
+     1
+    ],
+    [
+     "government designated",
+     1
+    ],
+    [
+     "quantum clusters",
+     1
+    ],
+    [
+     "picked seoul",
+     1
+    ],
+    [
+     "city funds",
+     1
+    ],
+    [
+     "city plans",
+     1
+    ],
+    [
+     "projects covering",
+     1
+    ],
+    [
+     "covering technology",
+     1
+    ],
+    [
+     "daily explained",
+     1
+    ],
+    [
+     "computing carries",
+     1
+    ],
+    [
+     "certain calculations",
+     1
+    ],
+    [
+     "quantum mechanics",
+     1
+    ],
+    [
+     "attracting interest",
+     1
+    ],
+    [
+     "computers find",
+     1
+    ],
+    [
+     "find hard",
+     1
+    ],
+    [
+     "including analysis",
+     1
+    ],
+    [
+     "complex molecular",
+     1
+    ],
+    [
+     "molecular structures",
+     1
+    ],
+    [
+     "large-scale optimization",
+     1
+    ],
+    [
+     "testing whether",
+     1
+    ],
+    [
+     "outlet noted",
+     1
+    ],
+    [
+     "benchmark national",
+     1
+    ],
+    [
+     "national programmes",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ],
+    [
+     "domestic ecosystems",
+     1
+    ],
+    [
+     "intelligence platform",
+     1
+    ],
+    [
+     "build quantum",
+     1
+    ],
+    [
+     "quantum computers",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 657,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
+  {
+   "id": "n-cotec",
+   "data": "2026-12-20",
+   "reg": "ue",
+   "area": "politiche",
+   "temi": [
+    "act",
+    "capitale"
+   ],
+   "t": "Un rapporto della Fundación Cotec mappa l'ecosistema quantistico spagnolo e propone dieci azioni",
+   "t_en": "A Fundación Cotec report maps Spain's quantum ecosystem and proposes ten actions",
+   "fonte": "Quantum Computing Report",
+   "frame": "valutazione",
+   "attori": [
+    "società civile"
+   ],
+   "url": "https://quantumcomputingreport.com/fundacion-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-actions-to-scale-industrial-adoption/",
+   "stab": 2,
+   "imm": 1,
+   "prova": "stima",
+   "soggetti": [
+    {
+     "n": "Fundación Cotec",
+     "e": "società civile"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "prova stima o commento: rapporto di una fondazione che unisce dati sull'ecosistema e raccomandazioni",
+   "bigrammi": [
+    [
+     "fundación cotec",
+     3
+    ],
+    [
+     "quantum act",
+     3
+    ],
+    [
+     "working group",
+     2
+    ],
+    [
+     "companion white",
+     2
+    ],
+    [
+     "white paper",
+     2
+    ],
+    [
+     "european quantum",
+     2
+    ],
+    [
+     "intellectual property",
+     2
+    ],
+    [
+     "58-page policy",
+     1
+    ],
+    [
+     "market assessment",
+     1
+    ],
+    [
+     "assessment titled",
+     1
+    ],
+    [
+     "titled dinamización",
+     1
+    ],
+    [
+     "tecnologías cuánticas",
+     1
+    ],
+    [
+     "32-organization working",
+     1
+    ],
+    [
+     "group co-coordinated",
+     1
+    ],
+    [
+     "multiverse computing",
+     1
+    ],
+    [
+     "presented alongside",
+     1
+    ],
+    [
+     "alongside digitales",
+     1
+    ],
+    [
+     "report evaluates",
+     1
+    ],
+    [
+     "evaluates spain",
+     1
+    ],
+    [
+     "positioning within",
+     1
+    ],
+    [
+     "broader european",
+     1
+    ],
+    [
+     "quantum strategy",
+     1
+    ],
+    [
+     "outlining ten",
+     1
+    ],
+    [
+     "ten priority",
+     1
+    ],
+    [
+     "priority actions",
+     1
+    ],
+    [
+     "quantum capabilities",
+     1
+    ],
+    [
+     "academic research",
+     1
+    ],
+    [
+     "scalable commercial",
+     1
+    ],
+    [
+     "commercial industry",
+     1
+    ],
+    [
+     "report highlights",
+     1
+    ],
+    [
+     "asymmetric value",
+     1
+    ],
+    [
+     "value chain",
+     1
+    ],
+    [
+     "quantum sector",
+     1
+    ],
+    [
+     "systems software",
+     1
+    ],
+    [
+     "hybrid orchestration",
+     1
+    ],
+    [
+     "quantum-safe communications",
+     1
+    ],
+    [
+     "whereas domestic",
+     1
+    ],
+    [
+     "domestic hardware",
+     1
+    ],
+    [
+     "hardware manufacturing",
+     1
+    ],
+    [
+     "enabling physical",
+     1
+    ],
+    [
+     "physical components",
+     1
+    ],
+    [
+     "control electronics",
+     1
+    ],
+    [
+     "remain heavily",
+     1
+    ],
+    [
+     "heavily dependent",
+     1
+    ],
+    [
+     "external suppliers",
+     1
+    ],
+    [
+     "enterprise demand",
+     1
+    ],
+    [
+     "rail remains",
+     1
+    ],
+    [
+     "remains largely",
+     1
+    ],
+    [
+     "largely exploratory",
+     1
+    ],
+    [
+     "though mandatory",
+     1
+    ],
+    [
+     "mandatory european",
+     1
+    ],
+    [
+     "european migration",
+     1
+    ],
+    [
+     "migration timelines",
+     1
+    ],
+    [
+     "post-quantum cryptography",
+     1
+    ],
+    [
+     "creating immediate",
+     1
+    ]
+   ],
+   "testo": {
+    "parole": 416,
+    "lingua": "en",
+    "estratto": "2026-12-25"
+   }
+  },
   {
    "id": "n-jpmorgan",
    "data": "2026-12-17",
