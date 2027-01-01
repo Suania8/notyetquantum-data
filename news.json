@@ -65,9 +65,43 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "quantum technologies",
+     3
+    ],
+    [
+     "post-quantum cryptography",
+     3
+    ],
+    [
+     "quantum communications",
+     2
+    ],
+    [
+     "enabling technologies",
+     2
+    ],
+    [
+     "industrial research",
+     2
+    ],
+    [
+     "experimental development",
+     2
+    ],
+    [
+     "quantum computing",
+     1
+    ],
+    [
+     "quantum metrology",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 954,
+    "lingua": "it",
     "estratto": "2027-01-01"
    }
   },
@@ -106,9 +140,215 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "hong kong",
+     18
+    ],
+    [
+     "critical infrastructure",
+     4
+    ],
+    [
+     "quantum technologies",
+     3
+    ],
+    [
+     "optical fibre",
+     3
+    ],
+    [
+     "quantum security",
+     3
+    ],
+    [
+     "security capabilities",
+     3
+    ],
+    [
+     "quantum computing",
+     2
+    ],
+    [
+     "conventional encryption",
+     2
+    ],
+    [
+     "post-quantum cybersecurity",
+     2
+    ],
+    [
+     "high-speed quantum",
+     2
+    ],
+    [
+     "china mobile",
+     2
+    ],
+    [
+     "mobile hong",
+     2
+    ],
+    [
+     "kong broadband",
+     2
+    ],
+    [
+     "broadband network",
+     2
+    ],
+    [
+     "data centre",
+     2
+    ],
+    [
+     "real-world applications",
+     2
+    ],
+    [
+     "quantum chip",
+     2
+    ],
+    [
+     "quantum physics",
+     2
+    ],
+    [
+     "encryption keys",
+     2
+    ],
+    [
+     "financial sector",
+     2
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "computing technologies",
+     1
+    ],
+    [
+     "technologies advance",
+     1
+    ],
+    [
+     "advance rapidly",
+     1
+    ],
+    [
+     "encryption systems",
+     1
+    ],
+    [
+     "facing growing",
+     1
+    ],
+    [
+     "growing security",
+     1
+    ],
+    [
+     "security challenges",
+     1
+    ],
+    [
+     "challenges worldwide",
+     1
+    ],
+    [
+     "quantum encryption",
+     1
+    ],
+    [
+     "encryption security",
+     1
+    ],
+    [
+     "security measures",
+     1
+    ],
+    [
+     "research institute",
+     1
+    ],
+    [
+     "kong polytechnic",
+     1
+    ],
+    [
+     "polytechnic university",
+     1
+    ],
+    [
+     "150-km high-speed",
+     1
+    ],
+    [
+     "quantum chip-based",
+     1
+    ],
+    [
+     "chip-based encryption",
+     1
+    ],
+    [
+     "encryption network",
+     1
+    ],
+    [
+     "network spanning",
+     1
+    ],
+    [
+     "spanning eastern",
+     1
+    ],
+    [
+     "western hong",
+     1
+    ],
+    [
+     "research findings",
+     1
+    ],
+    [
+     "international academic",
+     1
+    ],
+    [
+     "academic conference",
+     1
+    ],
+    [
+     "research team",
+     1
+    ],
+    [
+     "team led",
+     1
+    ],
+    [
+     "liu ai-qun",
+     1
+    ],
+    [
+     "riqt director",
+     1
+    ],
+    [
+     "chair professor",
+     1
+    ],
+    [
+     "quantum engineering",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 983,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -144,9 +384,219 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "thales alenia",
+     3
+    ],
+    [
+     "alenia space",
+     3
+    ],
+    [
+     "european commission",
+     2
+    ],
+    [
+     "european union",
+     2
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "procurement documents",
+     2
+    ],
+    [
+     "member countries",
+     2
+    ],
+    [
+     "consortium led",
+     1
+    ],
+    [
+     "demonstrate quantum",
+     1
+    ],
+    [
+     "quantum key",
+     1
+    ],
+    [
+     "key distribution",
+     1
+    ],
+    [
+     "technology aboard",
+     1
+    ],
+    [
+     "42-month pilot",
+     1
+    ],
+    [
+     "pilot mission",
+     1
+    ],
+    [
+     "future european",
+     1
+    ],
+    [
+     "european quantum",
+     1
+    ],
+    [
+     "quantum communications",
+     1
+    ],
+    [
+     "communications networks",
+     1
+    ],
+    [
+     "contract award",
+     1
+    ],
+    [
+     "award notice",
+     1
+    ],
+    [
+     "notice published",
+     1
+    ],
+    [
+     "official journal",
+     1
+    ],
+    [
+     "secure satellite",
+     1
+    ],
+    [
+     "satellite connectivity",
+     1
+    ],
+    [
+     "connectivity program",
+     1
+    ],
+    [
+     "benchmark national",
+     1
+    ],
+    [
+     "national programmes",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ],
+    [
+     "domestic ecosystems",
+     1
+    ],
+    [
+     "intelligence platform",
+     1
+    ],
+    [
+     "five-member consortium",
+     1
+    ],
+    [
+     "consortium includes",
+     1
+    ],
+    [
+     "includes spain",
+     1
+    ],
+    [
+     "indra espacio",
+     1
+    ],
+    [
+     "technology laboratories",
+     1
+    ],
+    [
+     "stellar project",
+     1
+    ],
+    [
+     "alongside thales",
+     1
+    ],
+    [
+     "space españa",
+     1
+    ],
+    [
+     "commission selected",
+     1
+    ],
+    [
+     "eight competing",
+     1
+    ],
+    [
+     "competing bids",
+     1
+    ],
+    [
+     "contract dec",
+     1
+    ],
+    [
+     "qkd uses",
+     1
+    ],
+    [
+     "quantum properties",
+     1
+    ],
+    [
+     "establish cryptographic",
+     1
+    ],
+    [
+     "cryptographic keys",
+     1
+    ],
+    [
+     "communicating parties",
+     1
+    ],
+    [
+     "quantum signals",
+     1
+    ],
+    [
+     "introduce detectable",
+     1
+    ],
+    [
+     "detectable disturbances",
+     1
+    ],
+    [
+     "alerting users",
+     1
+    ],
+    [
+     "potential eavesdropping",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 464,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -185,9 +635,195 @@
    ],
    "codifica": "automatica",
    "dubbio": "stab 3 o 4: indirizzo ufficiale accompagnato da scadenze NIST già in vigore per alcuni algoritmi, ma di natura raccomandatoria per i privati",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "sensitive information",
+     3
+    ],
+    [
+     "national security",
+     3
+    ],
+    [
+     "joint statement",
+     2
+    ],
+    [
+     "cryptographic algorithms",
+     2
+    ],
+    [
+     "securing sensitive",
+     2
+    ],
+    [
+     "president trump",
+     2
+    ],
+    [
+     "pqc standards",
+     2
+    ],
+    [
+     "should migrate",
+     2
+    ],
+    [
+     "recent joint",
+     1
+    ],
+    [
+     "mathematical discoveries",
+     1
+    ],
+    [
+     "revealed novel",
+     1
+    ],
+    [
+     "novel findings",
+     1
+    ],
+    [
+     "traditional public",
+     1
+    ],
+    [
+     "public key",
+     1
+    ],
+    [
+     "key cryptography",
+     1
+    ],
+    [
+     "accelerated post-quantum",
+     1
+    ],
+    [
+     "post-quantum cryptographic",
+     1
+    ],
+    [
+     "migration should",
+     1
+    ],
+    [
+     "increased sense",
+     1
+    ],
+    [
+     "private sector",
+     1
+    ],
+    [
+     "additional detailed",
+     1
+    ],
+    [
+     "detailed guidance",
+     1
+    ],
+    [
+     "specific cryptographic",
+     1
+    ],
+    [
+     "pqc migration",
+     1
+    ],
+    [
+     "recent advancements",
+     1
+    ],
+    [
+     "various communications",
+     1
+    ],
+    [
+     "executive orders",
+     1
+    ],
+    [
+     "security presidential",
+     1
+    ],
+    [
+     "presidential memoranda",
+     1
+    ],
+    [
+     "including executive",
+     1
+    ],
+    [
+     "executive order",
+     1
+    ],
+    [
+     "nation against",
+     1
+    ],
+    [
+     "against advanced",
+     1
+    ],
+    [
+     "advanced cryptographic",
+     1
+    ],
+    [
+     "cryptographic attacks",
+     1
+    ],
+    [
+     "trump signed",
+     1
+    ],
+    [
+     "continuously engaging",
+     1
+    ],
+    [
+     "industry leaders",
+     1
+    ],
+    [
+     "multiple sectors",
+     1
+    ],
+    [
+     "accelerating pqc",
+     1
+    ],
+    [
+     "pqc implementation",
+     1
+    ],
+    [
+     "following cryptographic",
+     1
+    ],
+    [
+     "algorithms should",
+     1
+    ],
+    [
+     "accelerated timeline",
+     1
+    ],
+    [
+     "practicing good",
+     1
+    ],
+    [
+     "good cyber",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 417,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -223,9 +859,243 @@
    ],
    "codifica": "automatica",
    "dubbio": "stab 3 o 4: sistema accettato dal cliente secondo il comunicato dell'impresa, uso effettivo non ancora documentato",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "quantum computing",
+     10
+    ],
+    [
+     "forward-looking statements",
+     7
+    ],
+    [
+     "quantum computers",
+     5
+    ],
+    [
+     "customer acceptance",
+     4
+    ],
+    [
+     "national quantum",
+     3
+    ],
+    [
+     "quantum initiatives",
+     3
+    ],
+    [
+     "rigetti quantum",
+     3
+    ],
+    [
+     "computing systems",
+     3
+    ],
+    [
+     "third-party content",
+     3
+    ],
+    [
+     "successful installation",
+     2
+    ],
+    [
+     "108-qubit cepheus-class",
+     2
+    ],
+    [
+     "fourth quarter",
+     2
+    ],
+    [
+     "chiplet-based architecture",
+     2
+    ],
+    [
+     "national laboratory",
+     2
+    ],
+    [
+     "support national",
+     2
+    ],
+    [
+     "9-qubit novera",
+     2
+    ],
+    [
+     "novera qpu",
+     2
+    ],
+    [
+     "support customers",
+     2
+    ],
+    [
+     "different stages",
+     2
+    ],
+    [
+     "technical readiness",
+     2
+    ],
+    [
+     "gate speeds",
+     2
+    ],
+    [
+     "times faster",
+     2
+    ],
+    [
+     "multi-chip quantum",
+     2
+    ],
+    [
+     "expectations regarding",
+     2
+    ],
+    [
+     "c-dac system",
+     2
+    ],
+    [
+     "technology roadmap",
+     2
+    ],
+    [
+     "cause actual",
+     2
+    ],
+    [
+     "differ materially",
+     2
+    ],
+    [
+     "content displayed",
+     2
+    ],
+    [
+     "globe newswire",
+     1
+    ],
+    [
+     "rigetti computing",
+     1
+    ],
+    [
+     "full-stack quantum-classical",
+     1
+    ],
+    [
+     "quantum-classical computing",
+     1
+    ],
+    [
+     "cepheus-class system",
+     1
+    ],
+    [
+     "advanced computing",
+     1
+    ],
+    [
+     "largest operational",
+     1
+    ],
+    [
+     "operational quantum",
+     1
+    ],
+    [
+     "now deployed",
+     1
+    ],
+    [
+     "supercomputing data",
+     1
+    ],
+    [
+     "data center",
+     1
+    ],
+    [
+     "bengaluru facility",
+     1
+    ],
+    [
+     "acceptance complete",
+     1
+    ],
+    [
+     "rigetti expects",
+     1
+    ],
+    [
+     "associated revenue",
+     1
+    ],
+    [
+     "company reaffirms",
+     1
+    ],
+    [
+     "completing customer",
+     1
+    ],
+    [
+     "108-qubit system",
+     1
+    ],
+    [
+     "important operational",
+     1
+    ],
+    [
+     "operational milestone",
+     1
+    ],
+    [
+     "subodh kulkarni",
+     1
+    ],
+    [
+     "rigetti ceo",
+     1
+    ],
+    [
+     "track record",
+     1
+    ],
+    [
+     "customer deployments",
+     1
+    ],
+    [
+     "acceptance demonstrate",
+     1
+    ],
+    [
+     "100-plus-qubit modular",
+     1
+    ],
+    [
+     "modular superconducting",
+     1
+    ],
+    [
+     "superconducting system",
+     1
+    ],
+    [
+     "customer-controlled environment",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 1282,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -265,9 +1135,199 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "san diego",
+     18
+    ],
+    [
+     "quantum computing",
+     9
+    ],
+    [
+     "qualcomm institute",
+     6
+    ],
+    [
+     "quantum california",
+     3
+    ],
+    [
+     "california innovation",
+     3
+    ],
+    [
+     "innovation center",
+     3
+    ],
+    [
+     "expanding access",
+     2
+    ],
+    [
+     "bringing together",
+     2
+    ],
+    [
+     "advanced quantum",
+     2
+    ],
+    [
+     "scientific discovery",
+     2
+    ],
+    [
+     "expand hands-on",
+     2
+    ],
+    [
+     "fundamental physics",
+     2
+    ],
+    [
+     "quantum ecosystem",
+     2
+    ],
+    [
+     "computer engineering",
+     2
+    ],
+    [
+     "california san",
+     1
+    ],
+    [
+     "together researchers",
+     1
+    ],
+    [
+     "industry partners",
+     1
+    ],
+    [
+     "emerging technology",
+     1
+    ],
+    [
+     "investment announced",
+     1
+    ],
+    [
+     "announced december",
+     1
+    ],
+    [
+     "california gov",
+     1
+    ],
+    [
+     "gavin newsom",
+     1
+    ],
+    [
+     "advance quantum",
+     1
+    ],
+    [
+     "quantum science",
+     1
+    ],
+    [
+     "give researchers",
+     1
+    ],
+    [
+     "universities access",
+     1
+    ],
+    [
+     "computing systems",
+     1
+    ],
+    [
+     "technical expertise",
+     1
+    ],
+    [
+     "user community",
+     1
+    ],
+    [
+     "community needed",
+     1
+    ],
+    [
+     "accelerate scientific",
+     1
+    ],
+    [
+     "benchmark national",
+     1
+    ],
+    [
+     "national programmes",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ],
+    [
+     "domestic ecosystems",
+     1
+    ],
+    [
+     "intelligence platform",
+     1
+    ],
+    [
+     "funding package",
+     1
+    ],
+    [
+     "hands-on quantum",
+     1
+    ],
+    [
+     "quantum education",
+     1
+    ],
+    [
+     "statewide quantum",
+     1
+    ],
+    [
+     "quantum convenings",
+     1
+    ],
+    [
+     "exciting advances",
+     1
+    ],
+    [
+     "bringing people",
+     1
+    ],
+    [
+     "technologies together",
+     1
+    ],
+    [
+     "chancellor pradeep",
+     1
+    ],
+    [
+     "students access",
+     1
+    ],
+    [
+     "emerging field",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 913,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -303,9 +1363,243 @@
    ],
    "codifica": "automatica",
    "dubbio": "stab 2 o 3: programma lanciato, progetti pilota e dotazione non ancora indicati",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "israel innovation",
+     2
+    ],
+    [
+     "innovation authority",
+     2
+    ],
+    [
+     "quantum technologies",
+     2
+    ],
+    [
+     "beta site",
+     2
+    ],
+    [
+     "joint regulatory",
+     1
+    ],
+    [
+     "regulatory sandbox",
+     1
+    ],
+    [
+     "sandbox designed",
+     1
+    ],
+    [
+     "let israeli",
+     1
+    ],
+    [
+     "israeli technology",
+     1
+    ],
+    [
+     "technology companies",
+     1
+    ],
+    [
+     "companies pilot",
+     1
+    ],
+    [
+     "pilot quantum",
+     1
+    ],
+    [
+     "technologies within",
+     1
+    ],
+    [
+     "operational financial",
+     1
+    ],
+    [
+     "financial environment",
+     1
+    ],
+    [
+     "initiative addresses",
+     1
+    ],
+    [
+     "persistent barrier",
+     1
+    ],
+    [
+     "startups entering",
+     1
+    ],
+    [
+     "banking sector",
+     1
+    ],
+    [
+     "limited access",
+     1
+    ],
+    [
+     "regulated beta",
+     1
+    ],
+    [
+     "beta sites",
+     1
+    ],
+    [
+     "legacy infrastructure",
+     1
+    ],
+    [
+     "infrastructure required",
+     1
+    ],
+    [
+     "commercial deployment",
+     1
+    ],
+    [
+     "dedicated testing",
+     1
+    ],
+    [
+     "testing platform",
+     1
+    ],
+    [
+     "platform featuring",
+     1
+    ],
+    [
+     "featuring high-quality",
+     1
+    ],
+    [
+     "high-quality synthetic",
+     1
+    ],
+    [
+     "synthetic financial",
+     1
+    ],
+    [
+     "financial data",
+     1
+    ],
+    [
+     "domain expertise",
+     1
+    ],
+    [
+     "secure api",
+     1
+    ],
+    [
+     "api environment",
+     1
+    ],
+    [
+     "conduct pilots",
+     1
+    ],
+    [
+     "primary tracks",
+     1
+    ],
+    [
+     "separate procedures",
+     1
+    ],
+    [
+     "allowing participants",
+     1
+    ],
+    [
+     "pilots either",
+     1
+    ],
+    [
+     "either directly",
+     1
+    ],
+    [
+     "alternative approved",
+     1
+    ],
+    [
+     "approved beta",
+     1
+    ],
+    [
+     "beyond testing",
+     1
+    ],
+    [
+     "testing technical",
+     1
+    ],
+    [
+     "technical feasibility",
+     1
+    ],
+    [
+     "evaluate existing",
+     1
+    ],
+    [
+     "existing regulatory",
+     1
+    ],
+    [
+     "regulatory frameworks",
+     1
+    ],
+    [
+     "needed ahead",
+     1
+    ],
+    [
+     "broader adoption",
+     1
+    ],
+    [
+     "announcement follows",
+     1
+    ],
+    [
+     "follows several",
+     1
+    ],
+    [
+     "several recent",
+     1
+    ],
+    [
+     "recent milestones",
+     1
+    ],
+    [
+     "quantum ecosystem",
+     1
+    ],
+    [
+     "global financial",
+     1
+    ],
+    [
+     "financial readiness",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 321,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -335,9 +1629,247 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "mark russinovich",
+     2
+    ],
+    [
+     "ai-fueled cybersecurity",
+     2
+    ],
+    [
+     "cybersecurity attacks",
+     2
+    ],
+    [
+     "post-quantum cryptography",
+     2
+    ],
+    [
+     "russinovich tied",
+     1
+    ],
+    [
+     "microsoft azure",
+     1
+    ],
+    [
+     "azure cto",
+     1
+    ],
+    [
+     "cto mark",
+     1
+    ],
+    [
+     "russinovich accelerated",
+     1
+    ],
+    [
+     "targeted quantum-safe",
+     1
+    ],
+    [
+     "quantum-safe timeline",
+     1
+    ],
+    [
+     "transitioning critical",
+     1
+    ],
+    [
+     "critical products",
+     1
+    ],
+    [
+     "drastic move",
+     1
+    ],
+    [
+     "executive tied",
+     1
+    ],
+    [
+     "recent rash",
+     1
+    ],
+    [
+     "russinovich led",
+     1
+    ],
+    [
+     "led off",
+     1
+    ],
+    [
+     "recent blog",
+     1
+    ],
+    [
+     "blog post",
+     1
+    ],
+    [
+     "post noting",
+     1
+    ],
+    [
+     "ai-accelerated threat",
+     1
+    ],
+    [
+     "threat landscape",
+     1
+    ],
+    [
+     "landscape increased",
+     1
+    ],
+    [
+     "increased vulnerabilities",
+     1
+    ],
+    [
+     "rapid exploitation",
+     1
+    ],
+    [
+     "autonomous attacks",
+     1
+    ],
+    [
+     "now cryptographic",
+     1
+    ],
+    [
+     "cryptographic risk",
+     1
+    ],
+    [
+     "later issue",
+     1
+    ],
+    [
+     "recent discoveries",
+     1
+    ],
+    [
+     "mathematics behind",
+     1
+    ],
+    [
+     "behind cryptography",
+     1
+    ],
+    [
+     "critical weakness",
+     1
+    ],
+    [
+     "classical cryptography",
+     1
+    ],
+    [
+     "thus accelerated",
+     1
+    ],
+    [
+     "adopt hybrid",
+     1
+    ],
+    [
+     "russinovich stating",
+     1
+    ],
+    [
+     "stating microsoft",
+     1
+    ],
+    [
+     "now pushing",
+     1
+    ],
+    [
+     "efforts include",
+     1
+    ],
+    [
+     "include microsoft",
+     1
+    ],
+    [
+     "microsoft immediately",
+     1
+    ],
+    [
+     "immediately joining",
+     1
+    ],
+    [
+     "linux foundation-hosted",
+     1
+    ],
+    [
+     "foundation-hosted post-quantum",
+     1
+    ],
+    [
+     "cryptography alliance",
+     1
+    ],
+    [
+     "includes amazon",
+     1
+    ],
+    [
+     "amazon web",
+     1
+    ],
+    [
+     "web services",
+     1
+    ],
+    [
+     "late january",
+     1
+    ],
+    [
+     "russinovich wrote",
+     1
+    ],
+    [
+     "secure cryptography",
+     1
+    ],
+    [
+     "pqc readiness",
+     1
+    ],
+    [
+     "readiness initiatives",
+     1
+    ],
+    [
+     "security exposure",
+     1
+    ],
+    [
+     "exposure management",
+     1
+    ],
+    [
+     "microsoft perception",
+     1
+    ],
+    [
+     "accelerated push",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 370,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -367,9 +1899,207 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "quantum technologies",
+     4
+    ],
+    [
+     "secure personalization",
+     4
+    ],
+    [
+     "capital allocation",
+     3
+    ],
+    [
+     "semiconductor design",
+     3
+    ],
+    [
+     "post-quantum semiconductor",
+     3
+    ],
+    [
+     "vertical integration",
+     2
+    ],
+    [
+     "technology ecosystem",
+     2
+    ],
+    [
+     "sealsq intends",
+     2
+    ],
+    [
+     "allocate approximately",
+     2
+    ],
+    [
+     "business model",
+     2
+    ],
+    [
+     "manufacturing partners",
+     2
+    ],
+    [
+     "proprietary semiconductor",
+     2
+    ],
+    [
+     "quantum-related investments",
+     2
+    ],
+    [
+     "vertically integrated",
+     2
+    ],
+    [
+     "integrated quantum",
+     2
+    ],
+    [
+     "allocation strategy",
+     2
+    ],
+    [
+     "strategic opportunities",
+     2
+    ],
+    [
+     "long-term shareholder",
+     2
+    ],
+    [
+     "shareholder value",
+     2
+    ],
+    [
+     "personalization capabilities",
+     2
+    ],
+    [
+     "highly qualified",
+     2
+    ],
+    [
+     "-based engineers",
+     2
+    ],
+    [
+     "release sealsq",
+     1
+    ],
+    [
+     "sealsq corp",
+     1
+    ],
+    [
+     "euronext growth",
+     1
+    ],
+    [
+     "growth paris",
+     1
+    ],
+    [
+     "company focused",
+     1
+    ],
+    [
+     "selling semiconductors",
+     1
+    ],
+    [
+     "post-quantum technology",
+     1
+    ],
+    [
+     "technology hardware",
+     1
+    ],
+    [
+     "software products",
+     1
+    ],
+    [
+     "strategic capital",
+     1
+    ],
+    [
+     "allocation priorities",
+     1
+    ],
+    [
+     "industrial expansion",
+     1
+    ],
+    [
+     "technological sovereignty",
+     1
+    ],
+    [
+     "successful fundraising",
+     1
+    ],
+    [
+     "fundraising activities",
+     1
+    ],
+    [
+     "activities throughout",
+     1
+    ],
+    [
+     "complementary strategic",
+     1
+    ],
+    [
+     "strategic initiatives",
+     1
+    ],
+    [
+     "broader sealquantum",
+     1
+    ],
+    [
+     "sealquantum strategy",
+     1
+    ],
+    [
+     "usa strategysealsq",
+     1
+    ],
+    [
+     "strategysealsq intends",
+     1
+    ],
+    [
+     "commercial expansion",
+     1
+    ],
+    [
+     "united states",
+     1
+    ],
+    [
+     "benchmark national",
+     1
+    ],
+    [
+     "national programmes",
+     1
+    ],
+    [
+     "public funding",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 767,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -400,9 +2130,175 @@
    ],
    "codifica": "automatica",
    "dubbio": "stab 1 o 3: indirizzo deciso dal vertice di governo, piano di transizione ancora da redigere",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "prime minister",
+     2
+    ],
+    [
+     "encryption technologies",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "jiji press",
+     1
+    ],
+    [
+     "--japanese prime",
+     1
+    ],
+    [
+     "minister sanae",
+     1
+    ],
+    [
+     "sanae takaichi",
+     1
+    ],
+    [
+     "friday instructed",
+     1
+    ],
+    [
+     "instructed relevant",
+     1
+    ],
+    [
+     "relevant ministers",
+     1
+    ],
+    [
+     "high-priority government",
+     1
+    ],
+    [
+     "government information",
+     1
+    ],
+    [
+     "information systems",
+     1
+    ],
+    [
+     "postquantum cryptography",
+     1
+    ],
+    [
+     "break even",
+     1
+    ],
+    [
+     "large-scale quantum",
+     1
+    ],
+    [
+     "classified information",
+     1
+    ],
+    [
+     "information amid",
+     1
+    ],
+    [
+     "amid growing",
+     1
+    ],
+    [
+     "growing risks",
+     1
+    ],
+    [
+     "artificial intelligence",
+     1
+    ],
+    [
+     "other technologies",
+     1
+    ],
+    [
+     "takaichi gave",
+     1
+    ],
+    [
+     "cybersecurity strategic",
+     1
+    ],
+    [
+     "strategic headquarters",
+     1
+    ],
+    [
+     "existing encryption",
+     1
+    ],
+    [
+     "computers advance",
+     1
+    ],
+    [
+     "national cybersecurity",
+     1
+    ],
+    [
+     "cybersecurity office",
+     1
+    ],
+    [
+     "road map",
+     1
+    ],
+    [
+     "current fiscal",
+     1
+    ],
+    [
+     "government aims",
+     1
+    ],
+    [
+     "government systems",
+     1
+    ],
+    [
+     "prioritizing systems",
+     1
+    ],
+    [
+     "systems containing",
+     1
+    ],
+    [
+     "containing important",
+     1
+    ],
+    [
+     "important data",
+     1
+    ],
+    [
+     "data related",
+     1
+    ],
+    [
+     "national security",
+     1
+    ],
+    [
+     "other sensitive",
+     1
+    ],
+    [
+     "sensitive information",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 159,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
@@ -446,9 +2342,211 @@
     }
    ],
    "codifica": "automatica",
-   "bigrammi": [],
+   "bigrammi": [
+    [
+     "quantum computing",
+     14
+    ],
+    [
+     "computing center",
+     3
+    ],
+    [
+     "israel innovation",
+     3
+    ],
+    [
+     "innovation authority",
+     3
+    ],
+    [
+     "academic institutions",
+     3
+    ],
+    [
+     "medical center",
+     3
+    ],
+    [
+     "hebrew university",
+     3
+    ],
+    [
+     "computing infrastructure",
+     3
+    ],
+    [
+     "quantum sector",
+     2
+    ],
+    [
+     "hadassah medical",
+     2
+    ],
+    [
+     "quantum computers",
+     2
+    ],
+    [
+     "potential applications",
+     2
+    ],
+    [
+     "israeli quantum",
+     2
+    ],
+    [
+     "quantum companies",
+     2
+    ],
+    [
+     "told calcalist",
+     2
+    ],
+    [
+     "quantum machines",
+     2
+    ],
+    [
+     "investing nis",
+     1
+    ],
+    [
+     "approximately 75m",
+     1
+    ],
+    [
+     "national infrastructure",
+     1
+    ],
+    [
+     "growing quantum",
+     1
+    ],
+    [
+     "approximately nis",
+     1
+    ],
+    [
+     "another nis",
+     1
+    ],
+    [
+     "jerusalem development",
+     1
+    ],
+    [
+     "development authority",
+     1
+    ],
+    [
+     "israel tradition",
+     1
+    ],
+    [
+     "private-sector companies",
+     1
+    ],
+    [
+     "server farm",
+     1
+    ],
+    [
+     "givat ram",
+     1
+    ],
+    [
+     "ram campus",
+     1
+    ],
+    [
+     "help close",
+     1
+    ],
+    [
+     "significant gap",
+     1
+    ],
+    [
+     "western countries",
+     1
+    ],
+    [
+     "backers believe",
+     1
+    ],
+    [
+     "local industry",
+     1
+    ],
+    [
+     "includes companies",
+     1
+    ],
+    [
+     "companies working",
+     1
+    ],
+    [
+     "computing value",
+     1
+    ],
+    [
+     "value chain",
+     1
+    ],
+    [
+     "country become",
+     1
+    ],
+    [
+     "global player",
+     1
+    ],
+    [
+     "develops software",
+     1
+    ],
+    [
+     "programming quantum",
+     1
+    ],
+    [
+     "develops error-mitigation",
+     1
+    ],
+    [
+     "correction technologies",
+     1
+    ],
+    [
+     "computing systems",
+     1
+    ],
+    [
+     "until now",
+     1
+    ],
+    [
+     "main quantum",
+     1
+    ],
+    [
+     "computer operating",
+     1
+    ],
+    [
+     "tel aviv",
+     1
+    ],
+    [
+     "aviv university",
+     1
+    ]
+   ],
    "testo": {
-    "escluso": "testo integrale non estratto in questa rilevazione",
+    "parole": 889,
+    "lingua": "en",
     "estratto": "2027-01-01"
    }
   },
