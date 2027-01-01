@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "conteggi_2025": [
   {
    "fonte": "McKinsey",
@@ -484,6 +484,107 @@
    "stato": "aperta",
    "formulata": "2026-12-21",
    "formulata_tipo": "fonte"
+  },
+  {
+   "id": "p-jp-pqc-2031",
+   "chi": "Giappone, Governo",
+   "chi_en": "Government of Japan",
+   "anno": 2031,
+   "attore": "governo",
+   "c": "Sistemi governativi prioritari migrati alla crittografia post-quantistica",
+   "c_en": "Priority government systems moved to post-quantum cryptography",
+   "area": "tutte",
+   "url": "https://www.nippon.com/en/articles/-/59572",
+   "stato": "aperta",
+   "formulata": "2026-12-25",
+   "formulata_tipo": "prima"
+  },
+  {
+   "id": "p-jp-pqc-2035",
+   "chi": "Giappone, National Cybersecurity Office",
+   "chi_en": "Japan, National Cybersecurity Office",
+   "anno": 2035,
+   "attore": "governo",
+   "c": "Transizione post-quantistica completata su tutti i sistemi governativi",
+   "c_en": "Post-quantum transition completed across all government systems",
+   "area": "tutte",
+   "url": "https://postquantum.com/quantum-policy/japan-pqc-priority-systems/",
+   "stato": "aperta",
+   "formulata": "2025-11",
+   "formulata_tipo": "prima",
+   "formulata_url": "https://qpf.org/japan-nco-pqc-2035-deadline/"
+  },
+  {
+   "id": "p-ms-pqc",
+   "chi": "Microsoft",
+   "chi_en": "Microsoft",
+   "anno": 2027,
+   "attore": "impresa",
+   "c": "Prodotti e servizi critici migrati alla crittografia resistente al quantum",
+   "c_en": "Critical products and services moved to quantum-safe cryptography",
+   "area": "tutte",
+   "url": "https://www.sdxcentral.com/news/microsoft-azure-cto-moves-up-quantum-safe-timeline-deadline-to-end-of-2027/",
+   "stato": "aperta",
+   "formulata": "2025-08-20",
+   "formulata_tipo": "prima",
+   "formulata_url": "https://www.microsoft.com/en-us/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/",
+   "anno_orig": 2033,
+   "revisioni": [
+    {
+     "data": "2026-06-30",
+     "da": 2033,
+     "a": 2029,
+     "url": "https://thequantuminsider.com/2026/07/01/microsoft-moves-up-quantum-safe-security-deadline-to-2029/"
+    },
+    {
+     "data": "2026-12-18",
+     "da": 2029,
+     "a": 2027,
+     "url": "https://www.sdxcentral.com/news/microsoft-azure-cto-moves-up-quantum-safe-timeline-deadline-to-end-of-2027/"
+    }
+   ]
+  },
+  {
+   "id": "p-quantumart",
+   "chi": "Quantum Art",
+   "chi_en": "Quantum Art",
+   "anno": 2027,
+   "attore": "impresa",
+   "c": "Primo vantaggio quantistico commerciale in applicazioni selezionate",
+   "c_en": "First commercial quantum advantage in selected applications",
+   "area": "ftqc",
+   "url": "https://thequantuminsider.com/2025/06/24/quantum-arts-roadmap-scalable-commercial-quantum-advantage-by-2027-million-qubits-by-2033/",
+   "stato": "aperta",
+   "formulata": "2025-06-24",
+   "formulata_tipo": "prima"
+  },
+  {
+   "id": "p-kr-qc",
+   "chi": "Corea del Sud, Ministero della Scienza e delle TIC",
+   "chi_en": "South Korea, Ministry of Science and ICT",
+   "anno": 2029,
+   "attore": "governo",
+   "c": "Computer quantistico completo sviluppato e prodotto da un consorzio nazionale",
+   "c_en": "Complete quantum computer developed and produced by a domestic consortium",
+   "area": "ftqc",
+   "url": "https://www.korea.net/NewsFocus/policies/view?articleId=304925",
+   "stato": "aperta",
+   "formulata": "2026-12-18",
+   "formulata_tipo": "fonte"
+  },
+  {
+   "id": "p-il-centro",
+   "chi": "Israele, Israel Innovation Authority e consorzio QUARC-IL",
+   "chi_en": "Israel Innovation Authority and QUARC-IL consortium",
+   "anno": 2027,
+   "attore": "governo",
+   "c": "Costruzione del centro nazionale di calcolo quantistico a Gerusalemme",
+   "c_en": "Construction of the national quantum computing centre in Jerusalem",
+   "area": "ftqc",
+   "url": "https://www.calcalistech.com/ctechnews/article/bjcufetwme",
+   "stato": "aperta",
+   "formulata": "2026-12-23",
+   "formulata_tipo": "fonte"
   }
  ],
  "europa_pubblico": [
@@ -576,6 +677,24 @@
    "periodo": "quattro anni, fino al 2030",
    "periodo_en": "four years, until 2030",
    "url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/"
+  },
+  {
+   "chi": "Commissione europea, IRIS² (missione pilota QKD)",
+   "chi_en": "European Commission, IRIS² (QKD pilot mission)",
+   "importo": "25 milioni di euro, estendibili fino a 37,5",
+   "importo_en": "€25 million, extendable to €37.5 million",
+   "periodo": "contratto di dicembre 2026, 42 mesi",
+   "periodo_en": "contract of December 2026, 42 months",
+   "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/"
+  },
+  {
+   "chi": "Italia, MIMIT (bando tecnologie quantistiche)",
+   "chi_en": "Italy, MIMIT (quantum technology call)",
+   "importo": "20 milioni di euro",
+   "importo_en": "€20 million",
+   "periodo": "domande dal 4 gennaio al 15 febbraio 2027",
+   "periodo_en": "applications 4 January to 15 February 2027",
+   "url": "https://money.it/bando-tecnologie-quantistiche-mimit-20-milioni-domande-2027"
   }
  ],
  "opinione": {

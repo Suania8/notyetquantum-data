@@ -2375,6 +2375,765 @@
      "testo_en": "Social sciences: four new items, including a November preprint and two works published between September and October recovered now; two articles found in searches were not added because the publisher page could not be read. Physics: three new entries, one peer-reviewed read through a press release and a popular summary and two preprints read in abstract or summary; Nature and arXiv pages were partly inaccessible. The kirigami preprint is still at version 1; the other entries show no documented change. Policy: three new documents (Canada, Germany, United States). For the Quantum Act the Parliament's Legislative Observatory page was not accessible, so committee and rapporteur remain unverified. News: ten new items, one Italian, almost all from specialist outlets; bigrams for the ten items were extracted from the full text through the browser. Data: two European public funding entries and three dated promises added; the Italian promise on the post-quantum strategy falls due this year and its outcome cannot yet be verified. Five units are flagged for a coding doubt. Coverage of this holiday week is partial and supports no conclusion about what does not appear."
     }
    ]
+  },
+  {
+   "data": "2027-01-01",
+   "voci": {
+    "sociali": [
+     {
+      "id": "just-porzionato-2026",
+      "data": "2026-12-16",
+      "tema": "emergenti",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Studi organizzativi, immaginari sociotecnici",
+      "disc_en": "Organisation studies, sociotechnical imaginaries",
+      "autori": "Just, S. N., Porzionato, M.",
+      "titolo": "Sociotechnical Imaginaries of AI Futures and the Rise of AI Authoritarianism: Cold Affordances and Hot Attachments",
+      "sede": "Organization Theory",
+      "sintesi": "Gli autori legano gli immaginari del futuro dell'IA a una forma organizzativa di autoritarismo. Le affordance fredde degli algoritmi e gli investimenti emotivi nell'hype fanno apparire inevitabile quel futuro e restringono il controllo democratico.",
+      "sintesi_en": "The authors link imaginaries of AI futures to an organisational form of authoritarianism. Cold algorithmic affordances and emotional attachment to hype make that future seem inevitable and narrow democratic oversight.",
+      "perche": "Offre categorie per leggere come il linguaggio dell'inevitabilità sottrae una tecnologia emergente alla discussione pubblica.",
+      "perche_en": "Offers categories for reading how the language of inevitability removes an emerging technology from public debate.",
+      "url": "https://journals.sagepub.com/doi/10.1177/26317877261514125"
+     },
+     {
+      "id": "holmes-pqc-2026",
+      "data": "2026-12-11",
+      "tema": "quantum",
+      "tipo": "Preprint",
+      "tipo_en": "Preprint",
+      "disc": "Governance universitaria, cybersicurezza",
+      "disc_en": "University governance, cybersecurity",
+      "autori": "Holmes, A., Chang, H.-C., Lund, B. D., Nallamothula, L., Anderson, B., Valdes, H.",
+      "titolo": "Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts",
+      "sede": "arXiv:2612.16781 (cs.CY)",
+      "sintesi": "Da interviste a 13 responsabili informatici di atenei statunitensi emerge che molti non hanno piani per la crittografia post-quantistica. Gli ostacoli principali sono fondi, competenze e capacità, e la preparazione dipende anche dai legami con agenzie e fornitori.",
+      "sintesi_en": "Interviews with 13 IT leaders at US colleges show that many have no post-quantum cryptography plans. Funding, knowledge and capacity are the main barriers, and readiness also depends on ties with agencies and vendors.",
+      "perche": "Mostra come una scadenza fissata dai governi arriva, o non arriva, alle organizzazioni che devono attuarla.",
+      "perche_en": "Shows how a deadline set by governments reaches, or fails to reach, the organisations that must act on it.",
+      "url": "https://arxiv.org/abs/2612.16781"
+     },
+     {
+      "id": "lund-pqc-2026",
+      "data": "2026-12",
+      "tema": "quantum",
+      "tipo": "Preprint",
+      "tipo_en": "Preprint",
+      "disc": "Studi sull'informazione, percezione del rischio",
+      "disc_en": "Information studies, risk perception",
+      "autori": "Lund, B. D., Holmes, A., Anderson, B., Valdes, H., Nallamothula, L., Chang, H.-C.",
+      "titolo": "Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders",
+      "sede": "arXiv:2612.14013",
+      "sintesi": "Sullo stesso campione di 13 responsabili, lo studio rileva conoscenza limitata della crittografia post-quantistica, fonti soprattutto informali e più incertezza che paura. Gli autori chiedono una guida neutrale e in linguaggio chiaro, con passi successivi definiti.",
+      "sintesi_en": "Using the same sample of 13 leaders, the study finds limited knowledge of post-quantum cryptography, mostly informal sources and more uncertainty than fear. The authors call for neutral plain-language guidance with clear next steps.",
+      "perche": "Riguarda la ricezione di una minaccia futura che non produce incidenti visibili, un caso di aspettativa che fatica a diventare azione.",
+      "perche_en": "Concerns how a future threat with no visible incident is received, a case of expectation that struggles to turn into action.",
+      "url": "https://arxiv.org/abs/2612.14013"
+     },
+     {
+      "id": "brockmann-bromley-heau-2026",
+      "data": "2026-12-10",
+      "tema": "quantum",
+      "tipo": "Rapporto",
+      "tipo_en": "Report",
+      "disc": "Sicurezza internazionale, governance",
+      "disc_en": "International security, governance",
+      "autori": "Brockmann, K., Bromley, M., Héau, L.",
+      "titolo": "Governing the Intersection of Artificial Intelligence and Quantum Computing: Applying Export Controls and Research and Innovation Security Measures",
+      "sede": "SIPRI",
+      "sintesi": "Il rapporto esamina controlli all'esportazione e misure di sicurezza della ricerca applicati alla convergenza fra IA e calcolo quantistico. Raccomanda di mappare gli ecosistemi nazionali e di coordinare meglio gli strumenti esistenti.",
+      "sintesi_en": "The report examines export controls and research security measures applied to the convergence of AI and quantum computing. It recommends mapping national ecosystems and coordinating existing tools more closely.",
+      "perche": "Documenta come la convergenza fra due tecnologie emergenti venga incorniciata come problema di sicurezza prima che le capacità siano definite.",
+      "perche_en": "Documents how the convergence of two emerging technologies is framed as a security problem before the capabilities are defined.",
+      "url": "https://www.sipri.org/publications/2026/other-publications/governing-intersection-artificial-intelligence-and-quantum-computing-applying-export-controls-and"
+     },
+     {
+      "id": "dejong-functional-2026",
+      "data": "2026",
+      "tema": "quantum",
+      "tipo": "Articolo",
+      "tipo_en": "Article",
+      "disc": "Etica della tecnologia, comunicazione della scienza",
+      "disc_en": "Ethics of technology, science communication",
+      "autori": "de Jong, E.",
+      "titolo": "Functional Understanding of Quantum Technologies is Essential to the Ethical Debate About Their Impact",
+      "sede": "NanoEthics, 20, 12",
+      "sintesi": "Il lavoro sostiene che il dibattito etico richieda di capire che cosa le tecnologie quantistiche possono fare e a quali usi servono. La spiegazione della fisica non basta e non è sempre necessaria.",
+      "sintesi_en": "The paper argues that ethical debate requires understanding what quantum technologies can do and what they can be used for. Explaining the physics is neither sufficient nor always necessary.",
+      "perche": "Sposta la comunicazione pubblica dai principi fisici alle funzioni, un criterio utile per leggere chi viene messo in grado di partecipare.",
+      "perche_en": "Shifts public communication from physical principles to functions, a useful criterion for reading who is enabled to take part.",
+      "url": "https://link.springer.com/10.1007/s11569-026-00501-7"
+     }
+    ],
+    "schede": [
+     {
+      "id": "qkd-di-instradata",
+      "a": "qkd",
+      "t": "DI-QKD instradata con ottica standard",
+      "tipo": "Teorico",
+      "pr": false,
+      "inserita": "2027-01-01",
+      "cite": "Brendan, A., Ishihara, M., Brask, J. B., Andersen, U. L., Takeoka, M., «Routed device-independent quantum key distribution with standard optics tools», arXiv:2612.47868v1, depositato il 30 dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Il protocollo proposto usa stati squeezed a due modi, operazioni di spostamento e rivelatori on-off. I calcoli numerici indicano una soglia di efficienza di rivelazione inferiore fino al 10% rispetto allo schema non instradato.",
+      "lim": "Consultato l'abstract arXiv. Il risultato è numerico, senza dimostrazione sperimentale.",
+      "mat": "Passo di progettazione per la sicurezza indipendente dai dispositivi. Non modifica le distanze raggiunte in laboratorio.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 1,
+      "imm": 1,
+      "soglia": "avvicinamento",
+      "lettura": "Il lavoro traduce un requisito molto severo in componenti ottici ordinari. La promessa di sicurezza senza fidarsi dei dispositivi resta un orizzonte di laboratorio, e conviene seguire se entra nei documenti di certificazione.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Routed DI-QKD with standard optics",
+      "rev_en": "Preprint; no peer-reviewed publication indicated in the record consulted.",
+      "res_en": "The proposed protocol uses two-mode squeezed states, displacement operations and on-off detectors. Numerical calculations indicate a detection efficiency threshold up to 10% lower than the unrouted scheme.",
+      "lim_en": "arXiv abstract consulted. The result is numerical, with no experimental demonstration.",
+      "mat_en": "A design step for device-independent security. It does not change the distances reached in the laboratory.",
+      "lettura_en": "The work translates a very demanding requirement into ordinary optical components. Security without trusting the devices remains a laboratory horizon, worth following if it enters certification documents."
+     },
+     {
+      "id": "ftqc-perdita-atomi",
+      "a": "ftqc",
+      "t": "Decodifica più rapida della perdita di atomi",
+      "tipo": "Teorico",
+      "pr": false,
+      "inserita": "2027-01-01",
+      "cite": "Liu, P., Cao, S. Y., Shi, Y., Acar, U. A., «Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes», arXiv:2612.40386v1, depositato il 24 dicembre 2026.",
+      "rev": "Preprint; nessuna pubblicazione peer-reviewed indicata nella scheda consultata.",
+      "res": "Il decodificatore BMPE riduce il tasso di errore logico per ciclo fino a 18,7 volte nella memoria e 78,1 volte nei circuiti CNOT trasversali (d=13) rispetto a Envelope-Matching. A d=5 resta entro circa un fattore due da Envelope-MLE ed è circa 100 volte più veloce.",
+      "lim": "Consultati abstract arXiv e un articolo di The Quantum Insider. Risultati da simulazione; i miglioramenti maggiori riguardano il caso con la sola perdita di atomi.",
+      "mat": "Rende più trattabile una fonte di errore tipica degli atomi neutri. Non dimostra calcolo fault-tolerant su hardware.",
+      "accesso": "Abstract e metadati arXiv",
+      "accesso_liv": 1,
+      "stab": 1,
+      "imm": 1,
+      "soglia": "avvicinamento",
+      "lettura": "La tolleranza ai guasti passa anche da software di decodifica che deve stare al passo della macchina. I fattori di miglioramento circolano bene fuori dalle loro condizioni di simulazione, ed è questo il passaggio da osservare.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Faster decoding of atom loss",
+      "rev_en": "Preprint; no peer-reviewed publication indicated in the record consulted.",
+      "res_en": "The BMPE decoder lowers the per-round logical error rate by up to 18.7 times in memory and 78.1 times in transversal CNOT circuits (d=13) compared with Envelope-Matching. At d=5 it stays within about a factor of two of Envelope-MLE while running roughly 100 times faster.",
+      "lim_en": "arXiv abstract and a Quantum Insider article consulted. Simulation results; the largest gains refer to atom loss as the only error source.",
+      "mat_en": "Makes a typical neutral-atom error source more tractable. It does not show fault-tolerant computation on hardware.",
+      "lettura_en": "Fault tolerance also depends on decoding software that must keep pace with the machine. Improvement factors travel easily beyond their simulation conditions, and that passage is the one to watch."
+     },
+     {
+      "id": "sens-entanglement-hbn",
+      "a": "sens",
+      "t": "Entanglement a temperatura ambiente in un materiale sottile",
+      "tipo": "Sperimentale",
+      "pr": true,
+      "inserita": "2027-01-01",
+      "cite": "Li, T., Dikshit, S. et al., «Room-temperature quantum entanglement in a van der Waals material», Nature Materials, 4 dicembre 2026, DOI 10.1038/s41563-026-02805-1.",
+      "rev": "Completata. Pubblicato su Nature Materials il 4 dicembre 2026; lavoro recuperato in questa rilevazione.",
+      "res": "Il gruppo di Purdue riporta entanglement quantistico a temperatura ambiente in un materiale di van der Waals (nitruro di boro esagonale) e segnali magnetici rilevati con migliore risoluzione in frequenza.",
+      "lim": "Consultati il comunicato su EurekAlert e la sintesi divulgativa; articolo non letto. Il comunicato parla di ricerca fondamentale non pronta per un dispositivo e di spin elettronici che perdono rapidamente l'informazione.",
+      "mat": "Piattaforma candidata per sensori di campi magnetici deboli. Non dimostra un sensore operativo.",
+      "accesso": "Comunicato istituzionale e sintesi divulgativa",
+      "accesso_liv": 1,
+      "stab": 3,
+      "imm": 2,
+      "soglia": "superamento",
+      "lettura": "La temperatura ambiente funziona da prova di praticabilità futura: il comunicato lega il risultato a sensori su scala nanometrica e reti quantistiche, con le cautele degli autori.",
+      "circ": {
+       "istituzionale": null,
+       "stampa": null,
+       "strategici": null
+      },
+      "t_en": "Room-temperature entanglement in a thin material",
+      "rev_en": "Completed. Published in Nature Materials on 4 December 2026; recovered in this round.",
+      "res_en": "The Purdue group reports room-temperature quantum entanglement in a van der Waals material (hexagonal boron nitride) and magnetic signals detected with improved frequency resolution.",
+      "lim_en": "EurekAlert release and popular summary consulted; article not read. The release describes fundamental research not ready for a device and electron spins that lose information quickly.",
+      "mat_en": "A candidate platform for weak magnetic field sensors. It does not show an operating sensor.",
+      "lettura_en": "Room temperature works as evidence of future practicality: the release links the result to nanoscale sensors and quantum networks, with the authors' cautions."
+     }
+    ],
+    "documenti": [
+     {
+      "id": "eu-presidenza-lt",
+      "liv": "ue",
+      "paese": "EU",
+      "tipo": "programma",
+      "data": "2027-01",
+      "titolo": "Programma della presidenza lituana del Consiglio dell'UE (gennaio-giugno 2027)",
+      "titolo_en": "Policy programme of the Lithuanian Presidency of the Council of the EU (January-June 2027)",
+      "ente": "Presidenza lituana del Consiglio dell'UE",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "Il programma prevede di sostenere la base tecnologica, l'autonomia e la leadership di ricerca nelle tecnologie quantistiche, con infrastrutture e catene di fornitura sicure, e di far avanzare l'esame del Quantum Act.",
+      "sintesi_en": "The programme plans to support the technology base, autonomy and research leadership in quantum technologies, with infrastructure and secure supply chains, and to advance examination of the Quantum Act.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
+     },
+     {
+      "id": "us-pqc-followup",
+      "liv": "int",
+      "paese": "US",
+      "tipo": "dichiarazione",
+      "data": "2026-12-30",
+      "titolo": "Dichiarazione congiunta di seguito sulla crittografia post-quantistica",
+      "titolo_en": "Follow-up joint statement on post-quantum cryptography",
+      "ente": "ODNI, ONCD, NSA, CISA, NIST",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "Richiamando scoperte matematiche dei laboratori statunitensi di IA di frontiera, la dichiarazione indica gli algoritmi da sostituire con priorità. Chiede di mitigare subito DSA, vecchi gruppi Diffie-Hellman e crittografia basata su pairing e di accelerare il passaggio dalle curve ellittiche.",
+      "sintesi_en": "Citing mathematical discoveries by US frontier AI labs, the statement lists the algorithms to replace first. It asks for immediate mitigation of DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, and a faster move away from elliptic curves.",
+      "frame": [
+       "sicurezza"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/"
+     },
+     {
+      "id": "us-nist-transizione",
+      "liv": "int",
+      "paese": "US",
+      "tipo": "roadmap",
+      "data": "2026-12-30",
+      "titolo": "Accelerare le scadenze di transizione degli algoritmi crittografici",
+      "titolo_en": "Accelerating Cryptographic Algorithm Transition Timelines",
+      "ente": "NIST",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "Il NIST rivede il calendario: le curve ellittiche sotto i 384 bit sono deprecate da subito e vietate dopo il 2027, gli altri algoritmi vulnerabili sono deprecati dopo il 2028 e destinati a un divieto generale dopo il 2032.",
+      "sintesi_en": "NIST revises its schedule: elliptic curves under 384 bits are deprecated now and disallowed after 2027, other vulnerable algorithms are deprecated after 2028 and planned to be generally disallowed after 2032.",
+      "frame": [
+       "sicurezza"
+      ],
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "dubbio": "tipo roadmap o regolamento: calendario tecnico con divieti datati, di natura normativa per alcuni destinatari"
+     },
+     {
+      "id": "jp-pqc-2026",
+      "liv": "int",
+      "paese": "JP",
+      "tipo": "piano",
+      "data": "2026-12-25",
+      "titolo": "Indirizzo per la migrazione dei sistemi governativi alla crittografia post-quantistica",
+      "titolo_en": "Direction to move government systems to post-quantum cryptography",
+      "ente": "Quartier generale per la strategia di cybersicurezza del Giappone",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "La premier Takaichi ha chiesto ai ministri di passare alla crittografia post-quantistica nei sistemi informativi governativi prioritari entro il 2031. Un piano di transizione è atteso entro marzo 2027 e il completamento su tutti i sistemi entro il 2035.",
+      "sintesi_en": "Prime Minister Takaichi told ministers to move high-priority government information systems to post-quantum cryptography by 2031. A transition road map is due by March 2027 and completion across all systems by 2035.",
+      "frame": [
+       "sicurezza"
+      ],
+      "url": "https://postquantum.com/quantum-policy/japan-pqc-priority-systems/"
+     },
+     {
+      "id": "kr-manifattura-2027",
+      "liv": "int",
+      "paese": "KR",
+      "tipo": "programma",
+      "data": "2026-12-18",
+      "titolo": "Grand Manufacturing Challenge per computer quantistici nazionali",
+      "titolo_en": "Grand Manufacturing Challenge for homegrown quantum computers",
+      "ente": "Ministero della Scienza e delle TIC della Corea del Sud",
+      "fondi": "86,6 miliardi di won di fondi pubblici",
+      "fondi_en": "KRW 86.6 billion of government funding",
+      "sintesi": "Programma triennale dal 2027 per un computer quantistico completo sviluppato e prodotto da un consorzio guidato da un'impresa nazionale entro il 2029.",
+      "sintesi_en": "A three-year programme from 2027 for a complete quantum computer developed and produced by a consortium led by a domestic company by 2029.",
+      "frame": [
+       "sovranità",
+       "competitività"
+      ],
+      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=304925"
+     },
+     {
+      "id": "it-mimit-bando-2026",
+      "liv": "naz",
+      "paese": "IT",
+      "tipo": "programma",
+      "data": "2026-12",
+      "titolo": "Bando MIMIT per le tecnologie quantistiche",
+      "titolo_en": "MIMIT call for quantum technology projects",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "fondi": "20 milioni di euro",
+      "fondi_en": "€20 million",
+      "fondi_eur": 0.02,
+      "sintesi": "Venti milioni di euro per progetti di ricerca industriale delle imprese, anche congiunti e con organismi di ricerca. Domande dal 4 gennaio al 15 febbraio 2027.",
+      "sintesi_en": "Twenty million euros for industrial research projects by companies, including joint projects with research bodies. Applications from 4 January to 15 February 2027.",
+      "frame": [
+       "competitività"
+      ],
+      "url": "https://money.it/bando-tecnologie-quantistiche-mimit-20-milioni-domande-2027"
+     },
+     {
+      "id": "oecd-ecosystems-2026",
+      "liv": "int",
+      "paese": "OECD",
+      "tipo": "rapporto",
+      "data": "2026-11-30",
+      "titolo": "Quantum science and technology ecosystems: analisi comparata dei sistemi di ricerca e innovazione",
+      "titolo_en": "Quantum science and technology ecosystems: A comparative analysis of research and innovation systems",
+      "ente": "OCSE",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "Il working paper confronta gli ecosistemi di otto paesi e dell'Unione europea su base di conoscenza, industria, sostegno pubblico, infrastrutture e dipendenze di fornitura. Il finanziamento pubblico resta centrale, con differenze di scala e governance.",
+      "sintesi_en": "The working paper compares the ecosystems of eight countries and the European Union on knowledge base, industry, public support, infrastructure and supply dependencies. Public funding remains central, with differences in scale and governance.",
+      "frame": [
+       "ricerca",
+       "governance"
+      ],
+      "url": "https://www.oecd.org/en/publications/quantum-science-and-technology-ecosystems_6257198f-en.html"
+     },
+     {
+      "id": "oecd-competenze-2026",
+      "liv": "int",
+      "paese": "OECD",
+      "tipo": "rapporto",
+      "data": "2026-12-07",
+      "titolo": "Competenze per IA e quantum attraverso la collaborazione fra università e industria",
+      "titolo_en": "Building AI and quantum skills and expertise through academia-industry collaboration",
+      "ente": "OCSE",
+      "fondi": "",
+      "fondi_en": "",
+      "sintesi": "Il policy brief esamina le carenze di personale di ricerca in IA e tecnologie quantistiche e raccomanda percorsi di carriera diversificati, riconoscimento del lavoro di gruppo e mobilità fra università e imprese.",
+      "sintesi_en": "The policy brief examines research workforce gaps in AI and quantum technologies and recommends diverse career paths, recognition of team science and mobility between academia and industry.",
+      "frame": [
+       "ricerca",
+       "competitività"
+      ],
+      "url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"
+     }
+    ],
+    "notizie": [
+     {
+      "id": "n-mimit-domande",
+      "data": "2026-12-31",
+      "reg": "it",
+      "area": "politiche",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Bando quantum da 20 milioni: le imprese italiane potranno fare domanda dal 4 gennaio",
+      "t_en": "Italy's €20 million quantum call opens to company applications on 4 January",
+      "fonte": "Money.it",
+      "frame": "mercato",
+      "attori": [
+       "governo",
+       "impresa"
+      ],
+      "url": "https://money.it/bando-tecnologie-quantistiche-mimit-20-milioni-domande-2027",
+      "stab": 3,
+      "imm": 1,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "MIMIT",
+        "e": "governo"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-polyu-rete",
+      "data": "2026-12-31",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Hong Kong: PolyU annuncia una rete di cifratura quantistica su chip lunga 150 chilometri",
+      "t_en": "Hong Kong: PolyU announces a 150 km chip-based quantum encryption network",
+      "fonte": "The Quantum Insider",
+      "frame": "soglia",
+      "attori": [
+       "università",
+       "impresa"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+      "stab": 2,
+      "imm": 3,
+      "prova": "annuncio",
+      "soggetti": [
+       {
+        "n": "Hong Kong PolyU",
+        "e": "università"
+       },
+       {
+        "n": "China Mobile",
+        "e": "impresa"
+       },
+       {
+        "n": "Hong Kong Broadband Network",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-iris2-qkd",
+      "data": "2026-12-30",
+      "reg": "ue",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza",
+       "act"
+      ],
+      "t": "La Commissione europea affida un contratto da 25 milioni per provare le chiavi quantistiche da un microsatellite",
+      "t_en": "European Commission awards €25 million contract to test quantum keys from a microsatellite",
+      "fonte": "The Quantum Insider",
+      "frame": "sicurezza",
+      "attori": [
+       "governo",
+       "impresa"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "Commissione europea",
+        "e": "governo"
+       },
+       {
+        "n": "Thales Alenia Space",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-us-pqc-algoritmi",
+      "data": "2026-12-30",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Le agenzie statunitensi indicano gli algoritmi da sostituire subito dopo le scoperte dei laboratori di IA",
+      "t_en": "US agencies name algorithms to replace urgently after discoveries by AI labs",
+      "fonte": "The Quantum Insider",
+      "frame": "sicurezza",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+      "stab": 3,
+      "imm": 3,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "NSA",
+        "e": "governo"
+       },
+       {
+        "n": "CISA",
+        "e": "governo"
+       },
+       {
+        "n": "NIST",
+        "e": "governo"
+       }
+      ],
+      "codifica": "automatica",
+      "dubbio": "stab 3 o 4: indirizzo ufficiale accompagnato da scadenze NIST già in vigore per alcuni algoritmi, ma di natura raccomandatoria per i privati",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-rigetti-cdac",
+      "data": "2026-12-29",
+      "reg": "int",
+      "area": "calcolo",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Il centro indiano C-DAC accetta il computer quantistico da 108 qubit di Rigetti",
+      "t_en": "India's C-DAC accepts Rigetti's 108-qubit quantum computer",
+      "fonte": "GlobeNewswire, via Morningstar",
+      "frame": "leadership",
+      "attori": [
+       "impresa",
+       "governo"
+      ],
+      "url": "https://www.morningstar.com/news/globe-newswire/9902685/rigetti-deploys-indias-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac",
+      "stab": 4,
+      "imm": 2,
+      "prova": "annuncio",
+      "soggetti": [
+       {
+        "n": "Rigetti",
+        "e": "impresa"
+       },
+       {
+        "n": "C-DAC",
+        "e": "governo"
+       }
+      ],
+      "codifica": "automatica",
+      "dubbio": "stab 3 o 4: sistema accettato dal cliente secondo il comunicato dell'impresa, uso effettivo non ancora documentato",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-california",
+      "data": "2026-12-29",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "La California stanzia 30 milioni di dollari per infrastrutture e formazione quantistica",
+      "t_en": "California commits $30 million to quantum infrastructure and workforce",
+      "fonte": "The Quantum Insider",
+      "frame": "leadership",
+      "attori": [
+       "governo",
+       "università",
+       "impresa"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "Governo della California",
+        "e": "governo"
+       },
+       {
+        "n": "Università della California",
+        "e": "università"
+       },
+       {
+        "n": "IBM",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-israele-sandbox",
+      "data": "2026-12-29",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Israele apre un ambiente di prova per le tecnologie quantistiche nella finanza",
+      "t_en": "Israel opens a regulatory sandbox for quantum technologies in finance",
+      "fonte": "Quantum Computing Report",
+      "frame": "cautela",
+      "attori": [
+       "governo",
+       "impresa"
+      ],
+      "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+      "stab": 3,
+      "imm": 2,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "Israel Innovation Authority",
+        "e": "governo"
+       },
+       {
+        "n": "Banca d'Israele",
+        "e": "governo"
+       }
+      ],
+      "codifica": "automatica",
+      "dubbio": "stab 2 o 3: programma lanciato, progetti pilota e dotazione non ancora indicati",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-microsoft-2027",
+      "data": "2026-12-28",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Microsoft anticipa a fine 2027 il passaggio dei prodotti critici alla crittografia resistente al quantum",
+      "t_en": "Microsoft moves quantum-safe deadline for critical products to end of 2027",
+      "fonte": "SDxCentral",
+      "frame": "sicurezza",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://www.sdxcentral.com/news/microsoft-azure-cto-moves-up-quantum-safe-timeline-deadline-to-end-of-2027/",
+      "stab": 1,
+      "imm": 3,
+      "prova": "annuncio",
+      "soggetti": [
+       {
+        "n": "Microsoft",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-sealsq",
+      "data": "2026-12-28",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "SEALSQ destina 150 milioni di dollari nel 2027 a espansione negli Stati Uniti e investimenti quantistici",
+      "t_en": "SEALSQ earmarks $150 million in 2027 for US expansion and quantum investments",
+      "fonte": "The Quantum Insider",
+      "frame": "mercato",
+      "attori": [
+       "impresa"
+      ],
+      "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+      "stab": 1,
+      "imm": 2,
+      "prova": "annuncio",
+      "soggetti": [
+       {
+        "n": "SEALSQ",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-giappone-pqc",
+      "data": "2026-12-25",
+      "reg": "int",
+      "area": "sicurezza",
+      "temi": [
+       "sicurezza"
+      ],
+      "t": "Il Giappone chiede di proteggere entro il 2031 i sistemi governativi prioritari con la crittografia post-quantistica",
+      "t_en": "Japan asks for priority government systems to move to post-quantum cryptography by 2031",
+      "fonte": "Nippon.com",
+      "frame": "sicurezza",
+      "attori": [
+       "governo"
+      ],
+      "url": "https://www.nippon.com/en/articles/-/59572",
+      "stab": 1,
+      "imm": 2,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "Governo giapponese",
+        "e": "governo"
+       }
+      ],
+      "codifica": "automatica",
+      "dubbio": "stab 1 o 3: indirizzo deciso dal vertice di governo, piano di transizione ancora da redigere",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     },
+     {
+      "id": "n-israele-centro",
+      "data": "2026-12-23",
+      "reg": "int",
+      "area": "capitale",
+      "temi": [
+       "capitale"
+      ],
+      "t": "Israele sceglie il consorzio per un centro nazionale di calcolo quantistico da 250 milioni di shekel",
+      "t_en": "Israel picks consortium for a NIS 250 million national quantum computing centre",
+      "fonte": "Calcalistech",
+      "frame": "sovranità",
+      "attori": [
+       "governo",
+       "impresa",
+       "università"
+      ],
+      "url": "https://www.calcalistech.com/ctechnews/article/bjcufetwme",
+      "stab": 3,
+      "imm": 2,
+      "prova": "istituzionale",
+      "soggetti": [
+       {
+        "n": "Israel Innovation Authority",
+        "e": "governo"
+       },
+       {
+        "n": "Università Ebraica di Gerusalemme",
+        "e": "università"
+       },
+       {
+        "n": "Israel Aerospace Industries",
+        "e": "impresa"
+       },
+       {
+        "n": "QuamCore",
+        "e": "impresa"
+       }
+      ],
+      "codifica": "automatica",
+      "bigrammi": [],
+      "testo": {
+       "escluso": "testo integrale non estratto in questa rilevazione",
+       "estratto": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "verifiche": [
+    {
+     "data": "2027-01-01",
+     "testo": "Scienze sociali: cinque voci, tutte di dicembre salvo un articolo datato solo 2026, lette in abstract o scheda editoriale. Fisica: tre nuove schede, due preprint letti in abstract e un articolo di Nature Materials del 4 dicembre recuperato tramite comunicato; le schede già presenti non sono state rilette una per una e non risultano cambi di posizione. Politiche: otto nuovi documenti (Unione europea, Italia, Stati Uniti, Giappone, Corea del Sud, OCSE). La pagina del Parlamento sul Quantum Act non era accessibile, quindi commissione e relatore restano non verificati. Notizie: undici nuove voci, una italiana; i bigrammi di queste voci non sono stati estratti. Dati: due dotazioni pubbliche europee e sei promesse datate aggiunte; per la strategia italiana post-quantistica, in scadenza a fine 2026, non ho trovato un atto di adozione e la promessa resta aperta. Nessun nuovo sondaggio di opinione inserito. 5 unità sono segnalate per dubbio di codifica. La copertura della settimana festiva è parziale e non consente conclusioni su ciò che non compare.",
+     "testo_en": "Social sciences: five items, all from December except one article dated only 2026, read as abstract or publisher record. Physics: three new entries, two preprints read in abstract and a Nature Materials article of 4 December recovered through a press release; existing entries were not reread one by one and no change of position is recorded. Policy: eight new documents (European Union, Italy, United States, Japan, South Korea, OECD). The Parliament page on the Quantum Act was not accessible, so committee and rapporteur remain unverified. News: eleven new items, one Italian; bigrams for these items were not extracted. Data: two European public funding entries and six dated promises added; for the Italian post-quantum strategy, due at the end of 2026, I found no act of adoption and the promise stays open. No new opinion survey added. 5 units are flagged for a coding doubt. Coverage of this holiday week is partial and supports no conclusion about what does not appear."
+    }
+   ]
   }
  ],
  "visti": {
@@ -2382,16 +3141,21 @@
    "alauzen-2026",
    "barea-2026",
    "bareis-2026",
+   "brockmann-bromley-heau-2026",
    "csiro-2026",
+   "dejong-functional-2026",
    "duale-2026",
+   "holmes-pqc-2026",
    "huizing-lemstra-2026",
    "jlia-2026",
    "jrc-media-2026",
+   "just-porzionato-2026",
    "karami-cramer-2026",
    "lane-2026",
    "leo-liu-2026",
    "li-chen-jia-2026",
    "loffler-2026",
+   "lund-pqc-2026",
    "mccrea-2026",
    "meinsma-2026",
    "moloney-alkuwari-2026",
@@ -2410,11 +3174,14 @@
   "schede": [
    "ftqc-coherent-core",
    "ftqc-kirigami",
+   "ftqc-perdita-atomi",
    "ftqc-qec-silicio",
    "qkd-certiqs-key",
+   "qkd-di-instradata",
    "qkd-dimensione-chiave",
    "qkd-rete-coerente",
    "qkd-twin-field-gaussiana",
+   "sens-entanglement-hbn",
    "sens-fock-500",
    "sens-molecola-singola",
    "sens-squeezing-meccanico"
@@ -2435,6 +3202,7 @@
    "eu-chips-pilot",
    "eu-dichiarazione",
    "eu-eurohpc",
+   "eu-presidenza-lt",
    "eu-quantum-act",
    "eu-strategy-2025",
    "fi-strategia",
@@ -2443,10 +3211,15 @@
    "g7-banche",
    "g7-kananaskis",
    "ie-quantum2030",
+   "it-mimit-bando-2026",
    "it-mimit-report",
    "it-strategia",
+   "jp-pqc-2026",
+   "kr-manifattura-2027",
    "nl-nonpaper",
    "nl-strategie",
+   "oecd-competenze-2026",
+   "oecd-ecosystems-2026",
    "oecd-overview",
    "oecd-rec",
    "pl-zalozenia",
@@ -2454,7 +3227,9 @@
    "uk-2bn",
    "us-bis-export",
    "us-eo",
+   "us-nist-transizione",
    "us-nqi",
+   "us-pqc-followup",
    "us-uscc-2026"
   ],
   "notizie": [
@@ -2464,6 +3239,7 @@
    "n-atom",
    "n-bis",
    "n-c12",
+   "n-california",
    "n-canada-champions",
    "n-cosmo-skymed",
    "n-cotec",
@@ -2473,26 +3249,36 @@
    "n-egitto",
    "n-espresso",
    "n-evidim",
+   "n-giappone-pqc",
    "n-google-mit",
    "n-grand-challenge",
    "n-helios",
    "n-ibm",
    "n-india-chip",
+   "n-iris2-qkd",
+   "n-israele-centro",
+   "n-israele-sandbox",
    "n-jpmorgan",
    "n-key4biz-pqc",
+   "n-microsoft-2027",
    "n-mimit-bando",
+   "n-mimit-domande",
    "n-orca",
    "n-orqa",
    "n-pasqal",
    "n-pasqal-fpt",
    "n-planqc",
    "n-polimi",
+   "n-polyu-rete",
    "n-qphox",
    "n-quamcore",
    "n-quantumct",
    "n-qutech",
+   "n-rigetti-cdac",
+   "n-sealsq",
    "n-seoul",
    "n-telia",
+   "n-us-pqc-algoritmi",
    "n-uscc",
    "n-whatsapp-pqc"
   ]

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "documenti": [
   {
    "id": "eu-quantum-act",
@@ -673,6 +673,156 @@
     "sicurezza"
    ],
    "url": "https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf"
+  },
+  {
+   "id": "eu-presidenza-lt",
+   "liv": "ue",
+   "paese": "EU",
+   "tipo": "programma",
+   "data": "2027-01",
+   "titolo": "Programma della presidenza lituana del Consiglio dell'UE (gennaio-giugno 2027)",
+   "titolo_en": "Policy programme of the Lithuanian Presidency of the Council of the EU (January-June 2027)",
+   "ente": "Presidenza lituana del Consiglio dell'UE",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Il programma prevede di sostenere la base tecnologica, l'autonomia e la leadership di ricerca nelle tecnologie quantistiche, con infrastrutture e catene di fornitura sicure, e di far avanzare l'esame del Quantum Act.",
+   "sintesi_en": "The programme plans to support the technology base, autonomy and research leadership in quantum technologies, with infrastructure and secure supply chains, and to advance examination of the Quantum Act.",
+   "frame": [
+    "sovranità",
+    "competitività"
+   ],
+   "url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
+  },
+  {
+   "id": "us-pqc-followup",
+   "liv": "int",
+   "paese": "US",
+   "tipo": "dichiarazione",
+   "data": "2026-12-30",
+   "titolo": "Dichiarazione congiunta di seguito sulla crittografia post-quantistica",
+   "titolo_en": "Follow-up joint statement on post-quantum cryptography",
+   "ente": "ODNI, ONCD, NSA, CISA, NIST",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Richiamando scoperte matematiche dei laboratori statunitensi di IA di frontiera, la dichiarazione indica gli algoritmi da sostituire con priorità. Chiede di mitigare subito DSA, vecchi gruppi Diffie-Hellman e crittografia basata su pairing e di accelerare il passaggio dalle curve ellittiche.",
+   "sintesi_en": "Citing mathematical discoveries by US frontier AI labs, the statement lists the algorithms to replace first. It asks for immediate mitigation of DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, and a faster move away from elliptic curves.",
+   "frame": [
+    "sicurezza"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/"
+  },
+  {
+   "id": "us-nist-transizione",
+   "liv": "int",
+   "paese": "US",
+   "tipo": "roadmap",
+   "data": "2026-12-30",
+   "titolo": "Accelerare le scadenze di transizione degli algoritmi crittografici",
+   "titolo_en": "Accelerating Cryptographic Algorithm Transition Timelines",
+   "ente": "NIST",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Il NIST rivede il calendario: le curve ellittiche sotto i 384 bit sono deprecate da subito e vietate dopo il 2027, gli altri algoritmi vulnerabili sono deprecati dopo il 2028 e destinati a un divieto generale dopo il 2032.",
+   "sintesi_en": "NIST revises its schedule: elliptic curves under 384 bits are deprecated now and disallowed after 2027, other vulnerable algorithms are deprecated after 2028 and planned to be generally disallowed after 2032.",
+   "frame": [
+    "sicurezza"
+   ],
+   "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+   "dubbio": "tipo roadmap o regolamento: calendario tecnico con divieti datati, di natura normativa per alcuni destinatari"
+  },
+  {
+   "id": "jp-pqc-2026",
+   "liv": "int",
+   "paese": "JP",
+   "tipo": "piano",
+   "data": "2026-12-25",
+   "titolo": "Indirizzo per la migrazione dei sistemi governativi alla crittografia post-quantistica",
+   "titolo_en": "Direction to move government systems to post-quantum cryptography",
+   "ente": "Quartier generale per la strategia di cybersicurezza del Giappone",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "La premier Takaichi ha chiesto ai ministri di passare alla crittografia post-quantistica nei sistemi informativi governativi prioritari entro il 2031. Un piano di transizione è atteso entro marzo 2027 e il completamento su tutti i sistemi entro il 2035.",
+   "sintesi_en": "Prime Minister Takaichi told ministers to move high-priority government information systems to post-quantum cryptography by 2031. A transition road map is due by March 2027 and completion across all systems by 2035.",
+   "frame": [
+    "sicurezza"
+   ],
+   "url": "https://postquantum.com/quantum-policy/japan-pqc-priority-systems/"
+  },
+  {
+   "id": "kr-manifattura-2027",
+   "liv": "int",
+   "paese": "KR",
+   "tipo": "programma",
+   "data": "2026-12-18",
+   "titolo": "Grand Manufacturing Challenge per computer quantistici nazionali",
+   "titolo_en": "Grand Manufacturing Challenge for homegrown quantum computers",
+   "ente": "Ministero della Scienza e delle TIC della Corea del Sud",
+   "fondi": "86,6 miliardi di won di fondi pubblici",
+   "fondi_en": "KRW 86.6 billion of government funding",
+   "sintesi": "Programma triennale dal 2027 per un computer quantistico completo sviluppato e prodotto da un consorzio guidato da un'impresa nazionale entro il 2029.",
+   "sintesi_en": "A three-year programme from 2027 for a complete quantum computer developed and produced by a consortium led by a domestic company by 2029.",
+   "frame": [
+    "sovranità",
+    "competitività"
+   ],
+   "url": "https://www.korea.net/NewsFocus/policies/view?articleId=304925"
+  },
+  {
+   "id": "it-mimit-bando-2026",
+   "liv": "naz",
+   "paese": "IT",
+   "tipo": "programma",
+   "data": "2026-12",
+   "titolo": "Bando MIMIT per le tecnologie quantistiche",
+   "titolo_en": "MIMIT call for quantum technology projects",
+   "ente": "Ministero delle Imprese e del Made in Italy",
+   "fondi": "20 milioni di euro",
+   "fondi_en": "€20 million",
+   "fondi_eur": 0.02,
+   "sintesi": "Venti milioni di euro per progetti di ricerca industriale delle imprese, anche congiunti e con organismi di ricerca. Domande dal 4 gennaio al 15 febbraio 2027.",
+   "sintesi_en": "Twenty million euros for industrial research projects by companies, including joint projects with research bodies. Applications from 4 January to 15 February 2027.",
+   "frame": [
+    "competitività"
+   ],
+   "url": "https://money.it/bando-tecnologie-quantistiche-mimit-20-milioni-domande-2027"
+  },
+  {
+   "id": "oecd-ecosystems-2026",
+   "liv": "int",
+   "paese": "OECD",
+   "tipo": "rapporto",
+   "data": "2026-11-30",
+   "titolo": "Quantum science and technology ecosystems: analisi comparata dei sistemi di ricerca e innovazione",
+   "titolo_en": "Quantum science and technology ecosystems: A comparative analysis of research and innovation systems",
+   "ente": "OCSE",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Il working paper confronta gli ecosistemi di otto paesi e dell'Unione europea su base di conoscenza, industria, sostegno pubblico, infrastrutture e dipendenze di fornitura. Il finanziamento pubblico resta centrale, con differenze di scala e governance.",
+   "sintesi_en": "The working paper compares the ecosystems of eight countries and the European Union on knowledge base, industry, public support, infrastructure and supply dependencies. Public funding remains central, with differences in scale and governance.",
+   "frame": [
+    "ricerca",
+    "governance"
+   ],
+   "url": "https://www.oecd.org/en/publications/quantum-science-and-technology-ecosystems_6257198f-en.html"
+  },
+  {
+   "id": "oecd-competenze-2026",
+   "liv": "int",
+   "paese": "OECD",
+   "tipo": "rapporto",
+   "data": "2026-12-07",
+   "titolo": "Competenze per IA e quantum attraverso la collaborazione fra università e industria",
+   "titolo_en": "Building AI and quantum skills and expertise through academia-industry collaboration",
+   "ente": "OCSE",
+   "fondi": "",
+   "fondi_en": "",
+   "sintesi": "Il policy brief esamina le carenze di personale di ricerca in IA e tecnologie quantistiche e raccomanda percorsi di carriera diversificati, riconoscimento del lavoro di gruppo e mobilità fra università e imprese.",
+   "sintesi_en": "The policy brief examines research workforce gaps in AI and quantum technologies and recommends diverse career paths, recognition of team science and mobility between academia and industry.",
+   "frame": [
+    "ricerca",
+    "competitività"
+   ],
+   "url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "temi": [
   {
    "id": "act",
@@ -38,6 +38,420 @@
   }
  ],
  "notizie": [
+  {
+   "id": "n-mimit-domande",
+   "data": "2026-12-31",
+   "reg": "it",
+   "area": "politiche",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Bando quantum da 20 milioni: le imprese italiane potranno fare domanda dal 4 gennaio",
+   "t_en": "Italy's €20 million quantum call opens to company applications on 4 January",
+   "fonte": "Money.it",
+   "frame": "mercato",
+   "attori": [
+    "governo",
+    "impresa"
+   ],
+   "url": "https://money.it/bando-tecnologie-quantistiche-mimit-20-milioni-domande-2027",
+   "stab": 3,
+   "imm": 1,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "MIMIT",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-polyu-rete",
+   "data": "2026-12-31",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Hong Kong: PolyU annuncia una rete di cifratura quantistica su chip lunga 150 chilometri",
+   "t_en": "Hong Kong: PolyU announces a 150 km chip-based quantum encryption network",
+   "fonte": "The Quantum Insider",
+   "frame": "soglia",
+   "attori": [
+    "università",
+    "impresa"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+   "stab": 2,
+   "imm": 3,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Hong Kong PolyU",
+     "e": "università"
+    },
+    {
+     "n": "China Mobile",
+     "e": "impresa"
+    },
+    {
+     "n": "Hong Kong Broadband Network",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-iris2-qkd",
+   "data": "2026-12-30",
+   "reg": "ue",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza",
+    "act"
+   ],
+   "t": "La Commissione europea affida un contratto da 25 milioni per provare le chiavi quantistiche da un microsatellite",
+   "t_en": "European Commission awards €25 million contract to test quantum keys from a microsatellite",
+   "fonte": "The Quantum Insider",
+   "frame": "sicurezza",
+   "attori": [
+    "governo",
+    "impresa"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Commissione europea",
+     "e": "governo"
+    },
+    {
+     "n": "Thales Alenia Space",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-us-pqc-algoritmi",
+   "data": "2026-12-30",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Le agenzie statunitensi indicano gli algoritmi da sostituire subito dopo le scoperte dei laboratori di IA",
+   "t_en": "US agencies name algorithms to replace urgently after discoveries by AI labs",
+   "fonte": "The Quantum Insider",
+   "frame": "sicurezza",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+   "stab": 3,
+   "imm": 3,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "NSA",
+     "e": "governo"
+    },
+    {
+     "n": "CISA",
+     "e": "governo"
+    },
+    {
+     "n": "NIST",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 3 o 4: indirizzo ufficiale accompagnato da scadenze NIST già in vigore per alcuni algoritmi, ma di natura raccomandatoria per i privati",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-rigetti-cdac",
+   "data": "2026-12-29",
+   "reg": "int",
+   "area": "calcolo",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Il centro indiano C-DAC accetta il computer quantistico da 108 qubit di Rigetti",
+   "t_en": "India's C-DAC accepts Rigetti's 108-qubit quantum computer",
+   "fonte": "GlobeNewswire, via Morningstar",
+   "frame": "leadership",
+   "attori": [
+    "impresa",
+    "governo"
+   ],
+   "url": "https://www.morningstar.com/news/globe-newswire/9902685/rigetti-deploys-indias-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac",
+   "stab": 4,
+   "imm": 2,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Rigetti",
+     "e": "impresa"
+    },
+    {
+     "n": "C-DAC",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 3 o 4: sistema accettato dal cliente secondo il comunicato dell'impresa, uso effettivo non ancora documentato",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-california",
+   "data": "2026-12-29",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "La California stanzia 30 milioni di dollari per infrastrutture e formazione quantistica",
+   "t_en": "California commits $30 million to quantum infrastructure and workforce",
+   "fonte": "The Quantum Insider",
+   "frame": "leadership",
+   "attori": [
+    "governo",
+    "università",
+    "impresa"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo della California",
+     "e": "governo"
+    },
+    {
+     "n": "Università della California",
+     "e": "università"
+    },
+    {
+     "n": "IBM",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-israele-sandbox",
+   "data": "2026-12-29",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Israele apre un ambiente di prova per le tecnologie quantistiche nella finanza",
+   "t_en": "Israel opens a regulatory sandbox for quantum technologies in finance",
+   "fonte": "Quantum Computing Report",
+   "frame": "cautela",
+   "attori": [
+    "governo",
+    "impresa"
+   ],
+   "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Israel Innovation Authority",
+     "e": "governo"
+    },
+    {
+     "n": "Banca d'Israele",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 2 o 3: programma lanciato, progetti pilota e dotazione non ancora indicati",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-microsoft-2027",
+   "data": "2026-12-28",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Microsoft anticipa a fine 2027 il passaggio dei prodotti critici alla crittografia resistente al quantum",
+   "t_en": "Microsoft moves quantum-safe deadline for critical products to end of 2027",
+   "fonte": "SDxCentral",
+   "frame": "sicurezza",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://www.sdxcentral.com/news/microsoft-azure-cto-moves-up-quantum-safe-timeline-deadline-to-end-of-2027/",
+   "stab": 1,
+   "imm": 3,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "Microsoft",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-sealsq",
+   "data": "2026-12-28",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "SEALSQ destina 150 milioni di dollari nel 2027 a espansione negli Stati Uniti e investimenti quantistici",
+   "t_en": "SEALSQ earmarks $150 million in 2027 for US expansion and quantum investments",
+   "fonte": "The Quantum Insider",
+   "frame": "mercato",
+   "attori": [
+    "impresa"
+   ],
+   "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+   "stab": 1,
+   "imm": 2,
+   "prova": "annuncio",
+   "soggetti": [
+    {
+     "n": "SEALSQ",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-giappone-pqc",
+   "data": "2026-12-25",
+   "reg": "int",
+   "area": "sicurezza",
+   "temi": [
+    "sicurezza"
+   ],
+   "t": "Il Giappone chiede di proteggere entro il 2031 i sistemi governativi prioritari con la crittografia post-quantistica",
+   "t_en": "Japan asks for priority government systems to move to post-quantum cryptography by 2031",
+   "fonte": "Nippon.com",
+   "frame": "sicurezza",
+   "attori": [
+    "governo"
+   ],
+   "url": "https://www.nippon.com/en/articles/-/59572",
+   "stab": 1,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Governo giapponese",
+     "e": "governo"
+    }
+   ],
+   "codifica": "automatica",
+   "dubbio": "stab 1 o 3: indirizzo deciso dal vertice di governo, piano di transizione ancora da redigere",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
+  {
+   "id": "n-israele-centro",
+   "data": "2026-12-23",
+   "reg": "int",
+   "area": "capitale",
+   "temi": [
+    "capitale"
+   ],
+   "t": "Israele sceglie il consorzio per un centro nazionale di calcolo quantistico da 250 milioni di shekel",
+   "t_en": "Israel picks consortium for a NIS 250 million national quantum computing centre",
+   "fonte": "Calcalistech",
+   "frame": "sovranità",
+   "attori": [
+    "governo",
+    "impresa",
+    "università"
+   ],
+   "url": "https://www.calcalistech.com/ctechnews/article/bjcufetwme",
+   "stab": 3,
+   "imm": 2,
+   "prova": "istituzionale",
+   "soggetti": [
+    {
+     "n": "Israel Innovation Authority",
+     "e": "governo"
+    },
+    {
+     "n": "Università Ebraica di Gerusalemme",
+     "e": "università"
+    },
+    {
+     "n": "Israel Aerospace Industries",
+     "e": "impresa"
+    },
+    {
+     "n": "QuamCore",
+     "e": "impresa"
+    }
+   ],
+   "codifica": "automatica",
+   "bigrammi": [],
+   "testo": {
+    "escluso": "testo integrale non estratto in questa rilevazione",
+    "estratto": "2027-01-01"
+   }
+  },
   {
    "id": "n-whatsapp-pqc",
    "data": "2026-12-23",
