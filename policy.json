@@ -728,7 +728,8 @@
     "sicurezza"
    ],
    "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
-   "dubbio": "tipo roadmap o regolamento: calendario tecnico con divieti datati, di natura normativa per alcuni destinatari"
+   "dubbio": "tipo roadmap o regolamento: calendario tecnico con divieti datati, di natura normativa per alcuni destinatari",
+   "rivista": true
   },
   {
    "id": "jp-pqc-2026",
