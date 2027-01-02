@@ -707,19 +707,19 @@ const days=d=>(today-pd(d))/864e5;
 const LG=document.getElementById('logo').innerHTML;document.querySelectorAll('.lgh').forEach(h=>h.innerHTML=`<svg viewBox="0 0 100 100" width="100%" height="100%" style="display:block;overflow:visible">${LG}</svg>`);
 /* background */
 const cv=$('bg'),cx=cv.getContext('2d');let W=0,H=0,dpr=1,T=0,P=[];
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,SP=RM?.15:1,DM=RM?.3:1,FI=RM?100:33;
 function rs(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);P=Array.from({length:Math.round(Math.min(90,W/14))},()=>({x:Math.random()*W,y:Math.random()*H,p:Math.random()*6.28,s:.2+Math.random()*.5,c:Math.random()<.18}))}
 function frame(){
 cx.fillStyle='#050f1f';cx.fillRect(0,0,W,H);
 const S=[[W*.18+Math.sin(T*.0003)*60,H*.3],[W*.82,H*.62+Math.cos(T*.0004)*50],[W*.55,H*1.05]];
 cx.lineWidth=1;
 for(const[sx,sy]of S){for(let k=0;k<14;k++){const r=((k*70+T*.035)%(70*14));const a=.11*(1-r/980);if(a<=0)continue;cx.strokeStyle=`rgba(143,211,255,${a})`;cx.beginPath();cx.arc(sx,sy,r,0,6.283);cx.stroke()}}
-for(const q of P){q.x+=Math.cos(q.p+T*.0004)*q.s;q.y+=Math.sin(q.p*1.3+T*.0003)*q.s;if(q.x<-10)q.x=W+10;if(q.x>W+10)q.x=-10;if(q.y<-10)q.y=H+10;if(q.y>H+10)q.y=-10}
+for(const q of P){q.x+=Math.cos(q.p+T*.0004)*q.s*DM;q.y+=Math.sin(q.p*1.3+T*.0003)*q.s*DM;if(q.x<-10)q.x=W+10;if(q.x>W+10)q.x=-10;if(q.y<-10)q.y=H+10;if(q.y>H+10)q.y=-10}
 for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<110){cx.strokeStyle=`rgba(143,211,255,${.12*(1-d/110)})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
 for(const q of P){const fl=.55+.45*Math.sin(T*.002+q.p*3);cx.fillStyle=q.c?`rgba(255,92,138,${.8*fl})`:`rgba(234,244,252,${.6*fl})`;cx.beginPath();cx.arc(q.x,q.y,q.c?2.4:1.5,0,6.283);cx.fill()}
 }
-let last=0;function loop(t){if(!document.hidden&&t-last>33){T=t;frame();last=t}requestAnimationFrame(loop)}
-addEventListener('resize',()=>{rs();frame()});rs();frame();if(!RM)requestAnimationFrame(loop);
+let last=0;function loop(t){if(!document.hidden&&t-last>FI){T=t*SP;frame();last=t}requestAnimationFrame(loop)}
+addEventListener('resize',()=>{rs();frame()});rs();frame();requestAnimationFrame(loop);
 
 /* tooltip + reveal */
 const tip=$('tip');

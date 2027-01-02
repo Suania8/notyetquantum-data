@@ -308,7 +308,7 @@ def shell(lang, key, title, desc, urls, main_html, updated):
     # script minimo: logo animato e sfondo, presi dallo script del sito
     js = tail[len('<script>'):tail.index('</script>')]
     start = js.index("const LG=")
-    end = js.index("if(!RM)requestAnimationFrame(loop);") + len("if(!RM)requestAnimationFrame(loop);")
+    end = js.index("rs();frame();requestAnimationFrame(loop);") + len("rs();frame();requestAnimationFrame(loop);")
     mini = "<script>\n{\nconst $=id=>document.getElementById(id);\n" + js[start:end] + "\n}\n</script>\n</body>\n</html>\n"
     return body + mini
 
